@@ -3,7 +3,7 @@
 Eingabe:  rohdaten/blcs/chronik_eintraege_haiku.jsonl (unverändert)
           rohdaten/blcs/<band>_djvu.xml (Text mit Koordinaten, Internet Archive)
 Ausgabe:  data/befunde/blcs-<jahrgang>.jsonl, eine Datei je Jahrgang
-Bisher liegt aus dem Doppelband XI/XII nur Jg. 1881 (Blatt 6–150, mit Lücken) vor. Jg. 1882 (ab Blatt 169) braucht eine eigene Zeile in BAENDE.
+Bisher liegt aus dem Doppelband XI/XII nur Jg. 1881 (Blatt 6–150) vor. Jg. 1882 (ab Blatt 169) braucht eine eigene Zeile in BAENDE.
 Der Band zählt gedruckte Spalten, zwei je Blatt. `quelle.seite` und `quelle.spalte` tragen die Spaltenzahl.
 Zuordnung: am Scan geprüft (ZUORDNUNG), Funde aus data/kandidaten_blcs.json, sonst per Regel
 (Nachname und erster Vorname gleich, Geburtsjahr bis 1862; Titelanfang gleich -> Werk).
@@ -40,11 +40,6 @@ ZUORDNUNG = {
                "begruendung": "Anderes Werk derselben Person, als «Amiel, Frédéric» verzeichnet, noch nicht in data/werke."},
 }
 RUBRIK_FALSCH = {(112, 26)}
-# Jg. 1880, Blatt 142–145: Die Extraktion führt «Statistisches» von einer verwechselten Seite mit.
-# Die Rubrik beginnt laut OCR-Text auf Blatt 141 (Heft 10, «I. Bibliographie»).
-RUBRIK_HEFT10 = "I. Bibliographie. Neue Erscheinungen der Schweiz und über die Schweiz. Nouvelles Publications de la Suisse et sur la Suisse."
-# Im Status «gelesen», die Titel des Blatts fehlen aber in der Extraktion
-OHNE_EINTRAEGE = {("bibliographieund10unse", 141)}
 # Zuordnung über Spalte und Textanfang: (jahrgang, spalte, textanfang) -> match
 ZUORDNUNG_TEXT = {
     (1881, 44, "Tandem, Carl Felix"): {"ziel": "spitteler-prometheus-a-sauerlaender-1880", "konfidenz": 0.95, "kandidat_neu": False,
@@ -193,9 +188,6 @@ def main():
         orte = list(pool.map(verorte, eintraege, [seiten[e["band"]][e["blatt"]] for e in eintraege], chunksize=60))
     for e, ort in zip(eintraege, orte):
         band, blatt = e["band"], e["blatt"]
-        if band == "bibliographieund10unse" and 142 <= blatt <= 145 and "Statistisches" in (e["rubrik"] or ""):
-            e["rubrik"] = RUBRIK_HEFT10
-            stat["Rubrik Heft 10 korrigiert"] += 1
         jg, bandnr, letztes = BAENDE[band]
         if blatt > letztes:
             sys.exit(f"{band}, Blatt {blatt}: Jahrgang nicht zugeordnet, BAENDE ergänzen")
@@ -261,7 +253,7 @@ def main():
         status = [(r["band"], int(r["blatt"]), r["status"]) for r in csv.DictReader(f)]
     abdeckung = {}
     for band, (jg, _, letztes) in BAENDE.items():
-        fehlt = [b for bd, b, st in status if bd == band and b <= letztes and (st != "gelesen" or (bd, b) in OHNE_EINTRAEGE)]
+        fehlt = [b for bd, b, st in status if bd == band and b <= letztes and st != "gelesen"]
         bereiche = []
         for b in sorted(fehlt):
             if bereiche and bereiche[-1][1] == 2 * b - 10:

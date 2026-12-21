@@ -2,7 +2,7 @@
 {% block title %}Bibliographie und literarische Chronik der Schweiz · {{ site.site_title }}{% endblock %}
 {% block inhalt %}
 <h1>Bibliographie und literarische Chronik der Schweiz</h1>
-<p class="beschreibung">Jahrgänge X (1880) und XI (1881). Maschinell gelesen, ungeprüft und noch unvollständig. Jeder Eintrag verweist auf den Scan im Internet Archive.</p>
+<p class="beschreibung">Jahrgänge X (1880) und XI (1881). Maschinell gelesen und ungeprüft. Jeder Eintrag verweist auf den Scan im Internet Archive.</p>
 {% for jg, seiten in chronik|groupby("jahrgang") %}
 <h2>{{ jg }}</h2>
 <ul class="schlagwoerter">
@@ -10,6 +10,6 @@
 {% endfor %}
 </ul>
 {% set a = abdeckung[jg|string] %}
-<p class="klein">Noch nicht gelesen sind {{ a.nicht_gelesen }} von {{ a.blaetter }} Blättern: Sp. {{ a.spalten|join(", ") }}.</p>
+<p class="klein">{% if a.nicht_gelesen %}Noch nicht gelesen sind {{ a.nicht_gelesen }} von {{ a.blaetter }} Blättern: Sp. {{ a.spalten|join(", ") }}.{% else %}Alle {{ a.blaetter }} Blätter sind gelesen.{% endif %}</p>
 {% endfor %}
 {% endblock %}
