@@ -1,0 +1,22 @@
+{
+  "id": "sauerlaender",
+  "typ": "verlag",
+  "label": "Sauerländer",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "sitz",
+      "wert": {
+        "ref": "aarau"
+      },
+      "belege": [
+        "encyc-spitteler"
+      ]
+    }
+  ]
+}

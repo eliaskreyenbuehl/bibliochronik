@@ -1,0 +1,70 @@
+{
+  "id": "keller-gruene-heinrich",
+  "typ": "werk",
+  "label": "Der grüne Heinrich",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Der grüne Heinrich",
+      "belege": [
+        "wp-green-henry"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "autor",
+      "wert": {
+        "ref": "keller-gottfried"
+      },
+      "belege": [
+        "wp-green-henry"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "gattung",
+      "wert": "Roman (Bildungsroman)",
+      "belege": [
+        "wp-green-henry"
+      ]
+    },
+    {
+      "eigenschaft": "sprache",
+      "wert": "de",
+      "belege": [
+        "wp-green-henry"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "beschreibung",
+      "wert": "Teilweise autobiografischer Roman, den Keller 1854/55 veröffentlichte und 1879/80 in einer zweiten Fassung grundlegend umarbeitete.",
+      "belege": [
+        "wp-green-henry",
+        "peterlang-gh"
+      ]
+    },
+    {
+      "eigenschaft": "thema",
+      "wert": {
+        "ref": "poetischer-realismus"
+      },
+      "belege": [],
+      "methode": "redaktionell"
+    },
+    {
+      "eigenschaft": "wikidata",
+      "wert": "Q1198871",
+      "belege": [
+        "inventaire-gh"
+      ],
+      "konfidenz": 0.95
+    }
+  ]
+}

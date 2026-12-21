@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.site_title }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ site.site_untertitel }}{% endblock %}">
+<link rel="canonical" href="{{ site.base_url }}{{ pfad }}">
+<link rel="stylesheet" href="{{ root }}static/style.css">
+{% if jsonld %}<script type="application/ld+json">
+{{ jsonld|safe }}
+</script>{% endif %}
+</head>
+<body>
+<header class="kopf">
+  <a class="logo" href="{{ root }}index.html">{{ site.site_title }}</a>
+  <nav aria-label="Hauptnavigation">
+    <a href="{{ root }}werke/index.html">Werke</a>
+    <a href="{{ root }}personen/index.html">Personen</a>
+    <a href="{{ root }}themen/index.html">Themen</a>
+    <a href="{{ root }}beitraege/index.html">Rezeption &amp; Forschung</a>
+  </nav>
+</header>
+<main>
+{% block inhalt %}{% endblock %}
+{% set belege = fn.eintraege() %}
+{% if belege %}
+<section class="belege" id="belege">
+  <h2>Belege</h2>
+  <ol>
+  {% for nr, bid, q in belege %}<li id="beleg-{{ nr }}"><a href="{{ q.url }}">{{ q.titel }}</a> <span class="nebeninfo inline">abgerufen {{ q.abgerufen }}</span></li>{% endfor %}
+  </ol>
+</section>
+{% endif %}
+</main>
+<footer class="fuss">
+  <p>{{ site.herausgeber }} · Prototyp, Daten unvollständig und ungeprüft · Stand {{ build_datum }}</p>
+  <p><a href="{{ root }}data.json">Alle Daten als JSON</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "id": "georg",
+  "typ": "verlag",
+  "label": "H. Georg",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "sitz",
+      "wert": {
+        "ref": "genf"
+      },
+      "belege": [],
+      "konfidenz": 0.6
+    }
+  ],
+  "notiz": "Verlag der Amiel-Erstausgabe noch zu prüfen."
+}

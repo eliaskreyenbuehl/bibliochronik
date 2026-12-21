@@ -1,0 +1,53 @@
+{
+  "id": "utz-fensterblicke",
+  "typ": "beitrag",
+  "label": "Peter Utz: Verengte Aussichten, neuer Glanz. Fensterblicke in Gottfried Kellers Der grüne Heinrich",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Verengte Aussichten, neuer Glanz. Fensterblicke in Gottfried Kellers Der grüne Heinrich",
+      "belege": [
+        "utz-fenster"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "autor",
+      "wert": {
+        "ref": "utz-peter"
+      },
+      "belege": [
+        "utz-fenster"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Aufsatz in Sammelband",
+      "belege": []
+    },
+    {
+      "eigenschaft": "handelt_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich"
+      },
+      "belege": [
+        "utz-fenster"
+      ]
+    },
+    {
+      "eigenschaft": "doi",
+      "wert": "10.1515/9783110698794-008",
+      "belege": [
+        "utz-fenster"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

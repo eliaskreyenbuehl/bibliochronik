@@ -1,0 +1,56 @@
+{
+  "id": "roman-aus-diskursen-1993",
+  "typ": "beitrag",
+  "label": "Roman aus Diskursen. Gottfried Keller «Der grüne Heinrich» (erste Fassung, 1854/55)",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Roman aus Diskursen. Gottfried Keller «Der grüne Heinrich» (erste Fassung, 1854/55)",
+      "belege": [
+        "mpdl-diskurse"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Monografie",
+      "belege": [
+        "mpdl-diskurse"
+      ]
+    },
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "muenchen"
+      },
+      "belege": [
+        "mpdl-diskurse"
+      ]
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1993",
+      "belege": [
+        "mpdl-diskurse"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "handelt_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f1"
+      },
+      "belege": [
+        "mpdl-diskurse"
+      ],
+      "konfidenz": 1.0
+    }
+  ],
+  "notiz": "Verfasser:in noch zu ermitteln (Katalogabfrage)."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "perthes",
+  "typ": "verlag",
+  "label": "Perthes",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "sitz",
+      "wert": {
+        "ref": "gotha"
+      },
+      "belege": [
+        "ddb-heidi-dta"
+      ]
+    }
+  ]
+}

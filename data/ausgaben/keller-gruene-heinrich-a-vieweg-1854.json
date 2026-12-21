@@ -1,0 +1,84 @@
+{
+  "id": "keller-gruene-heinrich-a-vieweg-1854",
+  "typ": "ausgabe",
+  "label": "Braunschweig: Vieweg, 1854–1855",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "ausgabe_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f1"
+      },
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "titel",
+      "wert": "Der grüne Heinrich",
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "untertitel",
+      "wert": "Roman. In vier Bänden",
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "verlag",
+      "wert": {
+        "ref": "vieweg"
+      },
+      "belege": [
+        "dta-gh-bd2",
+        "ddb-gh-bd1"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "braunschweig"
+      },
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1854–1855",
+      "belege": [
+        "wikisource-keller"
+      ]
+    },
+    {
+      "eigenschaft": "umfang",
+      "wert": "4 Bände",
+      "belege": [
+        "dta-gh-bd2",
+        "wikisource-keller"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Erstausgabe",
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

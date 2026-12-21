@@ -1,0 +1,61 @@
+{
+  "id": "keller-gruene-heinrich-a-goeschen-1884",
+  "typ": "ausgabe",
+  "label": "Stuttgart: Göschen, 1884 (3. Auflage)",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "ausgabe_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f2"
+      },
+      "belege": [
+        "wikisource-keller"
+      ]
+    },
+    {
+      "eigenschaft": "verlag",
+      "wert": {
+        "ref": "goeschen"
+      },
+      "belege": [
+        "wikisource-keller"
+      ]
+    },
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "stuttgart"
+      },
+      "belege": [
+        "wikisource-keller"
+      ]
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1884",
+      "belege": [
+        "wikisource-keller"
+      ]
+    },
+    {
+      "eigenschaft": "auflage",
+      "wert": "3. Auflage",
+      "belege": [
+        "wikisource-keller"
+      ]
+    },
+    {
+      "eigenschaft": "umfang",
+      "wert": "4 Bände",
+      "belege": [
+        "wikisource-keller"
+      ]
+    }
+  ]
+}

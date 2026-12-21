@@ -1,0 +1,12 @@
+{
+  "id": "zuerich",
+  "typ": "ort",
+  "label": "Zürich",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": []
+}

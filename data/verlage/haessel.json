@@ -1,0 +1,22 @@
+{
+  "id": "haessel",
+  "typ": "verlag",
+  "label": "H. Haessel",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "sitz",
+      "wert": {
+        "ref": "leipzig"
+      },
+      "belege": [
+        "meyer-briefwechsel"
+      ]
+    }
+  ]
+}

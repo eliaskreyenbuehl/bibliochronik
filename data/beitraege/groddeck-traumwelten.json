@@ -1,0 +1,99 @@
+{
+  "id": "groddeck-traumwelten",
+  "typ": "beitrag",
+  "label": "Wolfram Groddeck: Traumwelten in Gottfried Kellers Roman Der grüne Heinrich",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Traumwelten in Gottfried Kellers Roman Der grüne Heinrich",
+      "belege": [
+        "gkg-2008"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "autor",
+      "wert": {
+        "ref": "groddeck-wolfram"
+      },
+      "belege": [
+        "gkg-2008"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Aufsatz",
+      "belege": []
+    },
+    {
+      "eigenschaft": "erschienen_in",
+      "wert": {
+        "ref": "gkg-jahresbericht"
+      },
+      "belege": [
+        "gkg-2008"
+      ],
+      "konfidenz": 0.9
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "2008",
+      "belege": [
+        "gkg-2008"
+      ],
+      "konfidenz": 0.6
+    },
+    {
+      "eigenschaft": "handelt_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich"
+      },
+      "belege": [
+        "gkg-2008"
+      ]
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Vergleicht die Traumpassagen der beiden Fassungen",
+      "belege": [
+        "gkg-2008"
+      ],
+      "konfidenz": 0.8
+    },
+    {
+      "eigenschaft": "erwaehnt",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f1"
+      },
+      "belege": [
+        "gkg-2008"
+      ],
+      "konfidenz": 0.8
+    },
+    {
+      "eigenschaft": "erwaehnt",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f2"
+      },
+      "belege": [
+        "gkg-2008"
+      ],
+      "konfidenz": 0.8
+    },
+    {
+      "eigenschaft": "url",
+      "wert": "https://www.zop.zb.uzh.ch/bitstream/123456789/4446/1/990056458180205508-2008.pdf",
+      "belege": [
+        "gkg-2008"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

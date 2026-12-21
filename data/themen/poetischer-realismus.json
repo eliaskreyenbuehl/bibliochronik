@@ -1,0 +1,20 @@
+{
+  "id": "poetischer-realismus",
+  "typ": "thema",
+  "label": "Poetischer Realismus",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "beschreibung",
+      "wert": "Literarische Strömung im deutschsprachigen Raum der zweiten Hälfte des 19. Jahrhunderts.",
+      "belege": [],
+      "konfidenz": 1.0,
+      "methode": "redaktionell"
+    }
+  ]
+}

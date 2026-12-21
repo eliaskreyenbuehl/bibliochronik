@@ -1,0 +1,13 @@
+{
+  "id": "stern-adolf",
+  "typ": "person",
+  "label": "Adolf Stern",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [],
+  "notiz": "Verfasser der Grenzboten-Besprechung 1880. Normdaten noch nicht abgeglichen."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gkg-jahresbericht",
+  "typ": "periodikum",
+  "label": "Jahresbericht der Gottfried Keller-Gesellschaft",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "zuerich"
+      },
+      "belege": [
+        "gkg-1982"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "kaiser-1983-versteck",
+  "typ": "beitrag",
+  "label": "Gerhard Kaiser: Gottfried Kellers Dichtung als Versteck des Dichters",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Gottfried Kellers Dichtung als Versteck des Dichters",
+      "belege": [
+        "gkg-1982"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "autor",
+      "wert": {
+        "ref": "kaiser-gerhard"
+      },
+      "belege": [
+        "gkg-1982"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Aufsatz",
+      "belege": []
+    },
+    {
+      "eigenschaft": "erschienen_in",
+      "wert": {
+        "ref": "gkg-jahresbericht"
+      },
+      "belege": [
+        "gkg-1982"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "jahrgang": "51 (1982)"
+      }
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1983",
+      "belege": [
+        "gkg-1982"
+      ]
+    },
+    {
+      "eigenschaft": "handelt_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich"
+      },
+      "belege": [
+        "gkg-1982"
+      ]
+    },
+    {
+      "eigenschaft": "url",
+      "wert": "https://www.zop.zb.uzh.ch/bitstream/123456789/4726/1/990009761360205508-1982.pdf",
+      "belege": [
+        "gkg-1982"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

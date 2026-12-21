@@ -1,0 +1,37 @@
+{
+  "id": "amiel-journal-intime-f1",
+  "typ": "fassung",
+  "label": "Fragments d'un journal intime – Auswahl 1882/84",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "fassung_von",
+      "wert": {
+        "ref": "amiel-journal-intime"
+      },
+      "belege": [],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1882–1884",
+      "belege": [
+        "hls-amiel"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "thema",
+      "wert": {
+        "ref": "literatur-um-1880"
+      },
+      "belege": [],
+      "methode": "redaktionell"
+    }
+  ]
+}

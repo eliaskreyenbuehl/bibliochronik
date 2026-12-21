@@ -1,0 +1,12 @@
+{
+  "id": "utz-peter",
+  "typ": "person",
+  "label": "Peter Utz",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": []
+}

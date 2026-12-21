@@ -1,0 +1,88 @@
+{
+  "id": "keller-gruene-heinrich-ex-sla-fraenkel",
+  "typ": "exemplar",
+  "label": "Schweizerisches Literaturarchiv, Sammlung Fraenkel: Bd. 1–3",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "exemplar_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-a-vieweg-1854"
+      },
+      "belege": [
+        "sla-fraenkel-bd1",
+        "sla-fraenkel-bd2",
+        "sla-fraenkel-bd3"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "standort",
+      "wert": "Schweizerisches Literaturarchiv, Bern",
+      "belege": [
+        "sla-fraenkel-bd1"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "signatur",
+      "wert": "SLA-Fraenkel-D-12-M-6-007",
+      "belege": [
+        "sla-fraenkel-bd1"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "band": "1"
+      }
+    },
+    {
+      "eigenschaft": "signatur",
+      "wert": "SLA-Fraenkel-D-12-M-6-008",
+      "belege": [
+        "sla-fraenkel-bd2"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "band": "2"
+      }
+    },
+    {
+      "eigenschaft": "signatur",
+      "wert": "SLA-Fraenkel-D-12-M-6-009",
+      "belege": [
+        "sla-fraenkel-bd3"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "band": "3"
+      }
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Etliche Annotationen, teilweise mit Rotstift; viele Marginalien",
+      "belege": [
+        "sla-fraenkel-bd2"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "band": "2"
+      }
+    },
+    {
+      "eigenschaft": "url",
+      "wert": "https://www.helveticarchives.admin.ch/detail.aspx?ID=1982863",
+      "belege": [
+        "sla-fraenkel-bd2"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "band": "2"
+      }
+    }
+  ]
+}

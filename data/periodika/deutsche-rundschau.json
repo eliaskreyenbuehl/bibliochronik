@@ -1,0 +1,21 @@
+{
+  "id": "deutsche-rundschau",
+  "typ": "periodikum",
+  "label": "Deutsche Rundschau",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "berlin"
+      },
+      "belege": [],
+      "konfidenz": 0.8
+    }
+  ]
+}

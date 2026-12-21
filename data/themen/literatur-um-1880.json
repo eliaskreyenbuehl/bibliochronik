@@ -1,0 +1,20 @@
+{
+  "id": "literatur-um-1880",
+  "typ": "thema",
+  "label": "Schweizer Literatur um 1880",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "beschreibung",
+      "wert": "Werke von Schweizer Autorinnen und Autoren, die zwischen 1879 und 1884 erstmals oder in neuer Fassung erschienen sind. Pilotauswahl für den Abgleich mit der «Bibliographie und literarischen Chronik der Schweiz».",
+      "belege": [],
+      "konfidenz": 1.0,
+      "methode": "redaktionell"
+    }
+  ]
+}

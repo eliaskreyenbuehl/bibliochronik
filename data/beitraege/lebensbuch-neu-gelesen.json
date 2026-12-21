@@ -1,0 +1,54 @@
+{
+  "id": "lebensbuch-neu-gelesen",
+  "typ": "beitrag",
+  "label": "Der grüne Heinrich. Gottfried Kellers Lebensbuch – neu gelesen",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Der grüne Heinrich. Gottfried Kellers Lebensbuch – neu gelesen",
+      "belege": [
+        "ddb-lebensbuch"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Aufsatzsammlung",
+      "belege": [
+        "ddb-lebensbuch"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "umfang",
+      "wert": "275 S.",
+      "belege": [
+        "ddb-lebensbuch"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "isbn",
+      "wert": "9783034009478",
+      "belege": [
+        "ddb-lebensbuch"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "handelt_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich"
+      },
+      "belege": [
+        "ddb-lebensbuch"
+      ]
+    }
+  ]
+}

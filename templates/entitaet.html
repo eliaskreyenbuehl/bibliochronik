@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+{% from "_makros.html" import lnk, fus, status, wert, aussagen_tabelle, ausgabe_kurz, befund_karte %}
+{% set typinfo = TYPEN[e.typ] %}
+{% set autoren = D.ref(werk or e, 'autor') %}
+{% block title %}{{ e.label }}{% if autoren %} – {{ autoren|map(attribute='label')|join(', ') }}{% endif %} · {{ site.site_title }}{% endblock %}
+{% block description %}{{ typinfo[1] }}: {{ e.label }}{% if D.wert(e, 'beschreibung') %}. {{ D.wert(e, 'beschreibung') }}{% endif %}{% endblock %}
+{% block inhalt %}
+<nav class="kontext" aria-label="Einordnung">
+  <a href="{{ root }}{{ typinfo[0] }}/index.html">{{ typinfo[2] }}</a>
+  {% for o in oben %} › {{ lnk(o, root) }}{% endfor %}
+</nav>
+<p class="typ">{{ typinfo[1] }}{% if D.wert(e, 'jahr') %} · {{ D.wert(e, 'jahr') }}{% endif %}{% if D.wert(e, 'art') %} · {{ D.wert(e, 'art') }}{% endif %}</p>
+<h1>{{ e.label }}</h1>
+{% if autoren %}<p class="autoren">von {% for p in autoren %}{{ lnk(p, root) }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+{% for a in D.aus(e, 'beschreibung') %}<p class="beschreibung">{{ a.wert }}{{ fus(a, fn) }} <span class="marke" title="Kurzbeschreibung aus Recherche">Recherche</span></p>{% endfor %}
+
+{% if konflikte %}
+<p class="warnung">Widersprüchliche Angaben bei: {% for k in konflikte %}{{ D.eig[k].label }}{% if not loop.last %}, {% endif %}{% endfor %}. Beide Werte werden mit ihren Belegen angezeigt.</p>
+{% endif %}
+
+{# ================= WERK ================= #}
+{% if e.typ == 'werk' %}
+<section>
+  <h2>Fassungen und Ausgaben</h2>
+  <ol class="baum">
+  {% for f in k.fassungen %}
+    <li class="fassung">
+      <p class="knoten">{{ lnk(f, root) }} <span class="nebeninfo inline">{{ D.wert(f, 'jahr', '') }}</span></p>
+      {% for b in D.ref(f, 'bearbeitung_von') %}<p class="rel">Bearbeitung von {{ lnk(b, root) }}</p>{% endfor %}
+      {% for a in D.aus(f, 'merkmal') %}<p class="rel">{{ a.wert }}{{ fus(a, fn) }} {{ status(a) }}</p>{% endfor %}
+      {% set ausg = D.von(f.id, 'ausgabe_von')|sort(attribute='id') %}
+      {% if ausg %}
+      <ul class="ausgaben">
+        {% for x in ausg %}
+        <li>{{ ausgabe_kurz(x, root, fn) }}
+          {% set digs = D.von(x.id, 'digitalisat_von') %}{% set exs = D.von(x.id, 'exemplar_von') %}
+          {% if digs or exs %}<ul class="unter">
+            {% for d in digs %}<li><span class="marke">Digitalisat</span> {{ lnk(d, root) }}{% set urls = D.aus(d, 'url') %}{% if urls %}: {% for u in urls %}<a href="{{ u.wert }}">{% if u.qualifikatoren.get('band') %}Bd. {{ u.qualifikatoren.band }}{% else %}online{% endif %}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}</li>{% endfor %}
+            {% for x2 in exs %}<li><span class="marke">Exemplar</span> {{ lnk(x2, root) }}</li>{% endfor %}
+          </ul>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% set uebs = D.von(f.id, 'uebersetzung_von') %}
+      {% if uebs %}<p class="rel">Übersetzungen: {% for u in uebs %}{{ lnk(u, root) }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  {% set werk_uebs = D.von(e.id, 'uebersetzung_von') %}
+  {% if werk_uebs %}<p class="rel">Übersetzungen (Fassung offen): {% for u in werk_uebs %}{{ lnk(u, root) }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+</section>
+
+{% macro rez_liste(liste) %}
+<ul class="werkliste">
+{% for b, ziele in liste %}
+  <li class="werkzeile">{{ lnk(b, root) }}
+    <span class="nebeninfo">
+      {{ D.wert(b, 'art', 'Beitrag') }}{% if D.wert(b, 'jahr') %}, {{ D.wert(b, 'jahr') }}{% endif %}
+      {% for p in D.ref(b, 'erschienen_in') %} · in {{ lnk(p, root) }}{% endfor %}
+      · {{ {'bespricht':'bespricht','handelt_von':'handelt von','erwaehnt':'erwähnt'}[ziele[0][0].eigenschaft] }}
+      {% for a, ziel in ziele %}{{ lnk(ziel, root) }}{{ fus(a, fn) }} {{ status(a) }}{% if not loop.last %} und {% endif %}{% endfor %}
+    </span>
+  </li>
+{% endfor %}
+</ul>
+{% endmacro %}
+<section>
+  <h2>Zeitgenössische Rezeption</h2>
+  {% if k.rezeption_zeitgen %}{{ rez_liste(k.rezeption_zeitgen) }}{% else %}<p class="leer">Noch keine Besprechungen erfasst.</p>{% endif %}
+</section>
+<section>
+  <h2>Forschung</h2>
+  {% if k.forschung %}{{ rez_liste(k.forschung) }}{% else %}<p class="leer">Noch keine Forschungsliteratur erfasst.</p>{% endif %}
+</section>
+<section id="befunde">
+  <h2>Befunde in gedruckten Bibliografien</h2>
+  {% for b in k.befunde %}{{ befund_karte(b, root) }}{% else %}<p class="leer">Noch kein Befund. Nachweise aus der «Bibliographie und literarischen Chronik der Schweiz» folgen nach der OCR-Auswertung.</p>{% endfor %}
+</section>
+{% if k.themen %}
+<section>
+  <h2>Themen</h2>
+  <ul class="schlagwoerter">{% for t in k.themen %}<li>{{ lnk(t, root) }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endif %}
+
+{# ================= THEMA ================= #}
+{% if e.typ == 'thema' %}
+<section>
+  <h2>Werke</h2>
+  <ul class="werkliste">
+  {% for w in k.werke %}
+    <li class="werkzeile">{% if w.typ == 'werk' %}<cite>{{ lnk(w, root) }}</cite>{% else %}{{ lnk(w, root) }}{% endif %}
+      <span class="nebeninfo">{% for p in D.ref(w, 'autor') %}{{ lnk(p, root) }}{% endfor %}
+      {% for x in k.nach_werk[w.id] if x.id != w.id %} · über {{ TYPEN[x.typ][1] }}: {{ lnk(x, root) }}{% endfor %}</span>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% if k.personen %}<section><h2>Personen</h2><ul class="schlagwoerter">{% for p in k.personen %}<li>{{ lnk(p, root) }}</li>{% endfor %}</ul></section>{% endif %}
+{% if k.verwandte %}<section><h2>Verwandte Themen</h2><ul class="schlagwoerter">{% for t, n in k.verwandte %}<li>{{ lnk(t, root) }} <span class="nebeninfo inline">{{ n }}×</span></li>{% endfor %}</ul></section>{% endif %}
+{% endif %}
+
+{# ================= PERSON ================= #}
+{% if e.typ == 'person' %}
+{% if k.werke %}<section><h2>Werke</h2><ul class="werkliste">{% for w in k.werke %}<li class="werkzeile"><cite>{{ lnk(w, root) }}</cite>{% set fs = D.von(w.id, 'fassung_von') %}<span class="nebeninfo">{{ D.wert(w, 'gattung', '') }}{% if fs %} · {{ fs|length }} Fassung{{ 'en' if fs|length > 1 else '' }}{% endif %}</span></li>{% endfor %}</ul></section>{% endif %}
+{% if k.beitraege %}<section><h2>Beiträge</h2><ul class="werkliste">{% for b in k.beitraege %}<li class="werkzeile">{{ lnk(b, root) }}<span class="nebeninfo">{{ D.wert(b, 'art', '') }}{% if D.wert(b, 'jahr') %}, {{ D.wert(b, 'jahr') }}{% endif %}</span></li>{% endfor %}</ul></section>{% endif %}
+{% endif %}
+
+{# ================= ALLGEMEIN ================= #}
+{% if befunde_hier and e.typ != 'werk' %}
+<section><h2>Befunde</h2>{% for b in befunde_hier %}{{ befund_karte(b, root) }}{% endfor %}</section>
+{% endif %}
+
+{% set ohne = ['beschreibung'] + (['thema'] if e.typ == 'werk' else []) %}
+{% if e.aussagen|rejectattr('eigenschaft', 'in', ohne)|list %}
+<section>
+  <h2>Aussagen</h2>
+  {{ aussagen_tabelle(e, root, fn, ohne) }}
+</section>
+{% endif %}
+
+{% set schon = {'werk': ['fassung_von', 'bespricht', 'handelt_von', 'erwaehnt', 'uebersetzung_von'],
+                'person': ['autor'], 'thema': ['thema']}.get(e.typ, []) %}
+{% set weitere = [] %}{% for eig, qs in inverse.items() if eig not in schon %}{% set _ = weitere.append((eig, qs)) %}{% endfor %}
+{% if weitere %}
+<section>
+  <h2>Verweise auf diese Seite</h2>
+  <dl class="tabelle">
+  {% for eig, qs in weitere %}
+    <dt>{{ D.eig[eig].invers }}</dt>
+    <dd>{% for q in qs|unique(attribute='id') %}{{ lnk(q, root) }}{% if not loop.last %} · {% endif %}{% endfor %}</dd>
+  {% endfor %}
+  </dl>
+</section>
+{% endif %}
+
+{% if e.get('notiz') %}
+<section><h2>Offene Punkte</h2><p class="offen">{{ e.notiz }}</p></section>
+{% endif %}
+
+<section class="klein">
+  {% set n = e.aussagen|length %}{% set g = e.aussagen|selectattr('geprueft')|list|length %}
+  <p>{{ n }} Aussage{{ 'n' if n != 1 else '' }}, davon {{ g }} geprüft · <a href="{{ root }}data.json">Rohdaten (JSON)</a> · ID <code>{{ e.id }}</code></p>
+</section>
+{% endblock %}

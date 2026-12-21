@@ -1,0 +1,37 @@
+{
+  "id": "keller-gruene-heinrich-f1",
+  "typ": "fassung",
+  "label": "Der grüne Heinrich – erste Fassung",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "fassung_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich"
+      },
+      "belege": [
+        "wikisource-keller"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1854–1855",
+      "belege": [
+        "wikisource-keller",
+        "ddb-gh-bd1"
+      ]
+    },
+    {
+      "eigenschaft": "sprache",
+      "wert": "de",
+      "belege": [],
+      "konfidenz": 1.0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "meyer-heilige-a-rundschau-1879",
+  "typ": "ausgabe",
+  "label": "Deutsche Rundschau, 1879–1880 (Vorabdruck)",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "ausgabe_von",
+      "wert": {
+        "ref": "meyer-heilige-f1"
+      },
+      "belege": [
+        "spalinger-meyer"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Vorabdruck",
+      "belege": [
+        "spalinger-meyer"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "erschienen_in",
+      "wert": {
+        "ref": "deutsche-rundschau"
+      },
+      "belege": [
+        "spalinger-meyer"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1879–1880",
+      "belege": [
+        "spalinger-meyer"
+      ]
+    }
+  ]
+}

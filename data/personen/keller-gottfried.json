@@ -1,0 +1,62 @@
+{
+  "id": "keller-gottfried",
+  "typ": "person",
+  "label": "Gottfried Keller",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "lebensdaten",
+      "wert": "1819–1890",
+      "belege": [
+        "db-keller"
+      ]
+    },
+    {
+      "eigenschaft": "geburtsort",
+      "wert": {
+        "ref": "zuerich"
+      },
+      "belege": [
+        "db-keller"
+      ]
+    },
+    {
+      "eigenschaft": "sterbeort",
+      "wert": {
+        "ref": "zuerich"
+      },
+      "belege": [
+        "db-keller"
+      ]
+    },
+    {
+      "eigenschaft": "gnd",
+      "wert": "11856109X",
+      "belege": [
+        "db-keller"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "hls",
+      "wert": "012024",
+      "belege": [
+        "hls-keller"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "wikidata",
+      "wert": "Q122370",
+      "belege": [
+        "relbib-keller"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

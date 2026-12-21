@@ -1,0 +1,54 @@
+{
+  "id": "amiel-henri-frederic",
+  "typ": "person",
+  "label": "Henri-Frédéric Amiel",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "lebensdaten",
+      "wert": "1821–1881",
+      "belege": [
+        "db-amiel"
+      ]
+    },
+    {
+      "eigenschaft": "geburtsort",
+      "wert": {
+        "ref": "genf"
+      },
+      "belege": [
+        "hls-amiel"
+      ]
+    },
+    {
+      "eigenschaft": "sterbeort",
+      "wert": {
+        "ref": "genf"
+      },
+      "belege": [
+        "hls-amiel"
+      ]
+    },
+    {
+      "eigenschaft": "gnd",
+      "wert": "118648802",
+      "belege": [
+        "db-amiel"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "hls",
+      "wert": "016053",
+      "belege": [
+        "hls-amiel"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

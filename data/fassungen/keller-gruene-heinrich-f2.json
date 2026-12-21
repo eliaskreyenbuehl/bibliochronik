@@ -1,0 +1,78 @@
+{
+  "id": "keller-gruene-heinrich-f2",
+  "typ": "fassung",
+  "label": "Der grüne Heinrich – zweite Fassung",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "fassung_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich"
+      },
+      "belege": [
+        "wikisource-keller"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "bearbeitung_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f1"
+      },
+      "belege": [
+        "peterlang-gh"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1879–1880",
+      "belege": [
+        "wikisource-keller",
+        "viaf-gh2"
+      ]
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Umarbeitung 1878–1880",
+      "belege": [
+        "peterlang-gh"
+      ]
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Durchgehend in der Ich-Form und chronologisch erzählt",
+      "belege": [
+        "bookbeat-gh2"
+      ],
+      "konfidenz": 0.75
+    },
+    {
+      "eigenschaft": "sprache",
+      "wert": "de",
+      "belege": [],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "thema",
+      "wert": {
+        "ref": "literatur-um-1880"
+      },
+      "belege": [],
+      "methode": "redaktionell"
+    },
+    {
+      "eigenschaft": "viaf",
+      "wert": "295875046",
+      "belege": [
+        "viaf-gh2"
+      ],
+      "konfidenz": 0.9
+    }
+  ]
+}

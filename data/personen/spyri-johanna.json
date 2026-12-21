@@ -1,0 +1,61 @@
+{
+  "id": "spyri-johanna",
+  "typ": "person",
+  "label": "Johanna Spyri",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "lebensdaten",
+      "wert": "1827–1901",
+      "belege": [
+        "db-spyri"
+      ]
+    },
+    {
+      "eigenschaft": "geburtsort",
+      "wert": {
+        "ref": "hirzel"
+      },
+      "belege": [
+        "db-spyri"
+      ]
+    },
+    {
+      "eigenschaft": "sterbeort",
+      "wert": {
+        "ref": "zuerich"
+      },
+      "belege": [
+        "db-spyri"
+      ]
+    },
+    {
+      "eigenschaft": "namensform",
+      "wert": "Heusser, Johanna (geborene)",
+      "belege": [
+        "db-spyri"
+      ]
+    },
+    {
+      "eigenschaft": "gnd",
+      "wert": "118616455",
+      "belege": [
+        "db-spyri"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "hls",
+      "wert": "012304",
+      "belege": [
+        "hls-spyri"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

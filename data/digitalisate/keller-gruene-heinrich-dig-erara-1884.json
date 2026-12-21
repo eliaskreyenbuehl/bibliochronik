@@ -1,0 +1,30 @@
+{
+  "id": "keller-gruene-heinrich-dig-erara-1884",
+  "typ": "digitalisat",
+  "label": "e-rara: 3. Auflage 1884",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "digitalisat_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-a-goeschen-1884"
+      },
+      "belege": [
+        "wikisource-keller"
+      ]
+    },
+    {
+      "eigenschaft": "anbieter",
+      "wert": "e-rara.ch",
+      "belege": [
+        "wikisource-keller"
+      ]
+    }
+  ],
+  "notiz": "Link noch zu ermitteln (OAI/SRU-Abfrage e-rara)."
+}

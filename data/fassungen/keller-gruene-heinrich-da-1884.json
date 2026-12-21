@@ -1,0 +1,46 @@
+{
+  "id": "keller-gruene-heinrich-da-1884",
+  "typ": "fassung",
+  "label": "Den grønne Henriks Roman (dänisch)",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "uebersetzung_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f2"
+      },
+      "belege": [
+        "lexdk-keller"
+      ],
+      "konfidenz": 0.7
+    },
+    {
+      "eigenschaft": "titel",
+      "wert": "Den grønne Henriks Roman",
+      "belege": [
+        "lexdk-keller"
+      ]
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1884",
+      "belege": [
+        "lexdk-keller"
+      ],
+      "konfidenz": 0.8
+    },
+    {
+      "eigenschaft": "sprache",
+      "wert": "da",
+      "belege": [
+        "lexdk-keller"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

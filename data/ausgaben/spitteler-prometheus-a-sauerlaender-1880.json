@@ -1,0 +1,92 @@
+{
+  "id": "spitteler-prometheus-a-sauerlaender-1880",
+  "typ": "ausgabe",
+  "label": "Aarau: Sauerländer, 1880–1881",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "ausgabe_von",
+      "wert": {
+        "ref": "spitteler-prometheus-f1"
+      },
+      "belege": [
+        "encyc-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "verlag",
+      "wert": {
+        "ref": "sauerlaender"
+      },
+      "belege": [
+        "encyc-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "aarau"
+      },
+      "belege": [
+        "encyc-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1880–1881",
+      "belege": [
+        "encyc-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "umfang",
+      "wert": "2 Bände",
+      "belege": [
+        "encyc-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Unter dem Pseudonym Carl Felix Tandem",
+      "belege": [
+        "encyc-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Erster Teil Weihnachten 1880, vordatiert auf 1881",
+      "belege": [
+        "warburg-prometheus"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1881",
+      "belege": [
+        "nobel-spitteler"
+      ],
+      "konfidenz": 0.8
+    },
+    {
+      "eigenschaft": "thema",
+      "wert": {
+        "ref": "anonym-pseudonym"
+      },
+      "belege": [
+        "encyc-spitteler"
+      ]
+    }
+  ]
+}

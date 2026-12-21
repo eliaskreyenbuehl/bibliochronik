@@ -1,0 +1,47 @@
+{
+  "id": "keller-gruene-heinrich-fi",
+  "typ": "fassung",
+  "label": "Viheriä Heikki (finnisch)",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "uebersetzung_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich"
+      },
+      "belege": [
+        "natlibfi-gh"
+      ],
+      "konfidenz": 0.9
+    },
+    {
+      "eigenschaft": "titel",
+      "wert": "Viheriä Heikki",
+      "belege": [
+        "natlibfi-gh"
+      ]
+    },
+    {
+      "eigenschaft": "umfang",
+      "wert": "4 Teile",
+      "belege": [
+        "natlibfi-gh"
+      ],
+      "konfidenz": 0.8
+    },
+    {
+      "eigenschaft": "sprache",
+      "wert": "fi",
+      "belege": [
+        "natlibfi-gh"
+      ],
+      "konfidenz": 1.0
+    }
+  ],
+  "notiz": "Jahr und zugrunde liegende Fassung noch offen."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "keller-gruene-heinrich-dig-dta",
+  "typ": "digitalisat",
+  "label": "Deutsches Textarchiv: Erstausgabe, Bd. 1–4",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "digitalisat_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-a-vieweg-1854"
+      },
+      "belege": [
+        "wikisource-keller",
+        "dta-gh-bd2"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "anbieter",
+      "wert": "Deutsches Textarchiv (BBAW)",
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Volltext und Bilder; Vorlage: Staatsbibliothek zu Berlin, Bibl. Varnhagen",
+      "belege": [
+        "ddb-gh-bd1"
+      ]
+    },
+    {
+      "eigenschaft": "url",
+      "wert": "https://www.deutsche-digitale-bibliothek.de/item/WZEJNQPUSOSLP4WSJCEAR75SFBNPQJQL",
+      "belege": [
+        "ddb-gh-bd1"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "band": "1"
+      }
+    },
+    {
+      "eigenschaft": "url",
+      "wert": "http://hdl.handle.net/21.11120/0000-000C-583D-E",
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "band": "2"
+      }
+    },
+    {
+      "eigenschaft": "url",
+      "wert": "https://www.deutsche-digitale-bibliothek.de/item/KN6YOZWCOUFLBCBIVTQFOYPXSTWSOPD3",
+      "belege": [
+        "ddb-gh-bd3"
+      ],
+      "konfidenz": 1.0,
+      "qualifikatoren": {
+        "band": "3"
+      }
+    },
+    {
+      "eigenschaft": "lizenz",
+      "wert": "CC BY-SA 4.0",
+      "belege": [
+        "dta-gh-bd2"
+      ]
+    },
+    {
+      "eigenschaft": "lizenz",
+      "wert": "CC BY-NC 3.0",
+      "belege": [
+        "europeana-dta-gh"
+      ]
+    }
+  ],
+  "notiz": "Widersprüchliche Lizenzangaben zwischen DTA/CLARIN und Europeana. Band 4 noch ohne Link."
+}

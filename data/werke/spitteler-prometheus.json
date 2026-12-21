@@ -1,0 +1,60 @@
+{
+  "id": "spitteler-prometheus",
+  "typ": "werk",
+  "label": "Prometheus und Epimetheus",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Prometheus und Epimetheus",
+      "belege": [
+        "encyc-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "untertitel",
+      "wert": "Ein Gleichnis",
+      "belege": [
+        "encyc-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "autor",
+      "wert": {
+        "ref": "spitteler-carl"
+      },
+      "belege": [
+        "db-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "gattung",
+      "wert": "Epos",
+      "belege": [
+        "db-spitteler"
+      ]
+    },
+    {
+      "eigenschaft": "sprache",
+      "wert": "de",
+      "belege": [],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "beschreibung",
+      "wert": "Episches Gleichnis in freien Rhythmen; erschien unter Pseudonym und blieb nach Spittelers eigener Aussage ohne Besprechung.",
+      "belege": [
+        "db-spitteler",
+        "nobel-spitteler"
+      ]
+    }
+  ]
+}

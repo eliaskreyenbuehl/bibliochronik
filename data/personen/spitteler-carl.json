@@ -1,0 +1,53 @@
+{
+  "id": "spitteler-carl",
+  "typ": "person",
+  "label": "Carl Spitteler",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "lebensdaten",
+      "wert": "1845–1924",
+      "belege": [
+        "db-spitteler"
+      ]
+    },
+    {
+      "eigenschaft": "geburtsort",
+      "wert": {
+        "ref": "liestal"
+      },
+      "belege": [
+        "db-spitteler"
+      ]
+    },
+    {
+      "eigenschaft": "sterbeort",
+      "wert": {
+        "ref": "luzern"
+      },
+      "belege": [
+        "db-spitteler"
+      ]
+    },
+    {
+      "eigenschaft": "pseudonym",
+      "wert": "Carl Felix Tandem",
+      "belege": [
+        "db-spitteler"
+      ]
+    },
+    {
+      "eigenschaft": "gnd",
+      "wert": "118616277",
+      "belege": [
+        "db-spitteler"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

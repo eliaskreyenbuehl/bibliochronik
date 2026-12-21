@@ -1,0 +1,13 @@
+# Interne Arbeitsnotizen, nicht öffentlich
+about.md
+ANWEISUNG_capitulum.md
+CLAUDE.md
+learnings.md
+usage-log.csv
+
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/

@@ -1,0 +1,39 @@
+{
+  "id": "spyri-heidi-1-dig-dta",
+  "typ": "digitalisat",
+  "label": "Deutsches Textarchiv: Erstausgabe 1880",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "digitalisat_von",
+      "wert": {
+        "ref": "spyri-heidi-1-a-perthes-1880"
+      },
+      "belege": [
+        "ddb-heidi-dta"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "anbieter",
+      "wert": "Deutsches Textarchiv (Vorlage: Staatsbibliothek zu Berlin)",
+      "belege": [
+        "ddb-heidi-dta"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "url",
+      "wert": "https://www.deutsche-digitale-bibliothek.de/item/TTTS5D3VN66MKHSMRBUV2MAJA4TXADKO",
+      "belege": [
+        "ddb-heidi-dta"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "spyri-heidi-1",
+  "typ": "werk",
+  "label": "Heidi's Lehr- und Wanderjahre",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Heidi's Lehr- und Wanderjahre",
+      "belege": [
+        "ddb-heidi-dta"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "autor",
+      "wert": {
+        "ref": "spyri-johanna"
+      },
+      "belege": [
+        "ddb-heidi-dta"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "gattung",
+      "wert": "Kinder- und Jugendbuch",
+      "belege": []
+    },
+    {
+      "eigenschaft": "sprache",
+      "wert": "de",
+      "belege": [],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "beschreibung",
+      "wert": "Erster Teil der Heidi-Geschichte; der zweite Teil «Heidi kann brauchen, was es gelernt hat» folgte 1881.",
+      "belege": [],
+      "konfidenz": 0.85
+    }
+  ]
+}

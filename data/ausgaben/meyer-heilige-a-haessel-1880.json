@@ -1,0 +1,74 @@
+{
+  "id": "meyer-heilige-a-haessel-1880",
+  "typ": "ausgabe",
+  "label": "Leipzig: Haessel, 1880",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "ausgabe_von",
+      "wert": {
+        "ref": "meyer-heilige-f1"
+      },
+      "belege": [
+        "spalinger-meyer"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Erste Buchausgabe",
+      "belege": [
+        "spalinger-meyer"
+      ]
+    },
+    {
+      "eigenschaft": "untertitel",
+      "wert": "Novelle",
+      "belege": [
+        "meyer-briefwechsel"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "verlag",
+      "wert": {
+        "ref": "haessel"
+      },
+      "belege": [
+        "meyer-briefwechsel"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "leipzig"
+      },
+      "belege": [
+        "meyer-briefwechsel"
+      ]
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1880",
+      "belege": [
+        "spalinger-meyer",
+        "meyer-briefwechsel"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Verlagsanzeige Haessels vom Januar 1880 kündigt das Erscheinen «zu Ostern» an.",
+      "belege": [
+        "meyer-briefwechsel"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

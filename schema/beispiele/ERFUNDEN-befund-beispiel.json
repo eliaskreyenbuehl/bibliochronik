@@ -1,0 +1,50 @@
+{
+  "_hinweis": "ERFUNDENES BEISPIEL zur Illustration des Formats. Kein echter Eintrag, keine echte Seitenzahl. Wird nicht gebaut.",
+  "id": "blcs-1880-s000-01",
+  "quelle": {
+    "kuerzel": "blcs",
+    "titel": "Bibliographie und literarische Chronik der Schweiz",
+    "jahrgang": 1880,
+    "band": null,
+    "heft": null,
+    "seite": 0,
+    "seite_scan": null,
+    "spalte": null,
+    "eintrag_nr": null,
+    "rubrik": "[Rubrik wie gedruckt]",
+    "bild_url": null,
+    "iiif_region": null
+  },
+  "eintrag_text": "[wortgetreuer OCR-Text des Eintrags]",
+  "eintrag_text_korrigiert": null,
+  "typ": "neuerscheinung",
+  "sprache": "de",
+  "normalisiert": {
+    "autor_wie_gedruckt": "[wie gedruckt]",
+    "titel": "Der Heilige",
+    "untertitel": "Novelle",
+    "ort": "Leipzig",
+    "verlag": "Haessel",
+    "jahr": 1880,
+    "umfang": null,
+    "format": null,
+    "preis": null
+  },
+  "match": {
+    "ziel": "meyer-heilige-a-haessel-1880",
+    "personen": [
+      "meyer-conrad-ferdinand"
+    ],
+    "relation": "nachweis",
+    "methode": "llm",
+    "konfidenz": 0.9,
+    "begruendung": "Titel, Ort, Verlag und Jahr stimmen mit der Erstausgabe überein.",
+    "kandidat_neu": false
+  },
+  "provenienz": {
+    "erstellt_von": "claude@capitulum",
+    "datum": "2026-12-21",
+    "ocr_engine": null,
+    "geprueft": null
+  }
+}

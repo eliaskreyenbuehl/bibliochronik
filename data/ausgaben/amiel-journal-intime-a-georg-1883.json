@@ -1,0 +1,71 @@
+{
+  "id": "amiel-journal-intime-a-georg-1883",
+  "typ": "ausgabe",
+  "label": "Genève: Georg, 1883–1884",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "ausgabe_von",
+      "wert": {
+        "ref": "amiel-journal-intime-f1"
+      },
+      "belege": [
+        "hls-amiel"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "verlag",
+      "wert": {
+        "ref": "georg"
+      },
+      "belege": [],
+      "konfidenz": 0.6
+    },
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "genf"
+      },
+      "belege": [
+        "gutenberg-amiel"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1883–1884",
+      "belege": [
+        "unige-amiel"
+      ]
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1882–1884",
+      "belege": [
+        "hls-amiel"
+      ]
+    },
+    {
+      "eigenschaft": "umfang",
+      "wert": "2 Bände",
+      "belege": [
+        "hls-amiel"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Erster Band Ende Dezember 1882 in Genf erschienen",
+      "belege": [
+        "gutenberg-amiel"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

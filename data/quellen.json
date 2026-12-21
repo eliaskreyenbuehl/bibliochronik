@@ -1,0 +1,207 @@
+{
+  "dta-gh-bd2": {
+    "titel": "Deutsches Textarchiv: Keller, Der grüne Heinrich, Bd. 2, Braunschweig 1854 (CLARIN-Metadaten)",
+    "url": "https://clarin.bbaw.de:8088/fedora/objects/dta:579/datastreams/cmdi/content",
+    "abgerufen": "2026-12-21"
+  },
+  "ddb-gh-bd1": {
+    "titel": "DDB: Der grüne Heinrich, Bd. 1, Braunschweig: Vieweg 1854 (DTA)",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/WZEJNQPUSOSLP4WSJCEAR75SFBNPQJQL",
+    "abgerufen": "2026-12-21"
+  },
+  "ddb-gh-bd3": {
+    "titel": "DDB: Der grüne Heinrich, Bd. 3, Braunschweig: Vieweg 1854 (DTA)",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/KN6YOZWCOUFLBCBIVTQFOYPXSTWSOPD3",
+    "abgerufen": "2026-12-21"
+  },
+  "europeana-dta-gh": {
+    "titel": "Europeana: DTA-Digitalisat Der grüne Heinrich 1854",
+    "url": "https://data.europeana.eu/en/item/2048605/data_item_bbaw_dta_16746",
+    "abgerufen": "2026-12-21"
+  },
+  "wikisource-keller": {
+    "titel": "Wikisource: Gottfried Keller (Werkverzeichnis mit Digitalisaten)",
+    "url": "https://de.wikisource.org/wiki/Gottfried_Keller",
+    "abgerufen": "2026-12-21"
+  },
+  "grenzboten-1880": {
+    "titel": "Die Grenzboten, 1880, III. Quartal (PDF, SuUB Bremen)",
+    "url": "https://brema.suub.uni-bremen.de/grenzboten/download/pdf/174589",
+    "abgerufen": "2026-12-21"
+  },
+  "wp-green-henry": {
+    "titel": "Wikipedia (en): Green Henry",
+    "url": "https://en.wikipedia.org/wiki/Green_Henry",
+    "abgerufen": "2026-12-21"
+  },
+  "peterlang-gh": {
+    "titel": "Peter Lang: Studie zur Umarbeitung des Grünen Heinrich",
+    "url": "https://www.peterlang.com/document/1073883",
+    "abgerufen": "2026-12-21"
+  },
+  "bookbeat-gh2": {
+    "titel": "Verlagsbeschreibung: Der grüne Heinrich (Zweite Fassung)",
+    "url": "https://bookbeat.com/es/book/der-grune-heinrich-zweite-fassung-410525",
+    "abgerufen": "2026-12-21"
+  },
+  "viaf-gh2": {
+    "titel": "VIAF-Werk: Keller, Der grüne Heinrich 1879–1880",
+    "url": "https://viaf.org/viaf/295875046",
+    "abgerufen": "2026-12-21"
+  },
+  "inventaire-gh": {
+    "titel": "inventaire.io: wd:Q1198871 (Green Henry)",
+    "url": "https://inventaire.io/entity/wd:Q1198871",
+    "abgerufen": "2026-12-21"
+  },
+  "lexdk-keller": {
+    "titel": "Lex.dk: Gottfried Keller",
+    "url": "https://lex.dk/Gottfried_Keller",
+    "abgerufen": "2026-12-21"
+  },
+  "sla-fraenkel-bd1": {
+    "titel": "HelveticArchives: SLA-Fraenkel-D-12-M-6-007",
+    "url": "https://www.helveticarchives.ch/detail.aspx?ID=1982861",
+    "abgerufen": "2026-12-21"
+  },
+  "sla-fraenkel-bd2": {
+    "titel": "HelveticArchives: SLA-Fraenkel-D-12-M-6-008",
+    "url": "https://www.helveticarchives.admin.ch/detail.aspx?ID=1982863",
+    "abgerufen": "2026-12-21"
+  },
+  "sla-fraenkel-bd3": {
+    "titel": "HelveticArchives: SLA-Fraenkel-D-12-M-6-009",
+    "url": "https://www.helveticarchives.admin.ch/detail.aspx?ID=1982872",
+    "abgerufen": "2026-12-21"
+  },
+  "utz-fenster": {
+    "titel": "De Gruyter Brill: Utz, Verengte Aussichten, neuer Glanz",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110698794-008/pdf",
+    "abgerufen": "2026-12-21"
+  },
+  "gkg-2008": {
+    "titel": "Gottfried Keller-Gesellschaft, Jahresbericht (ZORA/ZOP, PDF)",
+    "url": "https://www.zop.zb.uzh.ch/bitstream/123456789/4446/1/990056458180205508-2008.pdf",
+    "abgerufen": "2026-12-21"
+  },
+  "gkg-1982": {
+    "titel": "Gottfried Keller-Gesellschaft, 51. Jahresbericht 1982 (ZOP, PDF)",
+    "url": "https://www.zop.zb.uzh.ch/bitstream/123456789/4726/1/990009761360205508-1982.pdf",
+    "abgerufen": "2026-12-21"
+  },
+  "mpdl-diskurse": {
+    "titel": "MPDL eBooks: Roman aus Diskursen",
+    "url": "https://ebooks.mpdl.mpg.de/ebooks/Record/EB000916144",
+    "abgerufen": "2026-12-21"
+  },
+  "natlibfi-gh": {
+    "titel": "Nationalbibliothek Finnland, Linked Data: Der Grüne Heinrich",
+    "url": "https://data.nationallibrary.fi/bib/me/W00034594701",
+    "abgerufen": "2026-12-21"
+  },
+  "ddb-lebensbuch": {
+    "titel": "DDB: Der grüne Heinrich. Gottfried Kellers Lebensbuch – neu gelesen",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/4LKYWB4GNA22FQIUBXSLXQ7ZLWWDZ7GR",
+    "abgerufen": "2026-12-21"
+  },
+  "db-keller": {
+    "titel": "Deutsche Biographie: Keller, Gottfried",
+    "url": "https://www.deutsche-biographie.de/11856109X.html",
+    "abgerufen": "2026-12-21"
+  },
+  "relbib-keller": {
+    "titel": "RelBib-Normsatz Keller (mit Wikidata-ID)",
+    "url": "https://relbib.de/AuthorityRecord/133466787",
+    "abgerufen": "2026-12-21"
+  },
+  "hls-keller": {
+    "titel": "HLS: Keller, Gottfried",
+    "url": "https://hls-dhs-dss.ch/de/articles/012024/2012-05-31/",
+    "abgerufen": "2026-12-21"
+  },
+  "db-meyer": {
+    "titel": "Deutsche Biographie: Meyer, Conrad Ferdinand",
+    "url": "https://www.deutsche-biographie.de/sfz62776.html",
+    "abgerufen": "2026-12-21"
+  },
+  "hls-meyer": {
+    "titel": "HLS: Meyer, Conrad Ferdinand",
+    "url": "https://hls-dhs-dss.ch/de/articles/012110/2009-11-05/",
+    "abgerufen": "2026-12-21"
+  },
+  "db-spyri": {
+    "titel": "Deutsche Biographie: Spyri, Johanna",
+    "url": "https://www.deutsche-biographie.de/sfz34626.html",
+    "abgerufen": "2026-12-21"
+  },
+  "hls-spyri": {
+    "titel": "HLS: Spyri, Johanna",
+    "url": "https://hls-dhs-dss.ch/de/articles/012304/2013-01-10/",
+    "abgerufen": "2026-12-21"
+  },
+  "db-spitteler": {
+    "titel": "Deutsche Biographie: Spitteler, Carl",
+    "url": "https://www.deutsche-biographie.de/118616277.html",
+    "abgerufen": "2026-12-21"
+  },
+  "nobel-spitteler": {
+    "titel": "Nobelprize.org: Carl Spitteler, Biographical",
+    "url": "https://nobelprize.org/prizes/literature/1919/spitteler/biographical",
+    "abgerufen": "2026-12-21"
+  },
+  "db-amiel": {
+    "titel": "Deutsche Biographie: Amiel, Henri Frédéric",
+    "url": "https://www.deutsche-biographie.de/118648802.html",
+    "abgerufen": "2026-12-21"
+  },
+  "hls-amiel": {
+    "titel": "HLS: Amiel, Henri-Frédéric",
+    "url": "https://hls-dhs-dss.ch/de/articles/016053/2001-07-09/",
+    "abgerufen": "2026-12-21"
+  },
+  "spalinger-meyer": {
+    "titel": "Spalinger: Autonomie und Providenz (BORIS, PDF)",
+    "url": "https://boris.unibe.ch/171433/1/Spalinger_Autonomie_und_Providenz.pdf",
+    "abgerufen": "2026-12-21"
+  },
+  "meyer-briefwechsel": {
+    "titel": "C. F. Meyers Briefwechsel, Bd. 4.3 (Leseprobe, PDF)",
+    "url": "https://download.e-bookshelf.de/download/0003/5422/16/L-G-0003542216-0006811430.pdf",
+    "abgerufen": "2026-12-21"
+  },
+  "ddb-heidi-dta": {
+    "titel": "DDB: Heidi's Lehr- und Wanderjahre, Gotha: Perthes 1880 (DTA)",
+    "url": "https://www.deutsche-digitale-bibliothek.de/item/TTTS5D3VN66MKHSMRBUV2MAJA4TXADKO?lang=en",
+    "abgerufen": "2026-12-21"
+  },
+  "byu-heidi": {
+    "titel": "BYU ScholarsArchive: Heidis Lehr- und Wanderjahre (Erstdruck anonym)",
+    "url": "https://scholarsarchive.byu.edu/sophiefiction/128",
+    "abgerufen": "2026-12-21"
+  },
+  "warburg-prometheus": {
+    "titel": "Spitteler, Prometheus und Epimetheus, Jena 1920 (Vorwort, PDF)",
+    "url": "https://resources.warburg.sas.ac.uk/pdf/eeh1965.p65b2271736.pdf",
+    "abgerufen": "2026-12-21"
+  },
+  "encyc-spitteler": {
+    "titel": "Encyclopedia.com: Spitteler, Carl",
+    "url": "https://encyclopedia.com/arts/culture-magazines/spitteler-carl-24-april-1845-29-december-1924",
+    "abgerufen": "2026-12-21"
+  },
+  "wp-spitteler": {
+    "titel": "Wikipedia (en): Carl Spitteler",
+    "url": "https://en.wikipedia.org/wiki/Carl_Spitteler",
+    "abgerufen": "2026-12-21"
+  },
+  "gutenberg-amiel": {
+    "titel": "Project Gutenberg: Amiel's Journal (Einleitung)",
+    "url": "https://www.gutenberg.org/ebooks/8545",
+    "abgerufen": "2026-12-21"
+  },
+  "unige-amiel": {
+    "titel": "Université de Genève, Campus: Henri-Frédéric Amiel",
+    "url": "https://www.unige.ch/campus/numeros/111/tetechercheuse/",
+    "abgerufen": "2026-12-21"
+  }
+}

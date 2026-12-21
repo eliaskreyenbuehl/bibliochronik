@@ -1,0 +1,22 @@
+{
+  "id": "vieweg",
+  "typ": "verlag",
+  "label": "Friedrich Vieweg und Sohn",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "sitz",
+      "wert": {
+        "ref": "braunschweig"
+      },
+      "belege": [
+        "ddb-gh-bd1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "spitteler-prometheus-f2",
+  "typ": "fassung",
+  "label": "Prometheus der Dulder (Neufassung 1924)",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "fassung_von",
+      "wert": {
+        "ref": "spitteler-prometheus"
+      },
+      "belege": [
+        "wp-spitteler"
+      ],
+      "konfidenz": 0.7
+    },
+    {
+      "eigenschaft": "bearbeitung_von",
+      "wert": {
+        "ref": "spitteler-prometheus-f1"
+      },
+      "belege": [
+        "wp-spitteler"
+      ]
+    },
+    {
+      "eigenschaft": "titel",
+      "wert": "Prometheus der Dulder",
+      "belege": [
+        "wp-spitteler"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1924",
+      "belege": [
+        "wp-spitteler"
+      ],
+      "konfidenz": 1.0
+    }
+  ],
+  "notiz": "Ob Neufassung oder eigenständiges Werk, ist eine Modellierungsentscheidung."
+}

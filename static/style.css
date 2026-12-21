@@ -1,0 +1,89 @@
+:root {
+  --text: #1d1d1b;
+  --leise: #5f5f5a;
+  --linie: #d9d6cf;
+  --flaeche: #f6f4ef;
+  --akzent: #8a2c1f;
+  --offen: #9a6a00;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body { margin: 0; color: var(--text); background: #fff; font-family: var(--serif); line-height: 1.55; }
+a { color: var(--akzent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+
+.kopf { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: baseline; justify-content: space-between;
+  padding: 1rem clamp(1rem, 4vw, 3rem); border-bottom: 1px solid var(--linie); font-family: var(--sans); }
+.logo { font-weight: 600; color: var(--text); text-decoration: none; letter-spacing: .01em; }
+.kopf nav a { margin-left: 1.2rem; font-size: .92rem; }
+.kopf nav a:first-child { margin-left: 0; }
+.brotkrumen { padding: .6rem clamp(1rem, 4vw, 3rem); font-family: var(--sans); font-size: .82rem; color: var(--leise); }
+
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2rem) 3rem; }
+h1 { font-size: 2.1rem; line-height: 1.15; margin: .2rem 0 .3rem; font-weight: 600; }
+h1 cite { font-style: normal; }
+h2 { font-family: var(--sans); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--leise);
+  margin: 2.2rem 0 .7rem; padding-bottom: .3rem; border-bottom: 1px solid var(--linie); font-weight: 600; }
+h3.jahr { font-family: var(--sans); font-size: 1rem; margin: 1.2rem 0 .3rem; }
+.typ { font-family: var(--sans); font-size: .8rem; color: var(--leise); margin: 0; letter-spacing: .03em; }
+.untertitel { font-size: 1.1rem; color: var(--leise); margin: 0 0 .4rem; }
+.autoren { font-size: 1.1rem; margin: .2rem 0 0; }
+.beschreibung { font-size: 1.05rem; }
+.markierung { font-family: var(--sans); font-size: .68rem; border: 1px solid var(--linie); border-radius: 3px; padding: 0 .3rem; color: var(--leise); vertical-align: middle; }
+
+dl.tabelle { display: grid; grid-template-columns: max-content 1fr; gap: .25rem 1.2rem; margin: 0; }
+dl.tabelle dt { font-family: var(--sans); font-size: .85rem; color: var(--leise); }
+dl.tabelle dd { margin: 0; }
+.anmerkungen { color: var(--leise); font-size: .95rem; padding-left: 1.1rem; }
+
+ul.werkliste { list-style: none; padding: 0; margin: 0; }
+.werkzeile { padding: .45rem 0; border-bottom: 1px dotted var(--linie); }
+.werkzeile cite { font-style: italic; }
+.nebeninfo { display: block; font-family: var(--sans); font-size: .82rem; color: var(--leise); }
+.schlagwoerter .nebeninfo { display: inline; }
+
+ul.schlagwoerter { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+ul.schlagwoerter li { background: var(--flaeche); border-radius: 4px; padding: .2rem .6rem; font-family: var(--sans); font-size: .88rem; }
+
+ul.karten { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .8rem; }
+ul.karten li { border: 1px solid var(--linie); border-radius: 6px; padding: .8rem 1rem; }
+
+ul.normdaten { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-family: var(--sans); font-size: .9rem; }
+.offen { color: var(--offen); }
+.leer { color: var(--leise); font-style: italic; }
+
+.befund { border-left: 3px solid var(--akzent); background: var(--flaeche); padding: .7rem 1rem; margin: .8rem 0; }
+.befund header { font-family: var(--sans); font-size: .88rem; }
+.befund .rubrik { display: block; color: var(--leise); }
+.befund blockquote { margin: .5rem 0; font-size: 1rem; }
+
+.klein, .klein p, .klein li { font-size: .85rem; color: var(--leise); font-family: var(--sans); }
+.fuss { border-top: 1px solid var(--linie); padding: 1rem clamp(1rem, 4vw, 3rem); font-family: var(--sans); font-size: .8rem; color: var(--leise); }
+.fuss p { margin: .2rem 0; }
+
+/* --- Datenmodell v2 --- */
+.nebeninfo.inline { display: inline; }
+.kontext { font-family: var(--sans); font-size: .82rem; color: var(--leise); margin-bottom: 1rem; }
+ol.baum { list-style: none; padding: 0; margin: 0; counter-reset: f; }
+ol.baum > li { border-left: 2px solid var(--linie); padding: .2rem 0 .6rem 1rem; margin-bottom: .8rem; }
+.knoten { margin: 0; font-size: 1.08rem; font-weight: 600; }
+.rel { margin: .15rem 0; font-size: .92rem; color: var(--leise); }
+ul.ausgaben { list-style: none; padding: 0; margin: .4rem 0 0; }
+ul.ausgaben > li { padding: .3rem 0 .3rem .8rem; border-left: 1px dotted var(--linie); }
+ul.unter { list-style: none; padding-left: 1rem; margin: .2rem 0 0; font-size: .92rem; }
+table.aussagen { width: 100%; border-collapse: collapse; }
+table.aussagen th { text-align: left; vertical-align: top; font-family: var(--sans); font-weight: 500; font-size: .85rem; color: var(--leise); padding: .3rem 1rem .3rem 0; white-space: nowrap; width: 9rem; }
+table.aussagen td { padding: .3rem 0; border-bottom: 1px dotted var(--linie); }
+sup.fn { font-family: var(--sans); font-size: .7rem; margin-left: .1rem; }
+sup.fn a { text-decoration: none; }
+.marke, .marke-ok, .marke-unsicher { font-family: var(--sans); font-size: .68rem; border-radius: 3px; padding: 0 .3rem; vertical-align: middle; white-space: nowrap; }
+.marke { border: 1px solid var(--linie); color: var(--leise); }
+.marke-ok { background: #e6f0e3; color: #2f5d2a; }
+.marke-unsicher { background: #fbf0d9; color: var(--offen); }
+.quali { color: var(--leise); font-size: .9rem; }
+.warnung { background: #fbf0d9; border-left: 3px solid var(--offen); padding: .5rem .8rem; font-family: var(--sans); font-size: .88rem; }
+.belege ol { font-family: var(--sans); font-size: .85rem; padding-left: 1.4rem; }
+.belege li { margin: .2rem 0; }
+code { font-size: .8rem; }

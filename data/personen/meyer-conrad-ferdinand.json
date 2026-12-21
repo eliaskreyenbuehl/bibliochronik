@@ -1,0 +1,54 @@
+{
+  "id": "meyer-conrad-ferdinand",
+  "typ": "person",
+  "label": "Conrad Ferdinand Meyer",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "lebensdaten",
+      "wert": "1825–1898",
+      "belege": [
+        "db-meyer"
+      ]
+    },
+    {
+      "eigenschaft": "geburtsort",
+      "wert": {
+        "ref": "zuerich"
+      },
+      "belege": [
+        "db-meyer"
+      ]
+    },
+    {
+      "eigenschaft": "sterbeort",
+      "wert": {
+        "ref": "kilchberg"
+      },
+      "belege": [
+        "db-meyer"
+      ]
+    },
+    {
+      "eigenschaft": "gnd",
+      "wert": "118581775",
+      "belege": [
+        "db-meyer"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "hls",
+      "wert": "012110",
+      "belege": [
+        "hls-meyer"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

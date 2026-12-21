@@ -1,0 +1,58 @@
+{# Link auf eine Entität #}
+{% macro lnk(x, root) -%}<a href="{{ href(x, root) }}">{{ x.label }}</a>{%- endmacro %}
+
+{# Belegnummern als hochgestellte Links #}
+{% macro fus(a, fn) -%}
+{%- set nrs = fn(a) -%}
+{%- if nrs %}<sup class="fn">{% for n in nrs %}<a href="#beleg-{{ n }}">{{ n }}</a>{% if not loop.last %},{% endif %}{% endfor %}</sup>{% endif -%}
+{%- endmacro %}
+
+{# Statusmarke einer Aussage #}
+{% macro status(a) -%}
+{%- if a.geprueft %}<span class="marke-ok" title="geprüft von {{ a.geprueft }}">geprüft</span>
+{%- elif a.konfidenz is not none and a.konfidenz < 0.8 %}<span class="marke-unsicher" title="Konfidenz {{ a.konfidenz }}">unsicher</span>{% endif -%}
+{%- if a.methode == 'llm' %} <span class="marke">KI</span>{% endif -%}
+{%- endmacro %}
+
+{# Wert einer Aussage darstellen #}
+{% macro wert(a, root) -%}
+{%- set d = D.eig[a.eigenschaft] -%}
+{%- if d.typ == 'ref' -%}{{ lnk(D.ent[a.wert.ref], root) }}
+{%- elif d.typ == 'url' -%}<a href="{{ a.wert }}">{{ a.wert.split('/')[2] }}</a>
+{%- elif d.typ == 'id' and d.get('url') -%}<a href="{{ d.url.format(a.wert) }}">{{ a.wert }}</a>
+{%- elif a.eigenschaft == 'sprache' -%}{{ SPRACHEN.get(a.wert, a.wert) }}
+{%- else -%}{{ a.wert }}{%- endif -%}
+{%- if a.qualifikatoren %} <span class="quali">({% for k, v in a.qualifikatoren.items() %}{{ k|capitalize }} {{ v }}{% if not loop.last %}, {% endif %}{% endfor %})</span>{% endif -%}
+{%- endmacro %}
+
+{# Kurzzeile für Ausgaben #}
+{% macro ausgabe_kurz(x, root, fn) -%}
+{{ lnk(x, root) }}
+{%- set art = D.wert(x, 'art') %}{% if art %} <span class="nebeninfo inline">· {{ art }}</span>{% endif %}
+{%- endmacro %}
+
+{# Tabelle aller Aussagen #}
+{% macro aussagen_tabelle(e, root, fn, ohne=[]) -%}
+<table class="aussagen">
+  <tbody>
+  {% for a in e.aussagen if a.eigenschaft not in ohne %}
+    <tr>
+      <th scope="row">{{ D.eig[a.eigenschaft].label }}</th>
+      <td>{{ wert(a, root) }}{{ fus(a, fn) }} {{ status(a) }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{%- endmacro %}
+
+{% macro befund_karte(b, root) -%}
+<article class="befund" id="{{ b.id }}">
+  <header><strong>{{ b.quelle.titel }}</strong>, Jg. {{ b.quelle.jahrgang }}, S. {{ b.quelle.seite }}{% if b.quelle.eintrag_nr %}, Nr. {{ b.quelle.eintrag_nr }}{% endif %}
+  {% if b.quelle.rubrik %}<span class="rubrik">Rubrik: {{ b.quelle.rubrik }}</span>{% endif %}</header>
+  <blockquote>{{ b.eintrag_text_korrigiert or b.eintrag_text }}</blockquote>
+  <p class="nebeninfo">Typ: {{ b.typ }} · Zuordnung: {{ b.match.methode }}, Konfidenz {{ '%.2f'|format(b.match.konfidenz) }}
+  {% if b.match.ziel in D.ent %} · betrifft {{ lnk(D.ent[b.match.ziel], root) }}{% endif %}
+  {% if b.quelle.iiif_region or b.quelle.bild_url %} · <a href="{{ b.quelle.iiif_region or b.quelle.bild_url }}">Scan</a>{% endif %}
+  · {% if b.provenienz.geprueft %}geprüft{% else %}<span class="offen">ungeprüft</span>{% endif %}</p>
+</article>
+{%- endmacro %}

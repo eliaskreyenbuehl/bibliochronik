@@ -1,0 +1,3947 @@
+{
+ "eigenschaften": {
+  "titel": {
+   "label": "Titel",
+   "typ": "text",
+   "wikidata": "P1476"
+  },
+  "untertitel": {
+   "label": "Untertitel",
+   "typ": "text",
+   "wikidata": "P1680"
+  },
+  "beschreibung": {
+   "label": "Beschreibung",
+   "typ": "text"
+  },
+  "gattung": {
+   "label": "Gattung",
+   "typ": "text",
+   "wikidata": "P136"
+  },
+  "sprache": {
+   "label": "Sprache",
+   "typ": "text",
+   "wikidata": "P407"
+  },
+  "jahr": {
+   "label": "Jahr",
+   "typ": "text",
+   "wikidata": "P577"
+  },
+  "art": {
+   "label": "Art",
+   "typ": "text"
+  },
+  "merkmal": {
+   "label": "Merkmal",
+   "typ": "text"
+  },
+  "autor": {
+   "label": "Autor:in",
+   "typ": "ref",
+   "ziel": [
+    "person"
+   ],
+   "invers": "Verfasst",
+   "wikidata": "P50"
+  },
+  "fassung_von": {
+   "label": "Fassung von",
+   "typ": "ref",
+   "ziel": [
+    "werk"
+   ],
+   "invers": "Fassungen",
+   "wikidata": "P629"
+  },
+  "bearbeitung_von": {
+   "label": "Bearbeitung von",
+   "typ": "ref",
+   "ziel": [
+    "fassung"
+   ],
+   "invers": "Bearbeitet in",
+   "wikidata": "P144"
+  },
+  "uebersetzung_von": {
+   "label": "Übersetzung von",
+   "typ": "ref",
+   "ziel": [
+    "fassung",
+    "werk"
+   ],
+   "invers": "Übersetzungen",
+   "wikidata": "P629"
+  },
+  "ausgabe_von": {
+   "label": "Ausgabe von",
+   "typ": "ref",
+   "ziel": [
+    "fassung"
+   ],
+   "invers": "Ausgaben",
+   "wikidata": "P629"
+  },
+  "digitalisat_von": {
+   "label": "Digitalisat von",
+   "typ": "ref",
+   "ziel": [
+    "ausgabe"
+   ],
+   "invers": "Digitalisate"
+  },
+  "exemplar_von": {
+   "label": "Exemplar von",
+   "typ": "ref",
+   "ziel": [
+    "ausgabe"
+   ],
+   "invers": "Exemplare"
+  },
+  "verlag": {
+   "label": "Verlag",
+   "typ": "ref",
+   "ziel": [
+    "verlag"
+   ],
+   "invers": "Verlegte Ausgaben",
+   "wikidata": "P123"
+  },
+  "erscheinungsort": {
+   "label": "Erscheinungsort",
+   "typ": "ref",
+   "ziel": [
+    "ort"
+   ],
+   "invers": "Hier erschienen",
+   "wikidata": "P291"
+  },
+  "erschienen_in": {
+   "label": "Erschienen in",
+   "typ": "ref",
+   "ziel": [
+    "periodikum"
+   ],
+   "invers": "Darin erschienen",
+   "wikidata": "P1433"
+  },
+  "bespricht": {
+   "label": "Bespricht",
+   "typ": "ref",
+   "invers": "Besprochen in",
+   "wikidata": "P921"
+  },
+  "handelt_von": {
+   "label": "Handelt von",
+   "typ": "ref",
+   "invers": "Literatur darüber",
+   "wikidata": "P921"
+  },
+  "erwaehnt": {
+   "label": "Erwähnt",
+   "typ": "ref",
+   "invers": "Erwähnt in"
+  },
+  "thema": {
+   "label": "Thema",
+   "typ": "ref",
+   "ziel": [
+    "thema"
+   ],
+   "invers": "Zugeordnet"
+  },
+  "geburtsort": {
+   "label": "Geburtsort",
+   "typ": "ref",
+   "ziel": [
+    "ort"
+   ],
+   "invers": "Hier geboren",
+   "wikidata": "P19"
+  },
+  "sterbeort": {
+   "label": "Sterbeort",
+   "typ": "ref",
+   "ziel": [
+    "ort"
+   ],
+   "invers": "Hier gestorben",
+   "wikidata": "P20"
+  },
+  "sitz": {
+   "label": "Sitz",
+   "typ": "ref",
+   "ziel": [
+    "ort"
+   ],
+   "invers": "Verlage mit Sitz hier",
+   "wikidata": "P159"
+  },
+  "lebensdaten": {
+   "label": "Lebensdaten",
+   "typ": "text"
+  },
+  "pseudonym": {
+   "label": "Pseudonym",
+   "typ": "text",
+   "wikidata": "P742"
+  },
+  "namensform": {
+   "label": "Namensform",
+   "typ": "text"
+  },
+  "umfang": {
+   "label": "Umfang",
+   "typ": "text"
+  },
+  "auflage": {
+   "label": "Auflage",
+   "typ": "text",
+   "wikidata": "P393"
+  },
+  "seiten": {
+   "label": "Seiten",
+   "typ": "text",
+   "wikidata": "P304"
+  },
+  "anbieter": {
+   "label": "Anbieter",
+   "typ": "text"
+  },
+  "lizenz": {
+   "label": "Lizenz",
+   "typ": "text",
+   "wikidata": "P275"
+  },
+  "standort": {
+   "label": "Standort",
+   "typ": "text"
+  },
+  "signatur": {
+   "label": "Signatur",
+   "typ": "text",
+   "wikidata": "P217"
+  },
+  "url": {
+   "label": "Online",
+   "typ": "url"
+  },
+  "gnd": {
+   "label": "GND",
+   "typ": "id",
+   "url": "https://d-nb.info/gnd/{}",
+   "wikidata": "P227"
+  },
+  "hls": {
+   "label": "HLS",
+   "typ": "id",
+   "url": "https://hls-dhs-dss.ch/de/articles/{}/",
+   "wikidata": "P902"
+  },
+  "wikidata": {
+   "label": "Wikidata",
+   "typ": "id",
+   "url": "https://www.wikidata.org/wiki/{}"
+  },
+  "viaf": {
+   "label": "VIAF",
+   "typ": "id",
+   "url": "https://viaf.org/viaf/{}",
+   "wikidata": "P214"
+  },
+  "doi": {
+   "label": "DOI",
+   "typ": "id",
+   "url": "https://doi.org/{}",
+   "wikidata": "P356"
+  },
+  "isbn": {
+   "label": "ISBN",
+   "typ": "id",
+   "wikidata": "P212"
+  }
+ },
+ "quellen": {
+  "dta-gh-bd2": {
+   "titel": "Deutsches Textarchiv: Keller, Der grüne Heinrich, Bd. 2, Braunschweig 1854 (CLARIN-Metadaten)",
+   "url": "https://clarin.bbaw.de:8088/fedora/objects/dta:579/datastreams/cmdi/content",
+   "abgerufen": "2026-12-21"
+  },
+  "ddb-gh-bd1": {
+   "titel": "DDB: Der grüne Heinrich, Bd. 1, Braunschweig: Vieweg 1854 (DTA)",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/WZEJNQPUSOSLP4WSJCEAR75SFBNPQJQL",
+   "abgerufen": "2026-12-21"
+  },
+  "ddb-gh-bd3": {
+   "titel": "DDB: Der grüne Heinrich, Bd. 3, Braunschweig: Vieweg 1854 (DTA)",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/KN6YOZWCOUFLBCBIVTQFOYPXSTWSOPD3",
+   "abgerufen": "2026-12-21"
+  },
+  "europeana-dta-gh": {
+   "titel": "Europeana: DTA-Digitalisat Der grüne Heinrich 1854",
+   "url": "https://data.europeana.eu/en/item/2048605/data_item_bbaw_dta_16746",
+   "abgerufen": "2026-12-21"
+  },
+  "wikisource-keller": {
+   "titel": "Wikisource: Gottfried Keller (Werkverzeichnis mit Digitalisaten)",
+   "url": "https://de.wikisource.org/wiki/Gottfried_Keller",
+   "abgerufen": "2026-12-21"
+  },
+  "grenzboten-1880": {
+   "titel": "Die Grenzboten, 1880, III. Quartal (PDF, SuUB Bremen)",
+   "url": "https://brema.suub.uni-bremen.de/grenzboten/download/pdf/174589",
+   "abgerufen": "2026-12-21"
+  },
+  "wp-green-henry": {
+   "titel": "Wikipedia (en): Green Henry",
+   "url": "https://en.wikipedia.org/wiki/Green_Henry",
+   "abgerufen": "2026-12-21"
+  },
+  "peterlang-gh": {
+   "titel": "Peter Lang: Studie zur Umarbeitung des Grünen Heinrich",
+   "url": "https://www.peterlang.com/document/1073883",
+   "abgerufen": "2026-12-21"
+  },
+  "bookbeat-gh2": {
+   "titel": "Verlagsbeschreibung: Der grüne Heinrich (Zweite Fassung)",
+   "url": "https://bookbeat.com/es/book/der-grune-heinrich-zweite-fassung-410525",
+   "abgerufen": "2026-12-21"
+  },
+  "viaf-gh2": {
+   "titel": "VIAF-Werk: Keller, Der grüne Heinrich 1879–1880",
+   "url": "https://viaf.org/viaf/295875046",
+   "abgerufen": "2026-12-21"
+  },
+  "inventaire-gh": {
+   "titel": "inventaire.io: wd:Q1198871 (Green Henry)",
+   "url": "https://inventaire.io/entity/wd:Q1198871",
+   "abgerufen": "2026-12-21"
+  },
+  "lexdk-keller": {
+   "titel": "Lex.dk: Gottfried Keller",
+   "url": "https://lex.dk/Gottfried_Keller",
+   "abgerufen": "2026-12-21"
+  },
+  "sla-fraenkel-bd1": {
+   "titel": "HelveticArchives: SLA-Fraenkel-D-12-M-6-007",
+   "url": "https://www.helveticarchives.ch/detail.aspx?ID=1982861",
+   "abgerufen": "2026-12-21"
+  },
+  "sla-fraenkel-bd2": {
+   "titel": "HelveticArchives: SLA-Fraenkel-D-12-M-6-008",
+   "url": "https://www.helveticarchives.admin.ch/detail.aspx?ID=1982863",
+   "abgerufen": "2026-12-21"
+  },
+  "sla-fraenkel-bd3": {
+   "titel": "HelveticArchives: SLA-Fraenkel-D-12-M-6-009",
+   "url": "https://www.helveticarchives.admin.ch/detail.aspx?ID=1982872",
+   "abgerufen": "2026-12-21"
+  },
+  "utz-fenster": {
+   "titel": "De Gruyter Brill: Utz, Verengte Aussichten, neuer Glanz",
+   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110698794-008/pdf",
+   "abgerufen": "2026-12-21"
+  },
+  "gkg-2008": {
+   "titel": "Gottfried Keller-Gesellschaft, Jahresbericht (ZORA/ZOP, PDF)",
+   "url": "https://www.zop.zb.uzh.ch/bitstream/123456789/4446/1/990056458180205508-2008.pdf",
+   "abgerufen": "2026-12-21"
+  },
+  "gkg-1982": {
+   "titel": "Gottfried Keller-Gesellschaft, 51. Jahresbericht 1982 (ZOP, PDF)",
+   "url": "https://www.zop.zb.uzh.ch/bitstream/123456789/4726/1/990009761360205508-1982.pdf",
+   "abgerufen": "2026-12-21"
+  },
+  "mpdl-diskurse": {
+   "titel": "MPDL eBooks: Roman aus Diskursen",
+   "url": "https://ebooks.mpdl.mpg.de/ebooks/Record/EB000916144",
+   "abgerufen": "2026-12-21"
+  },
+  "natlibfi-gh": {
+   "titel": "Nationalbibliothek Finnland, Linked Data: Der Grüne Heinrich",
+   "url": "https://data.nationallibrary.fi/bib/me/W00034594701",
+   "abgerufen": "2026-12-21"
+  },
+  "ddb-lebensbuch": {
+   "titel": "DDB: Der grüne Heinrich. Gottfried Kellers Lebensbuch – neu gelesen",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/4LKYWB4GNA22FQIUBXSLXQ7ZLWWDZ7GR",
+   "abgerufen": "2026-12-21"
+  },
+  "db-keller": {
+   "titel": "Deutsche Biographie: Keller, Gottfried",
+   "url": "https://www.deutsche-biographie.de/11856109X.html",
+   "abgerufen": "2026-12-21"
+  },
+  "relbib-keller": {
+   "titel": "RelBib-Normsatz Keller (mit Wikidata-ID)",
+   "url": "https://relbib.de/AuthorityRecord/133466787",
+   "abgerufen": "2026-12-21"
+  },
+  "hls-keller": {
+   "titel": "HLS: Keller, Gottfried",
+   "url": "https://hls-dhs-dss.ch/de/articles/012024/2012-05-31/",
+   "abgerufen": "2026-12-21"
+  },
+  "db-meyer": {
+   "titel": "Deutsche Biographie: Meyer, Conrad Ferdinand",
+   "url": "https://www.deutsche-biographie.de/sfz62776.html",
+   "abgerufen": "2026-12-21"
+  },
+  "hls-meyer": {
+   "titel": "HLS: Meyer, Conrad Ferdinand",
+   "url": "https://hls-dhs-dss.ch/de/articles/012110/2009-11-05/",
+   "abgerufen": "2026-12-21"
+  },
+  "db-spyri": {
+   "titel": "Deutsche Biographie: Spyri, Johanna",
+   "url": "https://www.deutsche-biographie.de/sfz34626.html",
+   "abgerufen": "2026-12-21"
+  },
+  "hls-spyri": {
+   "titel": "HLS: Spyri, Johanna",
+   "url": "https://hls-dhs-dss.ch/de/articles/012304/2013-01-10/",
+   "abgerufen": "2026-12-21"
+  },
+  "db-spitteler": {
+   "titel": "Deutsche Biographie: Spitteler, Carl",
+   "url": "https://www.deutsche-biographie.de/118616277.html",
+   "abgerufen": "2026-12-21"
+  },
+  "nobel-spitteler": {
+   "titel": "Nobelprize.org: Carl Spitteler, Biographical",
+   "url": "https://nobelprize.org/prizes/literature/1919/spitteler/biographical",
+   "abgerufen": "2026-12-21"
+  },
+  "db-amiel": {
+   "titel": "Deutsche Biographie: Amiel, Henri Frédéric",
+   "url": "https://www.deutsche-biographie.de/118648802.html",
+   "abgerufen": "2026-12-21"
+  },
+  "hls-amiel": {
+   "titel": "HLS: Amiel, Henri-Frédéric",
+   "url": "https://hls-dhs-dss.ch/de/articles/016053/2001-07-09/",
+   "abgerufen": "2026-12-21"
+  },
+  "spalinger-meyer": {
+   "titel": "Spalinger: Autonomie und Providenz (BORIS, PDF)",
+   "url": "https://boris.unibe.ch/171433/1/Spalinger_Autonomie_und_Providenz.pdf",
+   "abgerufen": "2026-12-21"
+  },
+  "meyer-briefwechsel": {
+   "titel": "C. F. Meyers Briefwechsel, Bd. 4.3 (Leseprobe, PDF)",
+   "url": "https://download.e-bookshelf.de/download/0003/5422/16/L-G-0003542216-0006811430.pdf",
+   "abgerufen": "2026-12-21"
+  },
+  "ddb-heidi-dta": {
+   "titel": "DDB: Heidi's Lehr- und Wanderjahre, Gotha: Perthes 1880 (DTA)",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/TTTS5D3VN66MKHSMRBUV2MAJA4TXADKO?lang=en",
+   "abgerufen": "2026-12-21"
+  },
+  "byu-heidi": {
+   "titel": "BYU ScholarsArchive: Heidis Lehr- und Wanderjahre (Erstdruck anonym)",
+   "url": "https://scholarsarchive.byu.edu/sophiefiction/128",
+   "abgerufen": "2026-12-21"
+  },
+  "warburg-prometheus": {
+   "titel": "Spitteler, Prometheus und Epimetheus, Jena 1920 (Vorwort, PDF)",
+   "url": "https://resources.warburg.sas.ac.uk/pdf/eeh1965.p65b2271736.pdf",
+   "abgerufen": "2026-12-21"
+  },
+  "encyc-spitteler": {
+   "titel": "Encyclopedia.com: Spitteler, Carl",
+   "url": "https://encyclopedia.com/arts/culture-magazines/spitteler-carl-24-april-1845-29-december-1924",
+   "abgerufen": "2026-12-21"
+  },
+  "wp-spitteler": {
+   "titel": "Wikipedia (en): Carl Spitteler",
+   "url": "https://en.wikipedia.org/wiki/Carl_Spitteler",
+   "abgerufen": "2026-12-21"
+  },
+  "gutenberg-amiel": {
+   "titel": "Project Gutenberg: Amiel's Journal (Einleitung)",
+   "url": "https://www.gutenberg.org/ebooks/8545",
+   "abgerufen": "2026-12-21"
+  },
+  "unige-amiel": {
+   "titel": "Université de Genève, Campus: Henri-Frédéric Amiel",
+   "url": "https://www.unige.ch/campus/numeros/111/tetechercheuse/",
+   "abgerufen": "2026-12-21"
+  }
+ },
+ "entitaeten": [
+  {
+   "id": "amiel-journal-intime",
+   "typ": "werk",
+   "label": "Fragments d'un journal intime",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Fragments d'un journal intime",
+     "belege": [
+      "hls-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "amiel-henri-frederic"
+     },
+     "belege": [
+      "hls-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gattung",
+     "wert": "Tagebuch",
+     "belege": [
+      "hls-amiel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "fr",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "beschreibung",
+     "wert": "Postume Auswahl aus Amiels rund 17 000 Seiten umfassendem Tagebuch; fand europaweit Beachtung.",
+     "belege": [
+      "hls-amiel",
+      "unige-amiel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich",
+   "typ": "werk",
+   "label": "Der grüne Heinrich",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Der grüne Heinrich",
+     "belege": [
+      "wp-green-henry"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "keller-gottfried"
+     },
+     "belege": [
+      "wp-green-henry"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gattung",
+     "wert": "Roman (Bildungsroman)",
+     "belege": [
+      "wp-green-henry"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "de",
+     "belege": [
+      "wp-green-henry"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "beschreibung",
+     "wert": "Teilweise autobiografischer Roman, den Keller 1854/55 veröffentlichte und 1879/80 in einer zweiten Fassung grundlegend umarbeitete.",
+     "belege": [
+      "wp-green-henry",
+      "peterlang-gh"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "poetischer-realismus"
+     },
+     "belege": [],
+     "methode": "redaktionell",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "wikidata",
+     "wert": "Q1198871",
+     "belege": [
+      "inventaire-gh"
+     ],
+     "konfidenz": 0.95,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "meyer-heilige",
+   "typ": "werk",
+   "label": "Der Heilige",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Der Heilige",
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "meyer-conrad-ferdinand"
+     },
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gattung",
+     "wert": "Novelle",
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "de",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "beschreibung",
+     "wert": "Historische Novelle über Thomas Becket und Heinrich II. von England.",
+     "belege": [],
+     "konfidenz": 0.8,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "poetischer-realismus"
+     },
+     "belege": [],
+     "methode": "redaktionell",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "spitteler-prometheus",
+   "typ": "werk",
+   "label": "Prometheus und Epimetheus",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Prometheus und Epimetheus",
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "untertitel",
+     "wert": "Ein Gleichnis",
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "spitteler-carl"
+     },
+     "belege": [
+      "db-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gattung",
+     "wert": "Epos",
+     "belege": [
+      "db-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "de",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "beschreibung",
+     "wert": "Episches Gleichnis in freien Rhythmen; erschien unter Pseudonym und blieb nach Spittelers eigener Aussage ohne Besprechung.",
+     "belege": [
+      "db-spitteler",
+      "nobel-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "spyri-heidi-1",
+   "typ": "werk",
+   "label": "Heidi's Lehr- und Wanderjahre",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Heidi's Lehr- und Wanderjahre",
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "spyri-johanna"
+     },
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gattung",
+     "wert": "Kinder- und Jugendbuch",
+     "belege": [],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "de",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "beschreibung",
+     "wert": "Erster Teil der Heidi-Geschichte; der zweite Teil «Heidi kann brauchen, was es gelernt hat» folgte 1881.",
+     "belege": [],
+     "konfidenz": 0.85,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "amiel-journal-intime-f1",
+   "typ": "fassung",
+   "label": "Fragments d'un journal intime – Auswahl 1882/84",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "fassung_von",
+     "wert": {
+      "ref": "amiel-journal-intime"
+     },
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1882–1884",
+     "belege": [
+      "hls-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "literatur-um-1880"
+     },
+     "belege": [],
+     "methode": "redaktionell",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-da-1884",
+   "typ": "fassung",
+   "label": "Den grønne Henriks Roman (dänisch)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "uebersetzung_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f2"
+     },
+     "belege": [
+      "lexdk-keller"
+     ],
+     "konfidenz": 0.7,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "titel",
+     "wert": "Den grønne Henriks Roman",
+     "belege": [
+      "lexdk-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1884",
+     "belege": [
+      "lexdk-keller"
+     ],
+     "konfidenz": 0.8,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "da",
+     "belege": [
+      "lexdk-keller"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-f1",
+   "typ": "fassung",
+   "label": "Der grüne Heinrich – erste Fassung",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "fassung_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich"
+     },
+     "belege": [
+      "wikisource-keller"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1854–1855",
+     "belege": [
+      "wikisource-keller",
+      "ddb-gh-bd1"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "de",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-f2",
+   "typ": "fassung",
+   "label": "Der grüne Heinrich – zweite Fassung",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "fassung_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich"
+     },
+     "belege": [
+      "wikisource-keller"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "bearbeitung_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f1"
+     },
+     "belege": [
+      "peterlang-gh"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1879–1880",
+     "belege": [
+      "wikisource-keller",
+      "viaf-gh2"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Umarbeitung 1878–1880",
+     "belege": [
+      "peterlang-gh"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Durchgehend in der Ich-Form und chronologisch erzählt",
+     "belege": [
+      "bookbeat-gh2"
+     ],
+     "konfidenz": 0.75,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "de",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "literatur-um-1880"
+     },
+     "belege": [],
+     "methode": "redaktionell",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "viaf",
+     "wert": "295875046",
+     "belege": [
+      "viaf-gh2"
+     ],
+     "konfidenz": 0.9,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-fi",
+   "typ": "fassung",
+   "label": "Viheriä Heikki (finnisch)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "uebersetzung_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich"
+     },
+     "belege": [
+      "natlibfi-gh"
+     ],
+     "konfidenz": 0.9,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "titel",
+     "wert": "Viheriä Heikki",
+     "belege": [
+      "natlibfi-gh"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "umfang",
+     "wert": "4 Teile",
+     "belege": [
+      "natlibfi-gh"
+     ],
+     "konfidenz": 0.8,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sprache",
+     "wert": "fi",
+     "belege": [
+      "natlibfi-gh"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ],
+   "notiz": "Jahr und zugrunde liegende Fassung noch offen."
+  },
+  {
+   "id": "meyer-heilige-f1",
+   "typ": "fassung",
+   "label": "Der Heilige – Fassung 1879/80",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "fassung_von",
+     "wert": {
+      "ref": "meyer-heilige"
+     },
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1879–1880",
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "literatur-um-1880"
+     },
+     "belege": [],
+     "methode": "redaktionell",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "spitteler-prometheus-f1",
+   "typ": "fassung",
+   "label": "Prometheus und Epimetheus – Fassung 1880/81",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "fassung_von",
+     "wert": {
+      "ref": "spitteler-prometheus"
+     },
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1880–1881",
+     "belege": [
+      "db-spitteler",
+      "warburg-prometheus"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "literatur-um-1880"
+     },
+     "belege": [],
+     "methode": "redaktionell",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "spitteler-prometheus-f2",
+   "typ": "fassung",
+   "label": "Prometheus der Dulder (Neufassung 1924)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "fassung_von",
+     "wert": {
+      "ref": "spitteler-prometheus"
+     },
+     "belege": [
+      "wp-spitteler"
+     ],
+     "konfidenz": 0.7,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "bearbeitung_von",
+     "wert": {
+      "ref": "spitteler-prometheus-f1"
+     },
+     "belege": [
+      "wp-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "titel",
+     "wert": "Prometheus der Dulder",
+     "belege": [
+      "wp-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1924",
+     "belege": [
+      "wp-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ],
+   "notiz": "Ob Neufassung oder eigenständiges Werk, ist eine Modellierungsentscheidung."
+  },
+  {
+   "id": "spyri-heidi-1-f1",
+   "typ": "fassung",
+   "label": "Heidi's Lehr- und Wanderjahre – Fassung 1880",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "fassung_von",
+     "wert": {
+      "ref": "spyri-heidi-1"
+     },
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1880",
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "literatur-um-1880"
+     },
+     "belege": [],
+     "methode": "redaktionell",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "amiel-journal-intime-a-georg-1883",
+   "typ": "ausgabe",
+   "label": "Genève: Georg, 1883–1884",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "ausgabe_von",
+     "wert": {
+      "ref": "amiel-journal-intime-f1"
+     },
+     "belege": [
+      "hls-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "verlag",
+     "wert": {
+      "ref": "georg"
+     },
+     "belege": [],
+     "konfidenz": 0.6,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "genf"
+     },
+     "belege": [
+      "gutenberg-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1883–1884",
+     "belege": [
+      "unige-amiel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1882–1884",
+     "belege": [
+      "hls-amiel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "umfang",
+     "wert": "2 Bände",
+     "belege": [
+      "hls-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Erster Band Ende Dezember 1882 in Genf erschienen",
+     "belege": [
+      "gutenberg-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-a-goeschen-1879",
+   "typ": "ausgabe",
+   "label": "Stuttgart: Göschen, 1879–1880 (Neue Ausgabe)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "ausgabe_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f2"
+     },
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "titel",
+     "wert": "Der grüne Heinrich",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "untertitel",
+     "wert": "Roman. Neue Ausgabe in vier Bänden",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "verlag",
+     "wert": {
+      "ref": "goeschen"
+     },
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "stuttgart"
+     },
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1879–1880",
+     "belege": [
+      "wikisource-keller",
+      "wp-green-henry"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "umfang",
+     "wert": "4 Bände",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Erstausgabe der zweiten Fassung",
+     "belege": [],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-a-goeschen-1884",
+   "typ": "ausgabe",
+   "label": "Stuttgart: Göschen, 1884 (3. Auflage)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "ausgabe_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f2"
+     },
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "verlag",
+     "wert": {
+      "ref": "goeschen"
+     },
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "stuttgart"
+     },
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1884",
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "auflage",
+     "wert": "3. Auflage",
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "umfang",
+     "wert": "4 Bände",
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-a-vieweg-1854",
+   "typ": "ausgabe",
+   "label": "Braunschweig: Vieweg, 1854–1855",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "ausgabe_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f1"
+     },
+     "belege": [
+      "dta-gh-bd2"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "titel",
+     "wert": "Der grüne Heinrich",
+     "belege": [
+      "dta-gh-bd2"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "untertitel",
+     "wert": "Roman. In vier Bänden",
+     "belege": [
+      "dta-gh-bd2"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "verlag",
+     "wert": {
+      "ref": "vieweg"
+     },
+     "belege": [
+      "dta-gh-bd2",
+      "ddb-gh-bd1"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "braunschweig"
+     },
+     "belege": [
+      "dta-gh-bd2"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1854–1855",
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "umfang",
+     "wert": "4 Bände",
+     "belege": [
+      "dta-gh-bd2",
+      "wikisource-keller"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Erstausgabe",
+     "belege": [
+      "dta-gh-bd2"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "meyer-heilige-a-haessel-1880",
+   "typ": "ausgabe",
+   "label": "Leipzig: Haessel, 1880",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "ausgabe_von",
+     "wert": {
+      "ref": "meyer-heilige-f1"
+     },
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Erste Buchausgabe",
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "untertitel",
+     "wert": "Novelle",
+     "belege": [
+      "meyer-briefwechsel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "verlag",
+     "wert": {
+      "ref": "haessel"
+     },
+     "belege": [
+      "meyer-briefwechsel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "leipzig"
+     },
+     "belege": [
+      "meyer-briefwechsel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1880",
+     "belege": [
+      "spalinger-meyer",
+      "meyer-briefwechsel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Verlagsanzeige Haessels vom Januar 1880 kündigt das Erscheinen «zu Ostern» an.",
+     "belege": [
+      "meyer-briefwechsel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "meyer-heilige-a-rundschau-1879",
+   "typ": "ausgabe",
+   "label": "Deutsche Rundschau, 1879–1880 (Vorabdruck)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "ausgabe_von",
+     "wert": {
+      "ref": "meyer-heilige-f1"
+     },
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Vorabdruck",
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erschienen_in",
+     "wert": {
+      "ref": "deutsche-rundschau"
+     },
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1879–1880",
+     "belege": [
+      "spalinger-meyer"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "spitteler-prometheus-a-sauerlaender-1880",
+   "typ": "ausgabe",
+   "label": "Aarau: Sauerländer, 1880–1881",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "ausgabe_von",
+     "wert": {
+      "ref": "spitteler-prometheus-f1"
+     },
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "verlag",
+     "wert": {
+      "ref": "sauerlaender"
+     },
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "aarau"
+     },
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1880–1881",
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "umfang",
+     "wert": "2 Bände",
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Unter dem Pseudonym Carl Felix Tandem",
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Erster Teil Weihnachten 1880, vordatiert auf 1881",
+     "belege": [
+      "warburg-prometheus"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1881",
+     "belege": [
+      "nobel-spitteler"
+     ],
+     "konfidenz": 0.8,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "anonym-pseudonym"
+     },
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "spyri-heidi-1-a-perthes-1880",
+   "typ": "ausgabe",
+   "label": "Gotha: Perthes, 1880",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "ausgabe_von",
+     "wert": {
+      "ref": "spyri-heidi-1-f1"
+     },
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "untertitel",
+     "wert": "Eine Geschichte für Kinder und auch für Solche, welche die Kinder lieb haben",
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "verlag",
+     "wert": {
+      "ref": "perthes"
+     },
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "gotha"
+     },
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1880",
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Erstausgabe",
+     "belege": [
+      "byu-heidi"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Anonym erschienen",
+     "belege": [
+      "byu-heidi"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "thema",
+     "wert": {
+      "ref": "anonym-pseudonym"
+     },
+     "belege": [
+      "byu-heidi"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-dig-dta",
+   "typ": "digitalisat",
+   "label": "Deutsches Textarchiv: Erstausgabe, Bd. 1–4",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "digitalisat_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-a-vieweg-1854"
+     },
+     "belege": [
+      "wikisource-keller",
+      "dta-gh-bd2"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "anbieter",
+     "wert": "Deutsches Textarchiv (BBAW)",
+     "belege": [
+      "dta-gh-bd2"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Volltext und Bilder; Vorlage: Staatsbibliothek zu Berlin, Bibl. Varnhagen",
+     "belege": [
+      "ddb-gh-bd1"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "url",
+     "wert": "https://www.deutsche-digitale-bibliothek.de/item/WZEJNQPUSOSLP4WSJCEAR75SFBNPQJQL",
+     "belege": [
+      "ddb-gh-bd1"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "band": "1"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "url",
+     "wert": "http://hdl.handle.net/21.11120/0000-000C-583D-E",
+     "belege": [
+      "dta-gh-bd2"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "band": "2"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "url",
+     "wert": "https://www.deutsche-digitale-bibliothek.de/item/KN6YOZWCOUFLBCBIVTQFOYPXSTWSOPD3",
+     "belege": [
+      "ddb-gh-bd3"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "band": "3"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "lizenz",
+     "wert": "CC BY-SA 4.0",
+     "belege": [
+      "dta-gh-bd2"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "lizenz",
+     "wert": "CC BY-NC 3.0",
+     "belege": [
+      "europeana-dta-gh"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ],
+   "notiz": "Widersprüchliche Lizenzangaben zwischen DTA/CLARIN und Europeana. Band 4 noch ohne Link."
+  },
+  {
+   "id": "keller-gruene-heinrich-dig-erara-1884",
+   "typ": "digitalisat",
+   "label": "e-rara: 3. Auflage 1884",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "digitalisat_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-a-goeschen-1884"
+     },
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "anbieter",
+     "wert": "e-rara.ch",
+     "belege": [
+      "wikisource-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ],
+   "notiz": "Link noch zu ermitteln (OAI/SRU-Abfrage e-rara)."
+  },
+  {
+   "id": "spyri-heidi-1-dig-dta",
+   "typ": "digitalisat",
+   "label": "Deutsches Textarchiv: Erstausgabe 1880",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "digitalisat_von",
+     "wert": {
+      "ref": "spyri-heidi-1-a-perthes-1880"
+     },
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "anbieter",
+     "wert": "Deutsches Textarchiv (Vorlage: Staatsbibliothek zu Berlin)",
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "url",
+     "wert": "https://www.deutsche-digitale-bibliothek.de/item/TTTS5D3VN66MKHSMRBUV2MAJA4TXADKO",
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "keller-gruene-heinrich-ex-sla-fraenkel",
+   "typ": "exemplar",
+   "label": "Schweizerisches Literaturarchiv, Sammlung Fraenkel: Bd. 1–3",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "exemplar_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-a-vieweg-1854"
+     },
+     "belege": [
+      "sla-fraenkel-bd1",
+      "sla-fraenkel-bd2",
+      "sla-fraenkel-bd3"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "standort",
+     "wert": "Schweizerisches Literaturarchiv, Bern",
+     "belege": [
+      "sla-fraenkel-bd1"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "signatur",
+     "wert": "SLA-Fraenkel-D-12-M-6-007",
+     "belege": [
+      "sla-fraenkel-bd1"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "band": "1"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "signatur",
+     "wert": "SLA-Fraenkel-D-12-M-6-008",
+     "belege": [
+      "sla-fraenkel-bd2"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "band": "2"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "signatur",
+     "wert": "SLA-Fraenkel-D-12-M-6-009",
+     "belege": [
+      "sla-fraenkel-bd3"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "band": "3"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Etliche Annotationen, teilweise mit Rotstift; viele Marginalien",
+     "belege": [
+      "sla-fraenkel-bd2"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "band": "2"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "url",
+     "wert": "https://www.helveticarchives.admin.ch/detail.aspx?ID=1982863",
+     "belege": [
+      "sla-fraenkel-bd2"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "band": "2"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    }
+   ]
+  },
+  {
+   "id": "beiden-fassungen-gh",
+   "typ": "beitrag",
+   "label": "Die beiden Fassungen von Gottfried Kellers «Grünem Heinrich». Ein romantechnischer Versuch",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Die beiden Fassungen von Gottfried Kellers «Grünem Heinrich». Ein romantechnischer Versuch",
+     "belege": [
+      "natlibfi-gh"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Monografie",
+     "belege": [],
+     "konfidenz": 0.6,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "handelt_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f1"
+     },
+     "belege": [
+      "natlibfi-gh"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "handelt_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f2"
+     },
+     "belege": [
+      "natlibfi-gh"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ],
+   "notiz": "Verfasser:in und Jahr noch zu ermitteln."
+  },
+  {
+   "id": "groddeck-traumwelten",
+   "typ": "beitrag",
+   "label": "Wolfram Groddeck: Traumwelten in Gottfried Kellers Roman Der grüne Heinrich",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Traumwelten in Gottfried Kellers Roman Der grüne Heinrich",
+     "belege": [
+      "gkg-2008"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "groddeck-wolfram"
+     },
+     "belege": [
+      "gkg-2008"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Aufsatz",
+     "belege": [],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erschienen_in",
+     "wert": {
+      "ref": "gkg-jahresbericht"
+     },
+     "belege": [
+      "gkg-2008"
+     ],
+     "konfidenz": 0.9,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "2008",
+     "belege": [
+      "gkg-2008"
+     ],
+     "konfidenz": 0.6,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "handelt_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich"
+     },
+     "belege": [
+      "gkg-2008"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Vergleicht die Traumpassagen der beiden Fassungen",
+     "belege": [
+      "gkg-2008"
+     ],
+     "konfidenz": 0.8,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erwaehnt",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f1"
+     },
+     "belege": [
+      "gkg-2008"
+     ],
+     "konfidenz": 0.8,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erwaehnt",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f2"
+     },
+     "belege": [
+      "gkg-2008"
+     ],
+     "konfidenz": 0.8,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "url",
+     "wert": "https://www.zop.zb.uzh.ch/bitstream/123456789/4446/1/990056458180205508-2008.pdf",
+     "belege": [
+      "gkg-2008"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "kaiser-1983-versteck",
+   "typ": "beitrag",
+   "label": "Gerhard Kaiser: Gottfried Kellers Dichtung als Versteck des Dichters",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Gottfried Kellers Dichtung als Versteck des Dichters",
+     "belege": [
+      "gkg-1982"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "kaiser-gerhard"
+     },
+     "belege": [
+      "gkg-1982"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Aufsatz",
+     "belege": [],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erschienen_in",
+     "wert": {
+      "ref": "gkg-jahresbericht"
+     },
+     "belege": [
+      "gkg-1982"
+     ],
+     "konfidenz": 1.0,
+     "qualifikatoren": {
+      "jahrgang": "51 (1982)"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1983",
+     "belege": [
+      "gkg-1982"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "handelt_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich"
+     },
+     "belege": [
+      "gkg-1982"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "url",
+     "wert": "https://www.zop.zb.uzh.ch/bitstream/123456789/4726/1/990009761360205508-1982.pdf",
+     "belege": [
+      "gkg-1982"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "lebensbuch-neu-gelesen",
+   "typ": "beitrag",
+   "label": "Der grüne Heinrich. Gottfried Kellers Lebensbuch – neu gelesen",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Der grüne Heinrich. Gottfried Kellers Lebensbuch – neu gelesen",
+     "belege": [
+      "ddb-lebensbuch"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Aufsatzsammlung",
+     "belege": [
+      "ddb-lebensbuch"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "umfang",
+     "wert": "275 S.",
+     "belege": [
+      "ddb-lebensbuch"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "isbn",
+     "wert": "9783034009478",
+     "belege": [
+      "ddb-lebensbuch"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "handelt_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich"
+     },
+     "belege": [
+      "ddb-lebensbuch"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "roman-aus-diskursen-1993",
+   "typ": "beitrag",
+   "label": "Roman aus Diskursen. Gottfried Keller «Der grüne Heinrich» (erste Fassung, 1854/55)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Roman aus Diskursen. Gottfried Keller «Der grüne Heinrich» (erste Fassung, 1854/55)",
+     "belege": [
+      "mpdl-diskurse"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Monografie",
+     "belege": [
+      "mpdl-diskurse"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "muenchen"
+     },
+     "belege": [
+      "mpdl-diskurse"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1993",
+     "belege": [
+      "mpdl-diskurse"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "handelt_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich-f1"
+     },
+     "belege": [
+      "mpdl-diskurse"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ],
+   "notiz": "Verfasser:in noch zu ermitteln (Katalogabfrage)."
+  },
+  {
+   "id": "stern-1880-grenzboten-keller",
+   "typ": "beitrag",
+   "label": "Adolf Stern: Gottfried Keller (Die Grenzboten, 1880)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Gottfried Keller",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "stern-adolf"
+     },
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Besprechung",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "erschienen_in",
+     "wert": {
+      "ref": "grenzboten"
+     },
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "jahr",
+     "wert": "1880",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "seiten",
+     "wert": "444–450",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 0.9,
+     "qualifikatoren": {
+      "heft": "III. Quartal"
+     },
+     "methode": "recherche",
+     "geprueft": null
+    },
+    {
+     "eigenschaft": "bespricht",
+     "wert": {
+      "ref": "keller-gruene-heinrich-a-goeschen-1879"
+     },
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "merkmal",
+     "wert": "Zum Zeitpunkt der Besprechung waren erst drei der vier Bände erschienen.",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 0.9,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "url",
+     "wert": "https://brema.suub.uni-bremen.de/grenzboten/download/pdf/174589",
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "utz-fensterblicke",
+   "typ": "beitrag",
+   "label": "Peter Utz: Verengte Aussichten, neuer Glanz. Fensterblicke in Gottfried Kellers Der grüne Heinrich",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "titel",
+     "wert": "Verengte Aussichten, neuer Glanz. Fensterblicke in Gottfried Kellers Der grüne Heinrich",
+     "belege": [
+      "utz-fenster"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "autor",
+     "wert": {
+      "ref": "utz-peter"
+     },
+     "belege": [
+      "utz-fenster"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "art",
+     "wert": "Aufsatz in Sammelband",
+     "belege": [],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "handelt_von",
+     "wert": {
+      "ref": "keller-gruene-heinrich"
+     },
+     "belege": [
+      "utz-fenster"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "doi",
+     "wert": "10.1515/9783110698794-008",
+     "belege": [
+      "utz-fenster"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "amiel-henri-frederic",
+   "typ": "person",
+   "label": "Henri-Frédéric Amiel",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "lebensdaten",
+     "wert": "1821–1881",
+     "belege": [
+      "db-amiel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "geburtsort",
+     "wert": {
+      "ref": "genf"
+     },
+     "belege": [
+      "hls-amiel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sterbeort",
+     "wert": {
+      "ref": "genf"
+     },
+     "belege": [
+      "hls-amiel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gnd",
+     "wert": "118648802",
+     "belege": [
+      "db-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "hls",
+     "wert": "016053",
+     "belege": [
+      "hls-amiel"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "groddeck-wolfram",
+   "typ": "person",
+   "label": "Wolfram Groddeck",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "kaiser-gerhard",
+   "typ": "person",
+   "label": "Gerhard Kaiser",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "keller-gottfried",
+   "typ": "person",
+   "label": "Gottfried Keller",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "lebensdaten",
+     "wert": "1819–1890",
+     "belege": [
+      "db-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "geburtsort",
+     "wert": {
+      "ref": "zuerich"
+     },
+     "belege": [
+      "db-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sterbeort",
+     "wert": {
+      "ref": "zuerich"
+     },
+     "belege": [
+      "db-keller"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gnd",
+     "wert": "11856109X",
+     "belege": [
+      "db-keller"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "hls",
+     "wert": "012024",
+     "belege": [
+      "hls-keller"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "wikidata",
+     "wert": "Q122370",
+     "belege": [
+      "relbib-keller"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "meyer-conrad-ferdinand",
+   "typ": "person",
+   "label": "Conrad Ferdinand Meyer",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "lebensdaten",
+     "wert": "1825–1898",
+     "belege": [
+      "db-meyer"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "geburtsort",
+     "wert": {
+      "ref": "zuerich"
+     },
+     "belege": [
+      "db-meyer"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sterbeort",
+     "wert": {
+      "ref": "kilchberg"
+     },
+     "belege": [
+      "db-meyer"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gnd",
+     "wert": "118581775",
+     "belege": [
+      "db-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "hls",
+     "wert": "012110",
+     "belege": [
+      "hls-meyer"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "spitteler-carl",
+   "typ": "person",
+   "label": "Carl Spitteler",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "lebensdaten",
+     "wert": "1845–1924",
+     "belege": [
+      "db-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "geburtsort",
+     "wert": {
+      "ref": "liestal"
+     },
+     "belege": [
+      "db-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sterbeort",
+     "wert": {
+      "ref": "luzern"
+     },
+     "belege": [
+      "db-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "pseudonym",
+     "wert": "Carl Felix Tandem",
+     "belege": [
+      "db-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gnd",
+     "wert": "118616277",
+     "belege": [
+      "db-spitteler"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "spyri-johanna",
+   "typ": "person",
+   "label": "Johanna Spyri",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "lebensdaten",
+     "wert": "1827–1901",
+     "belege": [
+      "db-spyri"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "geburtsort",
+     "wert": {
+      "ref": "hirzel"
+     },
+     "belege": [
+      "db-spyri"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "sterbeort",
+     "wert": {
+      "ref": "zuerich"
+     },
+     "belege": [
+      "db-spyri"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "namensform",
+     "wert": "Heusser, Johanna (geborene)",
+     "belege": [
+      "db-spyri"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "gnd",
+     "wert": "118616455",
+     "belege": [
+      "db-spyri"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    },
+    {
+     "eigenschaft": "hls",
+     "wert": "012304",
+     "belege": [
+      "hls-spyri"
+     ],
+     "konfidenz": 1.0,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "stern-adolf",
+   "typ": "person",
+   "label": "Adolf Stern",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [],
+   "notiz": "Verfasser der Grenzboten-Besprechung 1880. Normdaten noch nicht abgeglichen."
+  },
+  {
+   "id": "utz-peter",
+   "typ": "person",
+   "label": "Peter Utz",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "georg",
+   "typ": "verlag",
+   "label": "H. Georg",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "sitz",
+     "wert": {
+      "ref": "genf"
+     },
+     "belege": [],
+     "konfidenz": 0.6,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ],
+   "notiz": "Verlag der Amiel-Erstausgabe noch zu prüfen."
+  },
+  {
+   "id": "goeschen",
+   "typ": "verlag",
+   "label": "G. J. Göschen'sche Verlagshandlung",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "sitz",
+     "wert": {
+      "ref": "stuttgart"
+     },
+     "belege": [
+      "grenzboten-1880"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "haessel",
+   "typ": "verlag",
+   "label": "H. Haessel",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "sitz",
+     "wert": {
+      "ref": "leipzig"
+     },
+     "belege": [
+      "meyer-briefwechsel"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "perthes",
+   "typ": "verlag",
+   "label": "Perthes",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "sitz",
+     "wert": {
+      "ref": "gotha"
+     },
+     "belege": [
+      "ddb-heidi-dta"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "sauerlaender",
+   "typ": "verlag",
+   "label": "Sauerländer",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "sitz",
+     "wert": {
+      "ref": "aarau"
+     },
+     "belege": [
+      "encyc-spitteler"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "vieweg",
+   "typ": "verlag",
+   "label": "Friedrich Vieweg und Sohn",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "sitz",
+     "wert": {
+      "ref": "braunschweig"
+     },
+     "belege": [
+      "ddb-gh-bd1"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "aarau",
+   "typ": "ort",
+   "label": "Aarau",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "berlin",
+   "typ": "ort",
+   "label": "Berlin",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "braunschweig",
+   "typ": "ort",
+   "label": "Braunschweig",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "genf",
+   "typ": "ort",
+   "label": "Genf",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "gotha",
+   "typ": "ort",
+   "label": "Gotha",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "hirzel",
+   "typ": "ort",
+   "label": "Hirzel (ZH)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "kilchberg",
+   "typ": "ort",
+   "label": "Kilchberg (ZH)",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "leipzig",
+   "typ": "ort",
+   "label": "Leipzig",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "liestal",
+   "typ": "ort",
+   "label": "Liestal",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "luzern",
+   "typ": "ort",
+   "label": "Luzern",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "muenchen",
+   "typ": "ort",
+   "label": "München",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "stuttgart",
+   "typ": "ort",
+   "label": "Stuttgart",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "zuerich",
+   "typ": "ort",
+   "label": "Zürich",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "deutsche-rundschau",
+   "typ": "periodikum",
+   "label": "Deutsche Rundschau",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "berlin"
+     },
+     "belege": [],
+     "konfidenz": 0.8,
+     "methode": "recherche",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "gkg-jahresbericht",
+   "typ": "periodikum",
+   "label": "Jahresbericht der Gottfried Keller-Gesellschaft",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "erscheinungsort",
+     "wert": {
+      "ref": "zuerich"
+     },
+     "belege": [
+      "gkg-1982"
+     ],
+     "methode": "recherche",
+     "konfidenz": 0.9,
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "grenzboten",
+   "typ": "periodikum",
+   "label": "Die Grenzboten",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": []
+  },
+  {
+   "id": "anonym-pseudonym",
+   "typ": "thema",
+   "label": "Anonym und pseudonym erschienen",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "beschreibung",
+     "wert": "Ausgaben, die ohne Namen oder unter Pseudonym erschienen. Für den Abgleich mit zeitgenössischen Bibliografien wichtig, weil die Einträge dort unter der damaligen Namensform stehen.",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "redaktionell",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "literatur-um-1880",
+   "typ": "thema",
+   "label": "Schweizer Literatur um 1880",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "beschreibung",
+     "wert": "Werke von Schweizer Autorinnen und Autoren, die zwischen 1879 und 1884 erstmals oder in neuer Fassung erschienen sind. Pilotauswahl für den Abgleich mit der «Bibliographie und literarischen Chronik der Schweiz».",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "redaktionell",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  },
+  {
+   "id": "poetischer-realismus",
+   "typ": "thema",
+   "label": "Poetischer Realismus",
+   "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+   },
+   "aussagen": [
+    {
+     "eigenschaft": "beschreibung",
+     "wert": "Literarische Strömung im deutschsprachigen Raum der zweiten Hälfte des 19. Jahrhunderts.",
+     "belege": [],
+     "konfidenz": 1.0,
+     "methode": "redaktionell",
+     "geprueft": null,
+     "qualifikatoren": {}
+    }
+   ]
+  }
+ ],
+ "befunde": []
+}

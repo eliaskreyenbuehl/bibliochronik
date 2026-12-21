@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "_makros.html" import lnk %}
+{% block inhalt %}
+<h1>{{ site.site_title }}</h1>
+<p class="untertitel">{{ site.site_untertitel }}</p>
+<p class="beschreibung">Jedes Werk, jede Fassung, Ausgabe, Person, jeder Verlag, Ort und Beitrag hat eine eigene, stabile Seite. Alle Angaben sind Aussagen mit Belegen; Beziehungen werden in beide Richtungen verlinkt. Nachweise aus gedruckten Bibliografien werden als Befunde angehängt.</p>
+
+<section>
+  <h2>Werke</h2>
+  <ul class="werkliste">
+  {% for w in werke %}
+    {% set fs = D.von(w.id, 'fassung_von') %}{% set n = D.baum(w)|length %}
+    <li class="werkzeile"><cite>{{ lnk(w, root) }}</cite>
+      <span class="nebeninfo">{% for p in D.ref(w, 'autor') %}{{ lnk(p, root) }}{% endfor %} · {{ fs|length }} Fassung{{ 'en' if fs|length != 1 else '' }} · {{ n }} verknüpfte Knoten</span></li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>Themen</h2>
+  <ul class="karten">{% for t in themen %}<li>{{ lnk(t, root) }}<span class="nebeninfo">{{ D.invers[t.id]|length }} Zuordnungen</span></li>{% endfor %}</ul>
+</section>
+
+<section>
+  <h2>Bestand</h2>
+  <ul class="schlagwoerter">
+  {% for t, (o, s, p) in TYPEN.items() %}<li><a href="{{ o }}/index.html">{{ p }}</a> <span class="nebeninfo inline">{{ stat.nach_typ[p] }}</span></li>{% endfor %}
+  </ul>
+  <p class="klein">{{ stat.aussagen }} Aussagen, davon {{ stat.mit_beleg }} mit Beleg und {{ stat.geprueft }} geprüft · {{ stat.quellen }} Quellen · {{ stat.befunde }} Befunde</p>
+</section>
+{% endblock %}

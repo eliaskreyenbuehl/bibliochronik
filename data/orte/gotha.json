@@ -1,0 +1,12 @@
+{
+  "id": "gotha",
+  "typ": "ort",
+  "label": "Gotha",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": []
+}

@@ -1,0 +1,80 @@
+{
+  "id": "keller-gruene-heinrich-a-goeschen-1879",
+  "typ": "ausgabe",
+  "label": "Stuttgart: Göschen, 1879–1880 (Neue Ausgabe)",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "ausgabe_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f2"
+      },
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "titel",
+      "wert": "Der grüne Heinrich",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "untertitel",
+      "wert": "Roman. Neue Ausgabe in vier Bänden",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "verlag",
+      "wert": {
+        "ref": "goeschen"
+      },
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "erscheinungsort",
+      "wert": {
+        "ref": "stuttgart"
+      },
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1879–1880",
+      "belege": [
+        "wikisource-keller",
+        "wp-green-henry"
+      ]
+    },
+    {
+      "eigenschaft": "umfang",
+      "wert": "4 Bände",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Erstausgabe der zweiten Fassung",
+      "belege": []
+    }
+  ]
+}

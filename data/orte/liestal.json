@@ -1,0 +1,12 @@
+{
+  "id": "liestal",
+  "typ": "ort",
+  "label": "Liestal",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": []
+}

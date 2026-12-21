@@ -1,0 +1,46 @@
+{
+  "id": "beiden-fassungen-gh",
+  "typ": "beitrag",
+  "label": "Die beiden Fassungen von Gottfried Kellers «Grünem Heinrich». Ein romantechnischer Versuch",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Die beiden Fassungen von Gottfried Kellers «Grünem Heinrich». Ein romantechnischer Versuch",
+      "belege": [
+        "natlibfi-gh"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Monografie",
+      "belege": [],
+      "konfidenz": 0.6
+    },
+    {
+      "eigenschaft": "handelt_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f1"
+      },
+      "belege": [
+        "natlibfi-gh"
+      ]
+    },
+    {
+      "eigenschaft": "handelt_von",
+      "wert": {
+        "ref": "keller-gruene-heinrich-f2"
+      },
+      "belege": [
+        "natlibfi-gh"
+      ]
+    }
+  ],
+  "notiz": "Verfasser:in und Jahr noch zu ermitteln."
+}

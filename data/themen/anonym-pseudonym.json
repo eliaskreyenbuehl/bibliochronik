@@ -1,0 +1,20 @@
+{
+  "id": "anonym-pseudonym",
+  "typ": "thema",
+  "label": "Anonym und pseudonym erschienen",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "beschreibung",
+      "wert": "Ausgaben, die ohne Namen oder unter Pseudonym erschienen. Für den Abgleich mit zeitgenössischen Bibliografien wichtig, weil die Einträge dort unter der damaligen Namensform stehen.",
+      "belege": [],
+      "konfidenz": 1.0,
+      "methode": "redaktionell"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "stern-1880-grenzboten-keller",
+  "typ": "beitrag",
+  "label": "Adolf Stern: Gottfried Keller (Die Grenzboten, 1880)",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Gottfried Keller",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "autor",
+      "wert": {
+        "ref": "stern-adolf"
+      },
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "art",
+      "wert": "Besprechung",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "erschienen_in",
+      "wert": {
+        "ref": "grenzboten"
+      },
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "jahr",
+      "wert": "1880",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "seiten",
+      "wert": "444–450",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 0.9,
+      "qualifikatoren": {
+        "heft": "III. Quartal"
+      }
+    },
+    {
+      "eigenschaft": "bespricht",
+      "wert": {
+        "ref": "keller-gruene-heinrich-a-goeschen-1879"
+      },
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "merkmal",
+      "wert": "Zum Zeitpunkt der Besprechung waren erst drei der vier Bände erschienen.",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 0.9
+    },
+    {
+      "eigenschaft": "url",
+      "wert": "https://brema.suub.uni-bremen.de/grenzboten/download/pdf/174589",
+      "belege": [
+        "grenzboten-1880"
+      ],
+      "konfidenz": 1.0
+    }
+  ]
+}

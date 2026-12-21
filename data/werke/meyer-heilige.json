@@ -1,0 +1,59 @@
+{
+  "id": "meyer-heilige",
+  "typ": "werk",
+  "label": "Der Heilige",
+  "standard": {
+    "methode": "recherche",
+    "konfidenz": 0.9,
+    "geprueft": null,
+    "datum": "2026-12-21"
+  },
+  "aussagen": [
+    {
+      "eigenschaft": "titel",
+      "wert": "Der Heilige",
+      "belege": [
+        "spalinger-meyer"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "autor",
+      "wert": {
+        "ref": "meyer-conrad-ferdinand"
+      },
+      "belege": [
+        "spalinger-meyer"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "gattung",
+      "wert": "Novelle",
+      "belege": [
+        "spalinger-meyer"
+      ],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "sprache",
+      "wert": "de",
+      "belege": [],
+      "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "beschreibung",
+      "wert": "Historische Novelle über Thomas Becket und Heinrich II. von England.",
+      "belege": [],
+      "konfidenz": 0.8
+    },
+    {
+      "eigenschaft": "thema",
+      "wert": {
+        "ref": "poetischer-realismus"
+      },
+      "belege": [],
+      "methode": "redaktionell"
+    }
+  ]
+}
