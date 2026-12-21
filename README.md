@@ -56,3 +56,10 @@ start docs\index.html
 | Besprechungen 1879–1881 | e-newspaperarchives.ch, Grenzboten, Deutsche Rundschau | `beitrag` mit `bespricht` → Ausgabe |
 | Personen- und Werknormdaten | GND, Wikidata, metagrid.ch | `gnd`, `wikidata`, `hls` |
 | Befunde | BLCS (capitulum), ZüBi, Personalbibliografien | `data/befunde/` |
+
+## Lizenz
+
+- **Daten** (`data/`, `docs/`): [CC0 1.0](LICENSE-DATA)
+- **Code** (`build.py`, `templates/`, `static/`, `schema/`): [MIT](LICENSE)
+
+Verlinkte Digitalisate und Quellen haben eigene Lizenzen.
