@@ -46,6 +46,8 @@ ZUORDNUNG_TEXT = {
         "personen": ["spitteler-carl"], "begruendung": "Pseudonym Carl Felix Tandem, Titel, Ort und Verlag stimmen. Verzeichnet ist der erste Teil."},
     (1881, 255, "Tandem, Carl Felix"): {"ziel": "spitteler-prometheus", "konfidenz": 0.95, "kandidat_neu": False,
         "personen": ["spitteler-carl"], "begruendung": "Pseudonym Carl Felix Tandem, Titel und Verlag stimmen. Verzeichnet sind der zweite Teil und die Gesamtausgabe."},
+    (1881, 53, "Helvetia, von Rob. Weber"): {"ziel": None, "konfidenz": 0.9, "kandidat_neu": True,
+        "personen": ["berlepsch-maria-goswina"], "begruendung": "Enthält «Der Chevalier. Erzählung von Goswina von Berlepsch». Das Werk steht nicht in der Liste von 2021."},
     (1881, 104, "Volksschriften, Berner"): {"ziel": "mueller-jakob-der-kraemer-oder-wie", "konfidenz": 0.85, "kandidat_neu": False,
         "personen": ["mueller-ernst"], "begruendung": "Titel und Name stimmen. Die Liste nennt 1882, der Eintrag steht im Jahrgang 1881."},
     (1881, 122, "Auf verschlungenen Wegen"): {"ziel": "schwerzenbach-auf-verschlungenen-wegen-oder-alles", "konfidenz": 0.85, "kandidat_neu": False,

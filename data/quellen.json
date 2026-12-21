@@ -234,5 +234,15 @@
     "titel": "Bibliographie und literarische Chronik der Schweiz, Jg. XI, 1881 (Internet Archive)",
     "url": "https://archive.org/details/bibliographieund1112unse",
     "abgerufen": "2026-12-21"
+  },
+  "eltec-gsw": {
+    "titel": "Swiss German Novel Collection (ELTeC-gsw), hg. von Giulia Grisot und Berenike Herrmann, v2.0.0, 2023",
+    "url": "https://github.com/COST-ELTeC/ELTeC-gsw",
+    "abgerufen": "2026-12-21"
+  },
+  "gutenberg": {
+    "titel": "Project Gutenberg, Katalogdaten",
+    "url": "https://www.gutenberg.org/ebooks/offline_catalogs.html",
+    "abgerufen": "2026-12-21"
   }
 }

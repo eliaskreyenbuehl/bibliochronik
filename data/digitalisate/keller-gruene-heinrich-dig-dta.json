@@ -81,6 +81,24 @@
       "belege": [
         "europeana-dta-gh"
       ]
+    },
+    {
+      "eigenschaft": "format",
+      "wert": "IMG",
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "methode": "recherche",
+      "konfidenz": 0.9
+    },
+    {
+      "eigenschaft": "format",
+      "wert": "TEI",
+      "belege": [
+        "dta-gh-bd2"
+      ],
+      "methode": "recherche",
+      "konfidenz": 0.9
     }
   ],
   "notiz": "Widersprüchliche Lizenzangaben zwischen DTA/CLARIN und Europeana. Band 4 noch ohne Link."

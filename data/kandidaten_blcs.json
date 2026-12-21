@@ -175,20 +175,6 @@
   "geschlecht": "männlich"
  },
  {
-  "id": "berlepsch-goswina-von",
-  "label": "Goswina von Berlepsch",
-  "wie_gedruckt": "Goswina von Berlepsch",
-  "gnd": "116135808",
-  "lebensdaten": "1845–1916",
-  "einordnung": "Sozialisationsort offen, geboren in Erfurt, Wirkungsorte Zürich und Wien laut GND",
-  "konfidenz": 0.85,
-  "notiz": "Erzählung in der Zeitschrift «Helvetia». Prüfen, ob sie in der Schweiz zur Schule ging.",
-  "befunde": [
-   "blcs-1881-s053-05"
-  ],
-  "geschlecht": "weiblich"
- },
- {
   "id": "schild-franz-josef",
   "label": "Franz Josef Schild",
   "wie_gedruckt": "Schild, Franz Josef",

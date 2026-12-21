@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% from "_makros.html" import lnk %}
+{% block title %}Werke · {{ site.site_title }}{% endblock %}
+{% block mainattr %} class="breit"{% endblock %}
+{% set namen = {'IMG': 'Bilder der gedruckten Seiten', 'TEI': 'Volltext, als TEI-XML ausgezeichnet', 'TXT': 'Volltext ohne Auszeichnung'} %}
+{% block inhalt %}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="s-IMG" viewBox="0 0 16 16"><path d="M1.5 2.5h13v11h-13zM1.5 11l4-4 3.5 3.5L11 8.500l3.500 3.500" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="11" cy="5.500" r="1.200" fill="currentColor"/></symbol>
+  <symbol id="s-TEI" viewBox="0 0 16 16"><path d="M5 4 1.500 8 5 12M11 4l3.500 4L11 12M9.300 3 6.700 13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="s-TXT" viewBox="0 0 16 16"><path d="M2 3.500h12M2 6.500h12M2 9.500h12M2 12.500h7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+</svg>
+<h1>Werke</h1>
+<div id="filter" hidden>
+  <div class="pillen" role="group" aria-label="Autor:innen">
+    <button class="pille" data-f="g" data-w="">Alle</button>
+    <button class="pille" data-f="g" data-w="w">Frauen <span>{{ zahl.w }}</span></button>
+    <button class="pille" data-f="g" data-w="m">Männer <span>{{ zahl.m }}</span></button>
+  </div>
+  <div class="pillen" role="group" aria-label="Digitalisat, mehrere wählbar">
+    <b>Digitalisat</b>
+    {% for f, t in namen.items() %}<button class="pille" data-f="d" data-w="{{ f }}" title="{{ t }}"><svg><use href="#s-{{ f }}"/></svg>{{ f }} <span>{{ zahl[f] }}</span></button>
+    {% endfor %}
+  </div>
+  <div class="pillen" role="group" aria-label="Zeitraum, mehrere wählbar">
+    <b>Jahr</b>
+    {% for z, t in [('vor', 'vor 1880'), ('1880', '1880er'), ('1890', '1890er'), ('1900', '1900er'), ('1910', '1910er'), ('1920', '1920er'), ('1930', '1930'), ('nach', 'nach 1930'), ('ohne', 'ohne Jahr')] if zahl[z] %}<button class="pille" data-f="z" data-w="{{ z }}">{{ t }} <span>{{ zahl[z] }}</span></button>
+    {% endfor %}
+  </div>
+  <p class="suchzeile"><input id="suche" type="search" placeholder="Name oder Titel" aria-label="Name oder Titel suchen"> <span id="stand" role="status"></span> <button id="leeren" class="textknopf" hidden>Filter zurücksetzen</button></p>
+</div>
+<table class="werktabelle">
+<thead><tr><th scope="col">Jahr</th><th scope="col">Autor:in</th><th scope="col">Titel</th><th scope="col">Verweise</th><th scope="col">Digitalisat</th></tr></thead>
+<tbody id="zeilen">
+{% for z in zeilen %}<tr data-g="{{ z.g }}" data-z="{{ z.z }}" data-d="{{ z.dig.keys()|sort|join(' ') }}">
+<td class="t-jahr">{{ z.jahr or '–' }}{% if z.fraglich %}<span class="offen" title="Jahr passt schlecht zu den Lebensdaten, noch zu prüfen">?</span>{% endif %}</td>
+<td class="t-autor">{% for p in z.personen %}{{ lnk(p, root) }}{% if not loop.last %}, {% endif %}{% endfor %}</td>
+<td class="t-titel"><cite>{{ lnk(z.w, root) }}</cite></td>
+<td class="t-verweise">{% if z.katalog %}<a href="{{ z.katalog[1] }}" title="swisscovery, Ausgabe {{ z.katalog[2] }}{% if z.n_katalog > 1 %}; {{ z.n_katalog }} Ausgaben auf der Werkseite{% endif %}">Katalog</a> {% endif %}{% if z.chronik %}<a href="{{ z.chronik[0] }}" title="Bibliographie und literarische Chronik der Schweiz {{ z.chronik[1] }}">Chronik</a> {% endif %}{% for g in z.gnd %}<a href="https://d-nb.info/gnd/{{ g }}" title="Autor:in in der Gemeinsamen Normdatei">GND</a> {% endfor %}</td>
+<td class="t-dig">{% for f in namen if z.dig[f] %}{% set x = z.dig[f][0] %}<a class="dig" href="{{ D.wert(x, 'url') }}" title="{{ namen[f] }}: {{ x.label }}{% if z.dig[f]|length > 1 %}; {{ z.dig[f]|length }} Digitalisate auf der Werkseite{% endif %}"><svg aria-hidden="true"><use href="#s-{{ f }}"/></svg>{{ f }}</a> {% endfor %}</td>
+</tr>
+{% endfor %}
+</tbody></table>
+<p class="klein">? = Jahr passt schlecht zu den Lebensdaten und ist noch zu prüfen. Prozentangaben beruhen auf dem Geschlecht laut Liste von 2021.</p>
+<p class="klein">Digitalisate sind bisher nur dort verknüpft, wo der Katalog swisscovery, das Korpus ELTeC-gsw oder Project Gutenberg eines nachweist. Ein fehlendes Symbol heisst nicht, dass es keines gibt. Ein Digitalisat kann eine spätere Ausgabe zeigen.</p>
+<p class="klein">Weitere Listen: {% for t, (o, s, p) in TYPEN.items() if t != 'werk' %}<a href="{{ root }}{{ o }}/index.html">{{ p }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<script>
+(function () {
+  var zeilen = Array.from(document.querySelectorAll("#zeilen tr")), knoepfe = Array.from(document.querySelectorAll("#filter [data-f]"));
+  var suche = document.getElementById("suche"), stand = document.getElementById("stand"), leeren = document.getElementById("leeren");
+  var norm = function (t) { return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
+  zeilen.forEach(function (r) { r.text = norm(r.cells[1].textContent + " " + r.cells[2].textContent); r.dig = r.dataset.d.split(" "); });
+  var p = new URLSearchParams(location.search), teile = function (k) { return (p.get(k) || "").split(",").filter(Boolean); };
+  var wahl = { g: p.get("g") || "", d: teile("d"), z: teile("z") };
+  suche.value = p.get("q") || "";
+  function zeige() {
+    var worte = norm(suche.value).split(/\s+/).filter(Boolean), n = 0, frauen = 0;
+    zeilen.forEach(function (r) {
+      var da = (!wahl.g || r.dataset.g.includes(wahl.g)) && (!wahl.d.length || wahl.d.some(function (f) { return r.dig.includes(f); })) &&
+        (!wahl.z.length || wahl.z.includes(r.dataset.z)) && worte.every(function (w) { return r.text.includes(w); });
+      r.hidden = !da;
+      if (da) { n++; if (r.dataset.g.includes("w")) frauen++; }
+    });
+    knoepfe.forEach(function (b) {
+      var f = b.dataset.f, w = b.dataset.w;
+      b.setAttribute("aria-pressed", f === "g" ? wahl.g === w : wahl[f].includes(w));
+    });
+    var aktiv = wahl.g || wahl.d.length || wahl.z.length || worte.length;
+    stand.textContent = (n === zeilen.length ? n + " Werke" : n + " von " + zeilen.length + " Werken") + (!wahl.g && n ? ", " + Math.round(100 * frauen / n) + " % von Frauen" : "");
+    leeren.hidden = !aktiv;
+    var q = new URLSearchParams();
+    if (wahl.g) q.set("g", wahl.g);
+    if (wahl.d.length) q.set("d", wahl.d.join(","));
+    if (wahl.z.length) q.set("z", wahl.z.join(","));
+    if (suche.value) q.set("q", suche.value);
+    try { history.replaceState(null, "", location.pathname + (aktiv ? "?" + q.toString().replace(/%2C/g, ",") : "")); } catch (e) {}
+  }
+  knoepfe.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.dataset.f, w = b.dataset.w;
+      if (f === "g") wahl.g = wahl.g === w ? "" : w;
+      else wahl[f] = wahl[f].includes(w) ? wahl[f].filter(function (x) { return x !== w; }) : wahl[f].concat(w);
+      zeige();
+    });
+  });
+  suche.addEventListener("input", zeige);
+  leeren.addEventListener("click", function () { wahl = { g: "", d: [], z: [] }; suche.value = ""; zeige(); });
+  document.getElementById("filter").hidden = false;
+  zeige();
+})();
+</script>
+{% endblock %}

@@ -34,6 +34,24 @@
         "ddb-heidi-dta"
       ],
       "konfidenz": 1.0
+    },
+    {
+      "eigenschaft": "format",
+      "wert": "IMG",
+      "belege": [
+        "ddb-heidi-dta"
+      ],
+      "methode": "recherche",
+      "konfidenz": 0.9
+    },
+    {
+      "eigenschaft": "format",
+      "wert": "TEI",
+      "belege": [
+        "ddb-heidi-dta"
+      ],
+      "methode": "recherche",
+      "konfidenz": 0.9
     }
   ]
 }

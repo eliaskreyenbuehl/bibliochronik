@@ -87,3 +87,39 @@ sup.fn a { text-decoration: none; }
 .belege ol { font-family: var(--sans); font-size: .85rem; padding-left: 1.4rem; }
 .belege li { margin: .2rem 0; }
 code { font-size: .8rem; }
+
+/* --- Werkliste mit Filtern --- */
+main.breit { max-width: 72rem; }
+.pillen { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 0 0 .6rem; font-family: var(--sans); font-size: .85rem; }
+.pillen b { font-weight: 500; color: var(--leise); min-width: 5.200rem; }
+.pille { display: inline-flex; align-items: center; gap: .35rem; font: inherit; line-height: 1.3; color: var(--text); background: #fff; border: 1px solid var(--linie);
+  border-radius: 999px; padding: .32rem .8rem; cursor: pointer; text-decoration: none; }
+.pille:hover { border-color: var(--akzent); }
+.pille[aria-pressed="true"] { background: var(--akzent); border-color: var(--akzent); color: #fff; }
+.pille span { color: var(--leise); font-size: .78rem; font-variant-numeric: tabular-nums; }
+.pille[aria-pressed="true"] span { color: #fff; }
+.pille svg, .dig svg { width: .95rem; height: .95rem; flex: none; }
+.pille:focus-visible, .textknopf:focus-visible, .suchzeile input:focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
+.suchzeile { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: .9rem 0 1rem; font-family: var(--sans); font-size: .88rem; color: var(--leise); }
+.suchzeile input { font: inherit; color: var(--text); padding: .4rem .7rem; border: 1px solid var(--linie); border-radius: 6px; width: 16rem; max-width: 100%; }
+.textknopf { font: inherit; color: var(--akzent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+table.werktabelle { width: 100%; border-collapse: collapse; }
+.werktabelle th { text-align: left; font-family: var(--sans); font-weight: 600; font-size: .78rem; color: var(--leise); padding: .5rem .9rem .5rem 0;
+  position: sticky; top: 0; background: #fff; box-shadow: inset 0 -1px var(--linie); }
+.werktabelle td { vertical-align: baseline; padding: .42rem .9rem .42rem 0; border-bottom: 1px dotted var(--linie); }
+.t-jahr { font-family: var(--sans); font-size: .88rem; font-variant-numeric: tabular-nums; color: var(--leise); width: 3.500rem; }
+.t-autor { width: 13rem; }
+.t-autor a { color: var(--text); text-decoration-color: var(--linie); }
+.t-verweise, .t-dig { font-family: var(--sans); font-size: .8rem; white-space: nowrap; }
+.t-verweise a { margin-right: .5rem; }
+.dig { display: inline-flex; align-items: center; gap: .3rem; border: 1px solid var(--linie); border-radius: 4px; padding: .08rem .4rem; text-decoration: none; vertical-align: middle; }
+.dig:hover { border-color: var(--akzent); }
+@media (max-width: 44rem) {
+  .werktabelle thead { position: absolute; clip-path: inset(50%); }
+  .werktabelle tr:not([hidden]) { display: grid; grid-template-columns: 3.500rem 1fr; padding: .55rem 0; border-bottom: 1px dotted var(--linie); }
+  .werktabelle td { border: 0; padding: .05rem 0; grid-column: 2; width: auto; }
+  .werktabelle td.t-jahr { grid-column: 1; grid-row: 1 / span 4; padding-top: .2rem; }
+  .werktabelle td:empty { display: none; }
+  .t-verweise, .t-dig { white-space: normal; }
+  .pillen b { width: 100%; }
+}

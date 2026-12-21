@@ -332,7 +332,42 @@ def main():
                  konflikte=D.konflikte(e), befunde_hier=befunde_ziel[e["id"]], k=kontext,
                  jsonld=jsonld(D, e, base))
 
+    # Werkliste mit Filtern: Jahr, Autor:in, Titel, Verweise, Digitalisate
+    abgl = {z["werk"]: z for z in json.loads((DATA / "abgleich.json").read_text(encoding="utf-8"))["zeilen"] if z["gefunden"]}
+    zeilen = []
+    for w in (e for e in D.ent.values() if e["typ"] == "werk"):
+        knoten = D.baum(w)
+        j = D.jahr_sort(w)
+        if j == 9999:
+            j = min((D.jahr_sort(x) for x in knoten if x["typ"] == "ausgabe"), default=9999)
+        personen = D.ref(w, "autor")
+        dig = defaultdict(list)
+        for x in knoten:
+            if x["typ"] == "digitalisat" and D.wert(x, "url"):
+                for a in D.aus(x, "format"):
+                    dig[a["wert"]].append(x)
+        katalog = [(abs(D.jahr_sort(x) - j), D.wert(x, "url"), D.wert(x, "jahr")) for x in knoten
+                   if x["typ"] == "ausgabe" and "swisscovery" in str(D.wert(x, "url"))]
+        ids = {w["id"]} | {x["id"] for x in knoten}
+        b = next((b for i in sorted(ids) for b in befunde_ziel[i]), None)
+        z = abgl.get(w["id"])
+        if b:
+            s = b["quelle"]
+            chronik_v = (f"../chronik/{s['jahrgang']}-{2 * s['seite_scan'] - 9:03d}.html", f"{s['jahrgang']}, Sp. {s['seite']}")
+        else:
+            chronik_v = (z["scan"], f"{z['jahrgang']}, Sp. {z['spalte']}") if z else None
+        zeilen.append(dict(w=w, jahr=j if j != 9999 else None, fraglich=any((a["konfidenz"] or 1) < 0.6 for a in D.aus(w, "jahr")), personen=personen,
+                           g="".join(sorted({{"weiblich": "w", "männlich": "m"}.get(D.wert(p, "geschlecht"), "") for p in personen})),
+                           z="ohne" if j == 9999 else "vor" if j < 1880 else "nach" if j > 1930 else str(j // 10 * 10),
+                           dig=dig, katalog=min(katalog) if katalog else None, n_katalog=len(katalog), chronik=chronik_v,
+                           gnd=[D.wert(p, "gnd") for p in personen if D.wert(p, "gnd")]))
+    zeilen.sort(key=lambda z: (z["jahr"] or 9999, z["personen"][0]["id"] if z["personen"] else "", z["w"]["label"].lower()))
+    zahl = Counter(k for z in zeilen for k in [z["g"], z["z"], *z["dig"]])
+
     for typ, (ordner, sg, pl) in TYPEN.items():
+        if typ == "werk":
+            schreibe("werke/index.html", "werkliste.html", zeilen=zeilen, zahl=zahl, jsonld=None)
+            continue
         liste = sorted((e for e in D.ent.values() if e["typ"] == typ), key=lambda e: e["id"] if typ == "person" else (D.jahr_sort(e), e["label"]))
         schreibe(f"{ordner}/index.html", "liste.html", typ=typ, liste=liste, titel=pl, jsonld=None)
 

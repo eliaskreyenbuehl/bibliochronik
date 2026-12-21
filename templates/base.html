@@ -23,7 +23,7 @@
     <a href="{{ root }}beitraege/index.html">Rezeption &amp; Forschung</a>
   </nav>
 </header>
-<main>
+<main{% block mainattr %}{% endblock %}>
 {% block inhalt %}{% endblock %}
 {% set belege = fn.eintraege() %}
 {% if belege %}

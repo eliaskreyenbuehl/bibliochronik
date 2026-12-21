@@ -243,6 +243,8 @@ def main():
 
     # Kandidat:innen aus der Chronik
     for c in json.loads((ROOT / "data/kandidaten_blcs.json").read_text(encoding="utf-8")):
+        if c["gnd"] in gnd_pid or c["id"] in ent:
+            raise SystemExit(f"{c['id']} ist kein Neufund, schon vorhanden als {gnd_pid.get(c['gnd'], c['id'])}")
         e = neu(c["id"], "person", c["label"], notiz=c["notiz"])
         a = e["aussagen"]
         a.append(auss("namensform", c["wie_gedruckt"], sorted({i[:9] for i in c["befunde"]}), konf=1.0))

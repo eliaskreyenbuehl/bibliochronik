@@ -24,6 +24,15 @@
       "belege": [
         "wikisource-keller"
       ]
+    },
+    {
+      "eigenschaft": "format",
+      "wert": "IMG",
+      "belege": [
+        "wikisource-keller"
+      ],
+      "methode": "recherche",
+      "konfidenz": 0.9
     }
   ],
   "notiz": "Link noch zu ermitteln (OAI/SRU-Abfrage e-rara)."
