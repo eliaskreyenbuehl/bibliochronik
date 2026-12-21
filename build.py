@@ -351,7 +351,8 @@ def main():
                  nach=chronik[n + 1] if n + 1 < len(chronik) else None, jsonld=None)
     schreibe("abgleich.html", "abgleich.html", jsonld=None,
              ab=json.loads((DATA / "abgleich.json").read_text(encoding="utf-8")))
-    schreibe("chronik/index.html", "chronik_index.html", chronik=chronik, jsonld=None)
+    schreibe("chronik/index.html", "chronik_index.html", chronik=chronik,
+             abdeckung=json.loads((DATA / "abdeckung_blcs.json").read_text(encoding="utf-8")), jsonld=None)
 
     werke = sorted((e for e in D.ent.values() if e["typ"] == "werk" and not e.get("import")), key=lambda e: e["label"])
     alle_aussagen = [a for e in D.ent.values() for a in e["aussagen"]]

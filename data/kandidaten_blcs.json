@@ -315,5 +315,19 @@
    "blcs-1880-s306-03"
   ],
   "geschlecht": "männlich"
+ },
+ {
+  "id": "weissel-ludwig",
+  "label": "Ludwig Weissel",
+  "wie_gedruckt": "Weissel, Ludw.",
+  "gnd": "117300411",
+  "lebensdaten": "1841–1886",
+  "einordnung": "Sozialisationsort offen, GND-Ländercode Österreich",
+  "konfidenz": 0.75,
+  "notiz": "«Der Mönch von Montandon. Eine provençalische Erzählung», Basel 1881. In der GND auch als Übersetzer geführt, prüfen, ob das Original deutsch ist.",
+  "befunde": [
+   "blcs-1881-s257-02"
+  ],
+  "geschlecht": "männlich"
  }
 ]

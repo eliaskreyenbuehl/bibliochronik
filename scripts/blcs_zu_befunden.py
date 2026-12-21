@@ -3,14 +3,16 @@
 Eingabe:  rohdaten/blcs/chronik_eintraege_haiku.jsonl (unverändert)
           rohdaten/blcs/<band>_djvu.xml (Text mit Koordinaten, Internet Archive)
 Ausgabe:  data/befunde/blcs-<jahrgang>.jsonl, eine Datei je Jahrgang
-Bisher liegt aus dem Doppelband XI/XII nur Jg. 1881 (Blatt 6–122) vor. Jg. 1882 braucht eine eigene Zeile in BAENDE.
+Bisher liegt aus dem Doppelband XI/XII nur Jg. 1881 (Blatt 6–150, mit Lücken) vor. Jg. 1882 (ab Blatt 169) braucht eine eigene Zeile in BAENDE.
 Der Band zählt gedruckte Spalten, zwei je Blatt. `quelle.seite` und `quelle.spalte` tragen die Spaltenzahl.
 Zuordnung: am Scan geprüft (ZUORDNUNG), Funde aus data/kandidaten_blcs.json, sonst per Regel
 (Nachname und erster Vorname gleich, Geburtsjahr bis 1862; Titelanfang gleich -> Werk).
+          data/abdeckung_blcs.json, nicht gelesene Spalten je Jahrgang (aus chronik_blaetter_status.csv)
 Aufruf:   python scripts/blcs_zu_befunden.py
 """
 import collections
 import concurrent.futures
+import csv
 import difflib
 import json
 import re
@@ -24,7 +26,7 @@ import jsonschema
 ROOT = Path(__file__).resolve().parent.parent
 ROH = ROOT / "rohdaten" / "blcs"
 # Band -> Jahrgang, Bandnummer, letztes Blatt dieses Jahrgangs in den Daten
-BAENDE = {"bibliographieund10unse": (1880, "10", 188), "bibliographieund1112unse": (1881, "11", 122)}
+BAENDE = {"bibliographieund10unse": (1880, "10", 188), "bibliographieund1112unse": (1881, "11", 168)}
 DATUM = "2026-12-21"
 
 # Alle in Jg. 1880. Am Scan geprüfte Zuordnungen: (blatt, block) -> match, dazu allfällige Korrekturen an der Quelle
@@ -38,10 +40,14 @@ ZUORDNUNG = {
                "begruendung": "Anderes Werk derselben Person, als «Amiel, Frédéric» verzeichnet, noch nicht in data/werke."},
 }
 RUBRIK_FALSCH = {(112, 26)}
+# Im Status «gelesen», die Titel des Blatts fehlen aber in der Extraktion
+OHNE_EINTRAEGE = {("bibliographieund10unse", 141)}
 # Zuordnung über Spalte und Textanfang: (jahrgang, spalte, textanfang) -> match
 ZUORDNUNG_TEXT = {
     (1881, 44, "Tandem, Carl Felix"): {"ziel": "spitteler-prometheus-a-sauerlaender-1880", "konfidenz": 0.95, "kandidat_neu": False,
         "personen": ["spitteler-carl"], "begruendung": "Pseudonym Carl Felix Tandem, Titel, Ort und Verlag stimmen. Verzeichnet ist der erste Teil."},
+    (1881, 255, "Tandem, Carl Felix"): {"ziel": "spitteler-prometheus", "konfidenz": 0.95, "kandidat_neu": False,
+        "personen": ["spitteler-carl"], "begruendung": "Pseudonym Carl Felix Tandem, Titel und Verlag stimmen. Verzeichnet sind der zweite Teil und die Gesamtausgabe."},
     (1881, 104, "Volksschriften, Berner"): {"ziel": "mueller-jakob-der-kraemer-oder-wie", "konfidenz": 0.85, "kandidat_neu": False,
         "personen": ["mueller-ernst"], "begruendung": "Titel und Name stimmen. Die Liste nennt 1882, der Eintrag steht im Jahrgang 1881."},
     (1881, 122, "Auf verschlungenen Wegen"): {"ziel": "schwerzenbach-auf-verschlungenen-wegen-oder-alles", "konfidenz": 0.85, "kandidat_neu": False,
@@ -245,6 +251,19 @@ def main():
         (ROOT / f"data/befunde/blcs-{jg}.jsonl").write_text(
             "".join(json.dumps(b, ensure_ascii=False) + "\n" for b in liste), encoding="utf-8", newline="\n")
         print(jg, len(liste), "Einträge")
+    with open(ROH / "chronik_blaetter_status.csv", encoding="utf-8-sig") as f:
+        status = [(r["band"], int(r["blatt"]), r["status"]) for r in csv.DictReader(f)]
+    abdeckung = {}
+    for band, (jg, _, letztes) in BAENDE.items():
+        fehlt = [b for bd, b, st in status if bd == band and b <= letztes and (st != "gelesen" or (bd, b) in OHNE_EINTRAEGE)]
+        bereiche = []
+        for b in sorted(fehlt):
+            if bereiche and bereiche[-1][1] == 2 * b - 10:
+                bereiche[-1][1] = 2 * b - 8
+            else:
+                bereiche.append([2 * b - 9, 2 * b - 8])
+        abdeckung[jg] = {"blaetter": letztes, "nicht_gelesen": len(fehlt), "spalten": [f"{a}–{z}" for a, z in bereiche]}
+    (ROOT / "data/abdeckung_blcs.json").write_text(json.dumps(abdeckung, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     print(f"{len(alle)} Befunde, {len(treffer)} zugeordnet, defekte Zeilen: {defekt}")
     for k, v in sorted(stat.items()):
         print(f"  {k}: {v}")
