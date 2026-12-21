@@ -40,6 +40,9 @@ ZUORDNUNG = {
                "begruendung": "Anderes Werk derselben Person, als «Amiel, Frédéric» verzeichnet, noch nicht in data/werke."},
 }
 RUBRIK_FALSCH = {(112, 26)}
+# Jg. 1880, Blatt 142–145: Die Extraktion führt «Statistisches» von einer verwechselten Seite mit.
+# Die Rubrik beginnt laut OCR-Text auf Blatt 141 (Heft 10, «I. Bibliographie»).
+RUBRIK_HEFT10 = "I. Bibliographie. Neue Erscheinungen der Schweiz und über die Schweiz. Nouvelles Publications de la Suisse et sur la Suisse."
 # Im Status «gelesen», die Titel des Blatts fehlen aber in der Extraktion
 OHNE_EINTRAEGE = {("bibliographieund10unse", 141)}
 # Zuordnung über Spalte und Textanfang: (jahrgang, spalte, textanfang) -> match
@@ -190,6 +193,9 @@ def main():
         orte = list(pool.map(verorte, eintraege, [seiten[e["band"]][e["blatt"]] for e in eintraege], chunksize=60))
     for e, ort in zip(eintraege, orte):
         band, blatt = e["band"], e["blatt"]
+        if band == "bibliographieund10unse" and 142 <= blatt <= 145 and "Statistisches" in (e["rubrik"] or ""):
+            e["rubrik"] = RUBRIK_HEFT10
+            stat["Rubrik Heft 10 korrigiert"] += 1
         jg, bandnr, letztes = BAENDE[band]
         if blatt > letztes:
             sys.exit(f"{band}, Blatt {blatt}: Jahrgang nicht zugeordnet, BAENDE ergänzen")
