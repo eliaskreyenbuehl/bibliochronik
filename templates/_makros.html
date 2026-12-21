@@ -47,10 +47,10 @@
 
 {% macro befund_karte(b, root) -%}
 <article class="befund" id="{{ b.id }}">
-  <header><strong>{{ b.quelle.titel }}</strong>, Jg. {{ b.quelle.jahrgang }}, S. {{ b.quelle.seite }}{% if b.quelle.eintrag_nr %}, Nr. {{ b.quelle.eintrag_nr }}{% endif %}
+  <header><strong>{{ b.quelle.titel }}</strong>, Jg. {{ b.quelle.jahrgang }}, {% if b.quelle.spalte %}Sp. {{ b.quelle.spalte }}{% else %}S. {{ b.quelle.seite }}{% endif %}{% if b.quelle.eintrag_nr %}, Nr. {{ b.quelle.eintrag_nr }}{% endif %}
   {% if b.quelle.rubrik %}<span class="rubrik">Rubrik: {{ b.quelle.rubrik }}</span>{% endif %}</header>
   <blockquote>{{ b.eintrag_text_korrigiert or b.eintrag_text }}</blockquote>
-  <p class="nebeninfo">Typ: {{ b.typ }} · Zuordnung: {{ b.match.methode }}, Konfidenz {{ '%.2f'|format(b.match.konfidenz) }}
+  <p class="nebeninfo">Typ: {{ b.typ }}{% if b.match.personen %} · Zuordnung: {{ b.match.methode }}, Konfidenz {{ '%.2f'|format(b.match.konfidenz) }}{% for p in b.match.personen if p in D.ent %} · {{ lnk(D.ent[p], root) }}{% endfor %}{% endif %}
   {% if b.match.ziel in D.ent %} · betrifft {{ lnk(D.ent[b.match.ziel], root) }}{% endif %}
   {% if b.quelle.iiif_region or b.quelle.bild_url %} · <a href="{{ b.quelle.iiif_region or b.quelle.bild_url }}">Scan</a>{% endif %}
   · {% if b.provenienz.geprueft %}geprüft{% else %}<span class="offen">ungeprüft</span>{% endif %}</p>

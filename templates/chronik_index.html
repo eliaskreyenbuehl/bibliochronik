@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Bibliographie und literarische Chronik der Schweiz · {{ site.site_title }}{% endblock %}
+{% block inhalt %}
+<h1>Bibliographie und literarische Chronik der Schweiz</h1>
+<p class="beschreibung">Jahrgänge X (1880) und XI (1881, bis Spalte 236). Maschinell gelesen, ungeprüft und noch unvollständig. Jeder Eintrag verweist auf den Scan im Internet Archive.</p>
+{% for jg, seiten in chronik|groupby("jahrgang") %}
+<h2>{{ jg }}</h2>
+<ul class="schlagwoerter">
+{% for s in seiten %}<li><a href="{{ root }}{{ s.pfad }}">Sp. {{ s.spalten }}</a> <span class="nebeninfo inline">{{ s.befunde|length }}</span></li>
+{% endfor %}
+</ul>
+{% endfor %}
+{% endblock %}

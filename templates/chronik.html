@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "_makros.html" import befund_karte %}
+{% block title %}Chronik {{ s.jahrgang }}, Spalten {{ s.spalten }} · {{ site.site_title }}{% endblock %}
+{% block inhalt %}
+{% macro blaettern() %}<p class="klein">{% if vor %}<a href="{{ root }}{{ vor.pfad }}">← Sp. {{ vor.spalten }}</a> · {% endif %}<a href="{{ root }}chronik/index.html">Übersicht</a>{% if nach %} · <a href="{{ root }}{{ nach.pfad }}">Sp. {{ nach.spalten }} →</a>{% endif %}</p>{% endmacro %}
+<h1>Chronik {{ s.jahrgang }}, Spalten {{ s.spalten }}</h1>
+{{ blaettern() }}
+{% for b in s.befunde %}{{ befund_karte(b, root) }}{% endfor %}
+{{ blaettern() }}
+{% endblock %}

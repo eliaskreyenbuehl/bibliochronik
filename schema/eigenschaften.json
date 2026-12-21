@@ -28,6 +28,8 @@
   "sitz":             {"label": "Sitz", "typ": "ref", "ziel": ["ort"], "invers": "Verlage mit Sitz hier", "wikidata": "P159"},
 
   "lebensdaten":      {"label": "Lebensdaten", "typ": "text"},
+  "geschlecht":       {"label": "Geschlecht", "typ": "text", "wikidata": "P21"},
+  "region":           {"label": "Region", "typ": "text"},
   "pseudonym":        {"label": "Pseudonym", "typ": "text", "wikidata": "P742"},
   "namensform":       {"label": "Namensform", "typ": "text"},
   "umfang":           {"label": "Umfang", "typ": "text"},

@@ -60,6 +60,9 @@ class Daten:
                     a.setdefault("belege", [])
                     a.setdefault("qualifikatoren", {})
                 self.ent[e["id"]] = e
+        for f in sorted((DATA / "importe").glob("*.jsonl")):
+            for z in f.read_text(encoding="utf-8").splitlines():
+                self._importiere(json.loads(z), f)
         self.befunde = self._lade_befunde()
         self._pruefe()
         self.invers = defaultdict(list)  # ziel -> [(quelle_entitaet, aussage)]
@@ -67,6 +70,22 @@ class Daten:
             for a in e["aussagen"]:
                 if isinstance(a["wert"], dict):
                     self.invers[a["wert"]["ref"]].append((e, a))
+
+    def _importiere(self, e, datei):
+        """Importierte Entität; mit "ergaenzung" kommen nur neue Aussagen zur kuratierten Entität dazu."""
+        for a in e["aussagen"]:
+            for k in ("methode", "konfidenz", "geprueft"):
+                a.setdefault(k, e["standard"].get(k))
+            a.setdefault("belege", [])
+            a.setdefault("qualifikatoren", {})
+        if e.get("ergaenzung"):
+            alt = self.ent[e["id"]]
+            da = {(a["eigenschaft"], json.dumps(a["wert"])) for a in alt["aussagen"]}
+            alt["aussagen"] += [a for a in e["aussagen"] if (a["eigenschaft"], json.dumps(a["wert"])) not in da]
+        elif e["id"] in self.ent:
+            sys.exit(f"Fehler: ID doppelt: {e['id']} ({datei.name})")
+        else:
+            self.ent[e["id"]] = e
 
     def _lade_befunde(self):
         out = []
@@ -160,7 +179,7 @@ class Daten:
         grp = defaultdict(set)
         for a in e["aussagen"]:
             d = self.eig[a["eigenschaft"]]
-            if d["typ"] in ("text", "id") and a["eigenschaft"] not in ("merkmal", "namensform", "pseudonym"):
+            if d["typ"] in ("text", "id") and a["eigenschaft"] not in ("merkmal", "namensform", "pseudonym", "region"):
                 grp[(a["eigenschaft"], json.dumps(a["qualifikatoren"], sort_keys=True))].add(str(a["wert"]))
         return {k[0] for k, v in grp.items() if len(v) > 1}
 
@@ -201,7 +220,7 @@ def jsonld(D, e, base):
         d["sameAs"] = same
     m = {"titel": "name", "untertitel": "alternativeHeadline", "beschreibung": "description", "gattung": "genre",
          "sprache": "inLanguage", "jahr": "datePublished", "auflage": "bookEdition", "umfang": "numberOfPages",
-         "seiten": "pagination", "lebensdaten": None, "isbn": "isbn", "lizenz": "license"}
+         "seiten": "pagination", "lebensdaten": None, "isbn": "isbn", "lizenz": "license", "geschlecht": "gender"}
     for k, s in m.items():
         v = D.wert(e, k)
         if v and s:
@@ -237,6 +256,9 @@ def main():
         z = b["match"].get("ziel")
         if z in D.ent:
             befunde_ziel[z].append(b)
+        elif not z:  # Werk noch nicht erfasst: Befund erscheint bei der Person
+            for p in b["match"]["personen"]:
+                befunde_ziel[p].append(b)
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True,
                       undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True)
@@ -311,10 +333,27 @@ def main():
                  jsonld=jsonld(D, e, base))
 
     for typ, (ordner, sg, pl) in TYPEN.items():
-        liste = sorted((e for e in D.ent.values() if e["typ"] == typ), key=lambda e: (D.jahr_sort(e), e["label"]))
+        liste = sorted((e for e in D.ent.values() if e["typ"] == typ), key=lambda e: e["id"] if typ == "person" else (D.jahr_sort(e), e["label"]))
         schreibe(f"{ordner}/index.html", "liste.html", typ=typ, liste=liste, titel=pl, jsonld=None)
 
-    werke = sorted((e for e in D.ent.values() if e["typ"] == "werk"), key=lambda e: e["label"])
+    # Chronik: eine Seite je Blatt (zwei gedruckte Spalten)
+    (OUT / "chronik").mkdir()
+    blaetter = defaultdict(list)
+    for b in D.befunde:
+        blaetter[(b["quelle"]["jahrgang"], b["quelle"]["seite_scan"])].append(b)
+    chronik = []
+    for (jg, blatt), bs in sorted(blaetter.items()):
+        links = min(b["quelle"]["seite"] for b in bs)
+        links -= (links + 1) % 2
+        chronik.append({"jahrgang": jg, "spalten": f"{links}–{links + 1}", "pfad": f"chronik/{jg}-{links:03d}.html", "befunde": bs})
+    for n, s in enumerate(chronik):
+        schreibe(s["pfad"], "chronik.html", s=s, vor=chronik[n - 1] if n else None,
+                 nach=chronik[n + 1] if n + 1 < len(chronik) else None, jsonld=None)
+    schreibe("abgleich.html", "abgleich.html", jsonld=None,
+             ab=json.loads((DATA / "abgleich.json").read_text(encoding="utf-8")))
+    schreibe("chronik/index.html", "chronik_index.html", chronik=chronik, jsonld=None)
+
+    werke = sorted((e for e in D.ent.values() if e["typ"] == "werk" and not e.get("import")), key=lambda e: e["label"])
     alle_aussagen = [a for e in D.ent.values() for a in e["aussagen"]]
     stat = {"entitaeten": len(D.ent), "aussagen": len(alle_aussagen),
             "mit_beleg": sum(1 for a in alle_aussagen if a["belege"]),
@@ -327,7 +366,7 @@ def main():
 
     (OUT / "data.json").write_text(json.dumps({"eigenschaften": D.eig, "quellen": D.quellen,
                                                "entitaeten": list(D.ent.values()), "befunde": D.befunde},
-                                              ensure_ascii=False, indent=1), encoding="utf-8")
+                                              ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     seiten = sorted(str(p.relative_to(OUT)).replace("\\", "/") for p in OUT.rglob("*.html"))
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"  <url><loc>{base}{s}</loc></url>\n" for s in seiten) + "</urlset>\n", encoding="utf-8")

@@ -11,3 +11,6 @@ usage-log.csv
 __pycache__/
 *.py[cod]
 .venv/
+
+# Rohdaten und Zwischenstände, nur lokal
+rohdaten/

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "_makros.html" import lnk %}
+{% block title %}Abgleich mit der Bibliografie · {{ site.site_title }}{% endblock %}
+{% block inhalt %}
+<h1>Abgleich: {{ ab.titel }}</h1>
+<p class="beschreibung">Der Abgleich läuft in beide Richtungen: Welche Werke der Liste verzeichnet die zeitgenössische Bibliografie? Und wen verzeichnet sie, der in der Liste fehlt?</p>
+<section><h2>Wer und was zählt</h2>
+<p>Es gilt die Definition des Projekts von 2021: Romane, Novellen und Erzählungen, die 1880–1930 ursprünglich auf Deutsch erschienen sind. Massgebend für «deutschschweizerisch» ist der Sozialisationsort: «Wo ist die Person aufgewachsen und zur Schule gegangen?» Geburtsort, Verlagsort oder der Ländercode der GND reichen dafür nicht.</p></section>
+<section><h2>Werke der Liste in der Chronik</h2>
+{% set zz = ab.zeilen|rejectattr('jahr', 'equalto', '1879')|list %}
+<p>Von {{ zz|length }} Werken der Liste aus den Jahren 1880 und 1881 sind {{ zz|selectattr('gefunden')|list|length }} verzeichnet.</p>
+<table class="aussagen"><tbody>
+{% for z in ab.zeilen %}{% set w = D.ent[z.werk] %}
+<tr><th scope="row">{{ z.jahr }}</th><td><cite>{{ lnk(w, root) }}</cite>, {% for p in D.ref(w, 'autor') %}{{ lnk(p, root) }}{% endfor %}<br>
+{% if z.gefunden %}<a href="{{ z.scan }}">Jg. {{ z.jahrgang }}, Sp. {{ z.spalte }}</a>{% else %}<span class="offen">nicht gefunden</span>{% endif %}{% if z.notiz %} · {{ z.notiz }}{% endif %}</td></tr>
+{% endfor %}
+</tbody></table>
+<p class="klein">{{ ab.methode }}</p></section>
+<section><h2>In der Chronik, nicht in der Liste</h2>
+<p>{{ D.invers['chronik-kandidaten']|length }} Verfasser:innen deutschsprachiger Erzählprosa: {{ lnk(D.ent['chronik-kandidaten'], root) }}. Ausgewertet sind dafür der Jahrgang 1880, soweit er maschinell gelesen ist, und der Jahrgang 1881 bis Spalte 236.</p></section>
+<section><h2>Warum das jetzt geht</h2>
+<p>Das Projekt hatte die Bibliographie der Schweiz als Quelle erwogen. Eine Auswertung der gedruckten Hefte wurde «als zu zeitintensiv verworfen» (<a href="https://doi.org/10.21428/1bfadeb6.6e2feff6">Herrmann, Grisot, Gubser, Kreyenbühl 2021</a>). Dabei verzeichnet sie auch im Ausland erschienene Werke von Schweizer Autor:innen. Agentische Workflows lesen heute die Scans, zerlegen sie in Einträge und gleichen sie mit Normdaten ab. Die Prüfung durch Menschen steht hier noch aus.</p></section>
+{% endblock %}

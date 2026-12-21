@@ -1,0 +1,319 @@
+[
+ {
+  "id": "wechsler-julius",
+  "label": "Julius Wechsler",
+  "wie_gedruckt": "Wechsler, Julius",
+  "gnd": "11717789X",
+  "lebensdaten": null,
+  "einordnung": "Sozialisationsort offen, Wirkungsort Zürich laut GND",
+  "konfidenz": 0.8,
+  "notiz": "GND-Satz ohne Lebensdaten und Beruf. Identität prüfen.",
+  "befunde": [
+   "blcs-1880-s044-11"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "saturnin-urs",
+  "label": "Urs Saturnin",
+  "wie_gedruckt": "Saturnin, Urs",
+  "gnd": null,
+  "lebensdaten": null,
+  "einordnung": "Sozialisationsort offen, kein GND-Satz gefunden",
+  "konfidenz": 0.6,
+  "notiz": "Möglicherweise ein Pseudonym. Auflösung offen.",
+  "befunde": [
+   "blcs-1880-s071-11"
+  ],
+  "geschlecht": null
+ },
+ {
+  "id": "romann-gotthold",
+  "label": "Gotthold Romann",
+  "wie_gedruckt": "Romann, Gotthold",
+  "gnd": null,
+  "lebensdaten": null,
+  "einordnung": "Sozialisationsort offen, kein GND-Satz gefunden",
+  "konfidenz": 0.6,
+  "notiz": "Erzählung im «Hausfreund» 1880. Identität offen.",
+  "befunde": [
+   "blcs-1880-s135-10",
+   "blcs-1881-s073-11"
+  ],
+  "geschlecht": null
+ },
+ {
+  "id": "strehle-adolf",
+  "label": "Adolf Strehle",
+  "wie_gedruckt": "Strehle, Adolf",
+  "gnd": null,
+  "lebensdaten": null,
+  "einordnung": "Sozialisationsort offen, GND nicht eindeutig",
+  "konfidenz": 0.5,
+  "notiz": "Zwei GND-Sätze gleichen Namens: Pfarrer (1819–1878) und Chemiker (geb. 1851). Keiner passt eindeutig.",
+  "befunde": [
+   "blcs-1880-s160-05"
+  ],
+  "geschlecht": null
+ },
+ {
+  "id": "ahlborn-luise",
+  "label": "Luise Ahlborn (L. Haidheim)",
+  "wie_gedruckt": "Haidheim, L.",
+  "gnd": "116009764",
+  "lebensdaten": "1834–1921",
+  "einordnung": "Sozialisationsort offen, GND-Ländercode Deutschland",
+  "konfidenz": 0.8,
+  "notiz": "Pseudonym L. Haidheim laut GND.",
+  "befunde": [
+   "blcs-1880-s038-07"
+  ],
+  "geschlecht": "weiblich"
+ },
+ {
+  "id": "habicht-ludwig",
+  "label": "Ludwig Habicht",
+  "wie_gedruckt": "Habicht, Ludw.",
+  "gnd": "116351144",
+  "lebensdaten": "1830–1908",
+  "einordnung": "Sozialisationsort offen, GND-Ländercode Deutschland",
+  "konfidenz": 0.85,
+  "notiz": "Erzählung «Am Genfersee».",
+  "befunde": [
+   "blcs-1880-s069-07"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "brennecke-adolf",
+  "label": "Adolf Brennecke",
+  "wie_gedruckt": "Brennecke, Adolf",
+  "gnd": "11648523X",
+  "lebensdaten": "1841–1892",
+  "einordnung": "vermutlich nicht Deutschschweiz: geboren in Jever laut GND",
+  "konfidenz": 0.85,
+  "notiz": "Geschichtliche Erzählung über Frau von Staël.",
+  "befunde": [
+   "blcs-1880-s099-08"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "laicus-philipp",
+  "label": "Philipp Laicus (Philipp Wasserburg)",
+  "wie_gedruckt": "Laicus, Ph.",
+  "gnd": "106251295",
+  "lebensdaten": "1827–1897",
+  "einordnung": "vermutlich nicht Deutschschweiz: geboren in Mainz laut GND",
+  "konfidenz": 0.85,
+  "notiz": "Pseudonym von Philipp Wasserburg. Die GND führt für das Pseudonym einen zweiten Satz (12769501X).",
+  "befunde": [
+   "blcs-1880-s158-02",
+   "blcs-1880-s102-01",
+   "blcs-1881-s040-13"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "schwarzenau-marie-von",
+  "label": "Marie von Schwarzenau (L. von Erlburg)",
+  "wie_gedruckt": "Erlburg, L. von",
+  "gnd": "1159392498",
+  "lebensdaten": "1815–1880",
+  "einordnung": "Sozialisationsort offen, Wirkungsort Speyer laut GND",
+  "konfidenz": 0.85,
+  "notiz": "Pseudonym L. von Erlburg laut GND.",
+  "befunde": [
+   "blcs-1880-s156-05"
+  ],
+  "geschlecht": "weiblich"
+ },
+ {
+  "id": "blankenstein-amanda",
+  "label": "Amanda Blankenstein",
+  "wie_gedruckt": "Blankenstein, Amanda",
+  "gnd": "1074211324",
+  "lebensdaten": "1835–1919",
+  "einordnung": "Sozialisationsort offen, geboren in Philadelphia laut GND",
+  "konfidenz": 0.85,
+  "notiz": "Erzählungen für Kinder, Verlag C. F. Spittler, Basel.",
+  "befunde": [
+   "blcs-1880-s178-08",
+   "blcs-1880-s243-02",
+   "blcs-1881-s227-01",
+   "blcs-1881-s227-02",
+   "blcs-1881-s227-04"
+  ],
+  "geschlecht": "weiblich"
+ },
+ {
+  "id": "corrodi-august",
+  "label": "August Corrodi",
+  "wie_gedruckt": "Corrodi, August",
+  "gnd": "118670166",
+  "lebensdaten": "1826–1885",
+  "einordnung": "vermutlich Deutschschweiz: geboren in Zürich laut GND",
+  "konfidenz": 0.9,
+  "notiz": "«Geschichten», vier Titel in einem Band.",
+  "befunde": [
+   "blcs-1881-s005-15"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "sprecher-johann-andreas-von",
+  "label": "Johann Andreas von Sprecher",
+  "wie_gedruckt": "Sprecher, Joh. Andr. von",
+  "gnd": "119074486",
+  "lebensdaten": "1819–1882",
+  "einordnung": "Sozialisationsort offen, Schweiz laut GND",
+  "konfidenz": 0.85,
+  "notiz": "Historischer Roman aus Graubünden.",
+  "befunde": [
+   "blcs-1880-s280-15"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "berlepsch-goswina-von",
+  "label": "Goswina von Berlepsch",
+  "wie_gedruckt": "Goswina von Berlepsch",
+  "gnd": "116135808",
+  "lebensdaten": "1845–1916",
+  "einordnung": "Sozialisationsort offen, geboren in Erfurt, Wirkungsorte Zürich und Wien laut GND",
+  "konfidenz": 0.85,
+  "notiz": "Erzählung in der Zeitschrift «Helvetia». Prüfen, ob sie in der Schweiz zur Schule ging.",
+  "befunde": [
+   "blcs-1881-s053-05"
+  ],
+  "geschlecht": "weiblich"
+ },
+ {
+  "id": "schild-franz-josef",
+  "label": "Franz Josef Schild",
+  "wie_gedruckt": "Schild, Franz Josef",
+  "gnd": "1045658901",
+  "lebensdaten": "1821–1889",
+  "einordnung": "vermutlich Deutschschweiz: geboren in Grenchen laut GND",
+  "konfidenz": 0.85,
+  "notiz": "Erzählungen in Solothurner Mundart. Ob reine Mundart zählt, ist zu klären.",
+  "befunde": [
+   "blcs-1880-s306-06",
+   "blcs-1881-s185-01"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "niggli-friedrich",
+  "label": "Friedrich Niggli",
+  "wie_gedruckt": "Niggli, Friedr.",
+  "gnd": null,
+  "lebensdaten": null,
+  "einordnung": "Sozialisationsort offen, GND nicht eindeutig",
+  "konfidenz": 0.5,
+  "notiz": "Möglicher GND-Satz: Lehrer in Aarau (121820124X), nicht bestätigt.",
+  "befunde": [
+   "blcs-1880-s304-06"
+  ],
+  "geschlecht": null
+ },
+ {
+  "id": "rehmke-maria-lina",
+  "label": "Maria Lina Rehmke (Maria vom Berg)",
+  "wie_gedruckt": "Berg, Maria vom",
+  "gnd": "138433941",
+  "lebensdaten": "1854–1882",
+  "einordnung": "vermutlich Deutschschweiz: geboren in St. Gallen laut GND",
+  "konfidenz": 0.8,
+  "notiz": "«Der Burgunderzug. Ein Idyll». Prüfen, ob Prosa oder Vers.",
+  "befunde": [
+   "blcs-1880-s331-08"
+  ],
+  "geschlecht": "weiblich"
+ },
+ {
+  "id": "helmuth-mathilde-von",
+  "label": "Mathilde von Helmuth",
+  "wie_gedruckt": "Helmuth, Mathilde von",
+  "gnd": null,
+  "lebensdaten": null,
+  "einordnung": "Sozialisationsort offen, kein GND-Satz gefunden",
+  "konfidenz": 0.6,
+  "notiz": "Erzählung für Knaben und Mädchen, Verlag C. F. Spittler, Basel.",
+  "befunde": [
+   "blcs-1880-s245-17"
+  ],
+  "geschlecht": null
+ },
+ {
+  "id": "schlaegel-max-von",
+  "label": "Max von Schlägel",
+  "wie_gedruckt": "Schlägel, M. v.",
+  "gnd": "117280119",
+  "lebensdaten": "1840–1891",
+  "einordnung": "Sozialisationsort offen, GND-Ländercode Deutschland",
+  "konfidenz": 0.75,
+  "notiz": "Zwei Erzählungen «Am Genfersee».",
+  "befunde": [
+   "blcs-1881-s233-03"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "meissner-alfred",
+  "label": "Alfred Meissner",
+  "wie_gedruckt": "Meissner, Alfred",
+  "gnd": "118580310",
+  "lebensdaten": "1822–1885",
+  "einordnung": "vermutlich nicht Deutschschweiz: geboren in Teplitz laut GND",
+  "konfidenz": 0.85,
+  "notiz": "Skizzen und Novellen, Verlag Cäsar Schmidt, Zürich.",
+  "befunde": [
+   "blcs-1881-s009-03"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "hirschfeld-hermann",
+  "label": "Hermann Hirschfeld",
+  "wie_gedruckt": "Hirschfeld, Hermann",
+  "gnd": "130182419",
+  "lebensdaten": "1842–1921",
+  "einordnung": "vermutlich nicht Deutschschweiz: geboren in Hamburg laut GND",
+  "konfidenz": 0.75,
+  "notiz": "Romane in den Reihen des Verlags Benziger, Einsiedeln.",
+  "befunde": [
+   "blcs-1881-s037-09",
+   "blcs-1881-s037-10"
+  ],
+  "geschlecht": "männlich"
+ },
+ {
+  "id": "lenzen-maria",
+  "label": "Maria Lenzen (Maria ten Brink)",
+  "wie_gedruckt": "Lenzen, Maria",
+  "gnd": "116918039",
+  "lebensdaten": "1814–1882",
+  "einordnung": "vermutlich nicht Deutschschweiz: geboren in Dorsten laut GND",
+  "konfidenz": 0.8,
+  "notiz": "Novelle in der «Familien-Bibliothek», Benziger, Einsiedeln.",
+  "befunde": [
+   "blcs-1881-s037-09"
+  ],
+  "geschlecht": "weiblich"
+ },
+ {
+  "id": "sacher-masoch-leopold-von",
+  "label": "Leopold von Sacher-Masoch",
+  "wie_gedruckt": "Sacher-Masoch, L. v.",
+  "gnd": "118604570",
+  "lebensdaten": "1836–1895",
+  "einordnung": "vermutlich nicht Deutschschweiz: geboren in Lemberg laut GND",
+  "konfidenz": 0.9,
+  "notiz": "«Galizische Geschichten», Verlag Frobeen, Bern.",
+  "befunde": [
+   "blcs-1880-s306-03"
+  ],
+  "geschlecht": "männlich"
+ }
+]

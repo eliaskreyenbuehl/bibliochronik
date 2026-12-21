@@ -3,16 +3,23 @@
 {% block title %}{{ titel }} · {{ site.site_title }}{% endblock %}
 {% block inhalt %}
 <h1>{{ titel }}</h1>
-<ul class="werkliste">
+{% if liste|length > 50 %}<p><label class="klein">{{ liste|length }} Einträge, filtern: <input id="filter" type="search"></label></p>{% endif %}
+<ul class="werkliste" id="liste">
 {% for e in liste %}
   <li class="werkzeile">{{ lnk(e, root) }}
     <span class="nebeninfo">
       {% set w = D.werk_von(e) %}{% if w and w.id != e.id %}zu {{ lnk(w, root) }} · {% endif %}
       {% for p in D.ref(w or e, 'autor') %}{{ p.label }}{% if not loop.last %}, {% endif %} · {% endfor %}
-      {% if D.wert(e, 'jahr') %}{{ D.wert(e, 'jahr') }} · {% endif %}{{ D.invers[e.id]|length }} Verweise
+      {% if typ == 'person' %}{% for x in ('lebensdaten', 'geschlecht') if D.wert(e, x) %}{{ D.wert(e, x) }} · {% endfor %}{% for a in D.aus(e, 'region') %}{{ a.wert }} · {% endfor %}{% endif %}{% if D.wert(e, 'jahr') %}{{ D.wert(e, 'jahr') }} · {% endif %}{{ D.invers[e.id]|length }} Verweise
     </span>
   </li>
 {% endfor %}
 </ul>
+{% if liste|length > 50 %}<script>
+document.getElementById("filter").addEventListener("input", function () {
+  var q = this.value.toLowerCase();
+  document.querySelectorAll("#liste > li").forEach(function (li) { li.hidden = !li.textContent.toLowerCase().includes(q); });
+});
+</script>{% endif %}
 <p class="klein">Weitere Listen: {% for t, (o, s, p) in TYPEN.items() %}<a href="{{ root }}{{ o }}/index.html">{{ p }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
 {% endblock %}

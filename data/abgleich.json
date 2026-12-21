@@ -1,0 +1,186 @@
+{
+ "titel": "Liste von 2021 und Chronik 1880–1881",
+ "methode": "Titel und Namen im vollständigen OCR-Text der Jahrgänge X und XI gesucht (Internet Archive), Treffer von Claude mit dem Scan verglichen, noch nicht von Menschen geprüft. «Nicht gefunden» heisst: in diesem Text nicht gefunden. Lesefehler und abweichende Titel sind möglich. Aus dem Jahr 1879 stehen hier nur zwei Beispiele.",
+ "zeilen": [
+  {
+   "werk": "hartmann-neue-schweizernovellen-berlin",
+   "jahr": "1879",
+   "gefunden": true,
+   "spalte": "187",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0098.jp2/full/max/0/default.jpg",
+   "notiz": "Besprechung.",
+   "jahrgang": 1880
+  },
+  {
+   "werk": "keller-gruene-heinrich",
+   "jahr": "1879",
+   "gefunden": false,
+   "spalte": null,
+   "scan": null,
+   "notiz": "Zweite Fassung, 1879–1880 in vier Bänden.",
+   "jahrgang": null
+  },
+  {
+   "werk": "meyer-heilige",
+   "jahr": "1880",
+   "gefunden": true,
+   "spalte": "102",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0055.jp2/full/max/0/default.jpg",
+   "notiz": "Dazu eine Vorankündigung in Sp. 26.",
+   "jahrgang": 1880
+  },
+  {
+   "werk": "spyri-im-rhonetal",
+   "jahr": "1880",
+   "gefunden": true,
+   "spalte": "216",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0112.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet als «Im Rhonethal».",
+   "jahrgang": 1880
+  },
+  {
+   "werk": "rueetschi-bizius-aus-der-heimat-1880",
+   "jahr": "1880",
+   "gefunden": true,
+   "spalte": "76",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0042.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet unter dem Pseudonym Marie Walden (laut Wikidata), mit Besprechung. Die GND führt diese Namensform nicht.",
+   "jahrgang": 1880
+  },
+  {
+   "werk": "spitteler-prometheus",
+   "jahr": "1880",
+   "gefunden": true,
+   "spalte": "44",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0026.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet unter dem Pseudonym Carl Felix Tandem, zweiter Teil in Sp. 255. In der Liste mit dem Jahr 1980 erfasst, vermutlich ein Tippfehler.",
+   "jahrgang": 1881
+  },
+  {
+   "werk": "spyri-heidi-1",
+   "jahr": "1880",
+   "gefunden": false,
+   "spalte": null,
+   "scan": null,
+   "notiz": "Kein eigener Eintrag. 1881 nur in einer Anzeige als früheres Werk genannt.",
+   "jahrgang": null
+  },
+  {
+   "werk": "spyri-aus-unserem-lande",
+   "jahr": "1880",
+   "gefunden": false,
+   "spalte": null,
+   "scan": null,
+   "notiz": "",
+   "jahrgang": null
+  },
+  {
+   "werk": "lieb-zwei-novellen",
+   "jahr": "1880",
+   "gefunden": false,
+   "spalte": null,
+   "scan": null,
+   "notiz": "Titel in der Liste unspezifisch, Suche wenig aussagekräftig.",
+   "jahrgang": null
+  },
+  {
+   "werk": "keller-das-sinngedicht-novellenzyklus",
+   "jahr": "1881",
+   "gefunden": true,
+   "jahrgang": 1881,
+   "spalte": "101",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0055.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet ist der Vorabdruck in der «Deutschen Rundschau»."
+  },
+  {
+   "werk": "hartmann-der-gerechte-branntweinbrenner-volksroman-bern",
+   "jahr": "1881",
+   "gefunden": true,
+   "jahrgang": 1881,
+   "spalte": "173",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0091.jp2/full/max/0/default.jpg",
+   "notiz": ""
+  },
+  {
+   "werk": "bachofner-buxtorf-unter-einem-dach-eine-erzaehlung",
+   "jahr": "1881",
+   "gefunden": true,
+   "jahrgang": 1881,
+   "spalte": "274",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0141.jp2/full/max/0/default.jpg",
+   "notiz": ""
+  },
+  {
+   "werk": "bachofner-buxtorf-die-liebe-suchet-nicht-das",
+   "jahr": "1881",
+   "gefunden": true,
+   "jahrgang": 1881,
+   "spalte": "274",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0141.jp2/full/max/0/default.jpg",
+   "notiz": ""
+  },
+  {
+   "werk": "schwerzenbach-auf-verschlungenen-wegen-oder-alles",
+   "jahr": "1881",
+   "gefunden": true,
+   "jahrgang": 1881,
+   "spalte": "122",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0065.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet nur unter dem Kürzel «B. v. Sch.»."
+  },
+  {
+   "werk": "spyri-am-sonntag",
+   "jahr": "1881",
+   "gefunden": true,
+   "jahrgang": 1881,
+   "spalte": "271",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0140.jp2/full/max/0/default.jpg",
+   "notiz": "Im Jahrgang 1881 als Anzeige."
+  },
+  {
+   "werk": "spyri-heidi-kann-brauchen-was-es",
+   "jahr": "1881",
+   "gefunden": false,
+   "jahrgang": null,
+   "spalte": null,
+   "scan": null,
+   "notiz": ""
+  },
+  {
+   "werk": "spyri-ein-landaufenthalt-von-onkel-titus",
+   "jahr": "1881",
+   "gefunden": false,
+   "jahrgang": null,
+   "spalte": null,
+   "scan": null,
+   "notiz": ""
+  },
+  {
+   "werk": "haggenmacher-danae-erzaehlung-aus-der-roemischen",
+   "jahr": "1881",
+   "gefunden": false,
+   "jahrgang": null,
+   "spalte": null,
+   "scan": null,
+   "notiz": ""
+  },
+  {
+   "werk": "rueetschi-bizius-schulfreie-tage-3-erz",
+   "jahr": "1881",
+   "gefunden": false,
+   "jahrgang": null,
+   "spalte": null,
+   "scan": null,
+   "notiz": ""
+  },
+  {
+   "werk": "weber-robert-webers-saemtliche-schriften-bde",
+   "jahr": "1881",
+   "gefunden": false,
+   "jahrgang": null,
+   "spalte": null,
+   "scan": null,
+   "notiz": "Bände 4–7 nicht gefunden. Band 1 der «Sämmtlichen Schriften» steht im Jahrgang 1880, Sp. 105."
+  }
+ ]
+}

@@ -14,7 +14,9 @@ Das Modell ist in **[DATENMODELL.md](DATENMODELL.md)** beschrieben.
 config.json                 Titel, base_url für GitHub Pages
 data/<typ>/<id>.json        eine Entität pro Datei (werke, fassungen, ausgaben, …)
 data/quellen.json           alle Belege (Titel, URL, Abrufdatum)
-data/befunde/               Befunde aus gedruckten Bibliografien (.json/.jsonl, von capitulum)
+data/befunde/               Befunde aus gedruckten Bibliografien (.jsonl)
+data/importe/               übernommene Listen, eine Entität pro Zeile
+scripts/                    Import und Überführung der Chronik
 schema/eigenschaften.json   Vokabular der Eigenschaften inkl. Wikidata-Entsprechungen
 schema/befund.schema.json   Format der Befunde
 templates/                  Jinja2-Vorlagen (base, entitaet, liste, index)
@@ -39,12 +41,17 @@ start docs\index.html
 3. Repo anlegen und pushen (`git init`, `git add .`, `git commit`, `git remote add origin …`, `git push -u origin main`)
 4. GitHub: Settings → Pages → «Deploy from a branch», Branch `main`, Ordner `/docs`
 
-## Stand
+## Stand: Prototyp v3 (21.12.2026)
 
-- 67 Entitäten, 224 Aussagen (193 mit Beleg), 41 Quellen. Alles aus einer Web-Recherche vom 21.12.2026, **ungeprüft**.
-- *Der grüne Heinrich*: 2 Fassungen, 3 Ausgaben, 2 Übersetzungen, 2 Digitalisate, 1 annotiertes Exemplar (SLA), 1 zeitgenössische Besprechung (Grenzboten 1880), 6 Forschungsbeiträge.
-- Sichtbar gemachte Widersprüche: Lizenz des DTA-Digitalisats; Erscheinungsjahr der Spitteler- und der Amiel-Ausgabe.
-- Offene Punkte stehen auf den jeweiligen Seiten unter «Offene Punkte».
+Die Liste deutschschweizer Erzählliteratur 1880–1930 (Susanne Gubser, UB Basel) wird mit der «Bibliographie und literarischen Chronik der Schweiz» abgeglichen. Alles ist maschinell erarbeitet und **ungeprüft**.
+
+- 297 Personen und 1727 Werke der Liste, mit GND, Lebensdaten, Geschlecht und Region, soweit vorhanden
+- 3297 Einträge der Chronik, Jahrgänge 1880 und 1881 (bis Spalte 236), mit Link zum Scan
+- 102 weitere Personen aus dem Basler Literarischen Archiv, bis Geburtsjahr 1910
+- Ausgaben aus swisscovery über einen einfachen Titelvergleich
+- 22 Verfasser:innen aus der Chronik, die in der Liste fehlen: `data/kandidaten_blcs.json`
+
+`data/importe/` und `data/befunde/` erzeugen die Skripte in `scripts/`. Die Rohdaten dazu liegen nicht im Repo.
 
 ## Nächste Anreicherungen (Agenten-Aufträge)
 
@@ -59,7 +66,8 @@ start docs\index.html
 
 ## Lizenz
 
-- **Daten** (`data/`, `docs/`): [CC0 1.0](LICENSE-DATA)
+- **Daten** (`data/`, `docs/`): [CC0 1.0](LICENSE-DATA), **ausser** der übernommenen Liste
+- **Liste deutschschweizer Erzählliteratur 1880–1930** (in `data/importe/montes.jsonl` und den Seiten daraus): Susanne Gubser, Universitätsbibliothek Basel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), bereinigt von Giulia Grisot, hier umgeformt und mit Normdaten ergänzt
 - **Code** (`build.py`, `templates/`, `static/`, `schema/`): [MIT](LICENSE)
 
 Verlinkte Digitalisate und Quellen haben eigene Lizenzen.

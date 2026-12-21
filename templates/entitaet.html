@@ -20,7 +20,7 @@
 
 {# ================= WERK ================= #}
 {% if e.typ == 'werk' %}
-<section>
+{% if k.fassungen or not e.get('import') %}<section>
   <h2>Fassungen und Ausgaben</h2>
   <ol class="baum">
   {% for f in k.fassungen %}
@@ -49,7 +49,7 @@
   </ol>
   {% set werk_uebs = D.von(e.id, 'uebersetzung_von') %}
   {% if werk_uebs %}<p class="rel">Übersetzungen (Fassung offen): {% for u in werk_uebs %}{{ lnk(u, root) }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
-</section>
+</section>{% endif %}
 
 {% macro rez_liste(liste) %}
 <ul class="werkliste">
@@ -65,7 +65,7 @@
 {% endfor %}
 </ul>
 {% endmacro %}
-<section>
+{% if k.rezeption_zeitgen or k.forschung or not e.get('import') %}<section>
   <h2>Zeitgenössische Rezeption</h2>
   {% if k.rezeption_zeitgen %}{{ rez_liste(k.rezeption_zeitgen) }}{% else %}<p class="leer">Noch keine Besprechungen erfasst.</p>{% endif %}
 </section>
@@ -73,10 +73,12 @@
   <h2>Forschung</h2>
   {% if k.forschung %}{{ rez_liste(k.forschung) }}{% else %}<p class="leer">Noch keine Forschungsliteratur erfasst.</p>{% endif %}
 </section>
-<section id="befunde">
+{% endif %}
+{% if k.befunde or not e.get('import') %}<section id="befunde">
   <h2>Befunde in gedruckten Bibliografien</h2>
   {% for b in k.befunde %}{{ befund_karte(b, root) }}{% else %}<p class="leer">Noch kein Befund. Nachweise aus der «Bibliographie und literarischen Chronik der Schweiz» folgen nach der OCR-Auswertung.</p>{% endfor %}
 </section>
+{% endif %}
 {% if k.themen %}
 <section>
   <h2>Themen</h2>
@@ -92,7 +94,7 @@
   <ul class="werkliste">
   {% for w in k.werke %}
     <li class="werkzeile">{% if w.typ == 'werk' %}<cite>{{ lnk(w, root) }}</cite>{% else %}{{ lnk(w, root) }}{% endif %}
-      <span class="nebeninfo">{% for p in D.ref(w, 'autor') %}{{ lnk(p, root) }}{% endfor %}
+      <span class="nebeninfo">{% for p in D.ref(w, 'autor') %}{{ lnk(p, root) }}{% endfor %}{% for x in ('jahr', 'gattung', 'lebensdaten', 'geschlecht', 'art') if w.typ in ('werk', 'person') and D.wert(w, x) %}{% if w.typ == 'werk' or not loop.first %} · {% endif %}{{ D.wert(w, x) }}{% endfor %}
       {% for x in k.nach_werk[w.id] if x.id != w.id %} · über {{ TYPEN[x.typ][1] }}: {{ lnk(x, root) }}{% endfor %}</span>
     </li>
   {% endfor %}
@@ -104,7 +106,7 @@
 
 {# ================= PERSON ================= #}
 {% if e.typ == 'person' %}
-{% if k.werke %}<section><h2>Werke</h2><ul class="werkliste">{% for w in k.werke %}<li class="werkzeile"><cite>{{ lnk(w, root) }}</cite>{% set fs = D.von(w.id, 'fassung_von') %}<span class="nebeninfo">{{ D.wert(w, 'gattung', '') }}{% if fs %} · {{ fs|length }} Fassung{{ 'en' if fs|length > 1 else '' }}{% endif %}</span></li>{% endfor %}</ul></section>{% endif %}
+{% if k.werke %}<section><h2>Werke</h2><ul class="werkliste">{% for w in k.werke %}<li class="werkzeile"><cite>{{ lnk(w, root) }}</cite>{% set fs = D.von(w.id, 'fassung_von') %}<span class="nebeninfo">{{ D.wert(w, 'gattung', '') }}{% if D.wert(w, 'jahr') %}{% if D.wert(w, 'gattung') %} · {% endif %}{{ D.wert(w, 'jahr') }}{% endif %}{% if fs %} · {{ fs|length }} Fassung{{ 'en' if fs|length > 1 else '' }}{% endif %}</span></li>{% endfor %}</ul></section>{% endif %}
 {% if k.beitraege %}<section><h2>Beiträge</h2><ul class="werkliste">{% for b in k.beitraege %}<li class="werkzeile">{{ lnk(b, root) }}<span class="nebeninfo">{{ D.wert(b, 'art', '') }}{% if D.wert(b, 'jahr') %}, {{ D.wert(b, 'jahr') }}{% endif %}</span></li>{% endfor %}</ul></section>{% endif %}
 {% endif %}
 
