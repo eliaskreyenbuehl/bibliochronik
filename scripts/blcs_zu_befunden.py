@@ -231,8 +231,10 @@ def main():
             "match": {**m, "relation": "nachweis", "methode": "llm"} if m else
                      {"ziel": None, "personen": [], "relation": None, "methode": "regel", "konfidenz": 0,
                       "begruendung": "Noch nicht abgeglichen.", "kandidat_neu": False},
-            "provenienz": {"erstellt_von": "Haiku (Extraktion), blcs_zu_befunden.py (Überführung)", "datum": DATUM,
-                           "ocr_engine": None, "geprueft": None},
+            "provenienz": {"erstellt_von": "Haiku (Extraktion)" + (", PaddleOCR (fehlende Zeilen ergänzt)" if "paddle" in e["zeilen_quelle"] else
+                                            ", PaddleOCR (Zeilenteilung)" if "haiku_geteilt" in e["zeilen_quelle"] else "")
+                                           + ", blcs_zu_befunden.py (Überführung)", "datum": DATUM,
+                           "ocr_engine": "PaddleOCR" if set(e["zeilen_quelle"]) - {"haiku"} else None, "geprueft": None},
         }
         for f in pruefer.iter_errors(b):
             sys.exit(f"{b['id']}: {f.message}")
