@@ -47,6 +47,7 @@ Die Liste deutschschweizer Erzählliteratur 1880–1930 (Susanne Gubser, UB Base
 
 - 297 Personen und 1727 Werke der Liste, mit GND, Lebensdaten, Geschlecht und Region, soweit vorhanden
 - 3740 Einträge der Chronik, Jahrgang 1880 vollständig und Jahrgang 1881 bis Spalte 292, mit Link zum Scan. Nicht gelesene Spalten: `data/abdeckung_blcs.json`
+- Volltext-Abgleich 1876–1900: 242 Werke der Liste im OCR-Text aller Jahrgänge gesucht (PaddleOCR, Projekt Montes), 73 als Eintrag verzeichnet, 20 nur erwähnt, ungeprüft: `data/abgleich_volltext.json`, Bände und Jahrgänge in `data/baende_blcs.json`, Skript `scripts/volltext_abgleich.py`
 - 102 weitere Personen aus dem Basler Literarischen Archiv, bis Geburtsjahr 1910
 - Ausgaben aus swisscovery über einen einfachen Titelvergleich
 - 218 Verweise auf Digitalisate zu 149 Werken: Bilder (e-rara, Google Books), TEI (ELTeC-gsw), Text (Project Gutenberg). Filterbar in der Werkliste

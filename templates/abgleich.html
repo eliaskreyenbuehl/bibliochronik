@@ -7,14 +7,26 @@
 <section><h2>Wer und was zählt</h2>
 <p>Es gilt die Definition des Projekts von 2021: Romane, Novellen und Erzählungen, die 1880–1930 ursprünglich auf Deutsch erschienen sind. Massgebend für «deutschschweizerisch» ist der Sozialisationsort: «Wo ist die Person aufgewachsen und zur Schule gegangen?» Geburtsort, Verlagsort oder der Ländercode der GND reichen dafür nicht.</p></section>
 <section><h2>Werke der Liste in der Chronik</h2>
-{% set zz = ab.zeilen|rejectattr('jahr', 'equalto', '1879')|list %}
-<p>Von {{ zz|length }} Werken der Liste aus den Jahren 1880 und 1881 sind {{ zz|selectattr('gefunden')|list|length }} verzeichnet.</p>
+{% set gef = vt.values()|selectattr('status', 'in', ['verzeichnet', 'später verzeichnet'])|list %}
+{% set erw = vt.values()|selectattr('status', 'equalto', 'erwähnt')|list %}
+<p>Die Liste von 2021 enthält {{ vt|length }} Werke, die {{ vt_jahre[0] }}–1900 erschienen sind. Die Chronik ist für diese Jahre vollständig gescannt und mit OCR gelesen. Davon sind {{ gef|length }} als Eintrag verzeichnet ({{ (100 * gef|length / vt|length)|round|int }} %), {{ erw|length }} weitere nur erwähnt, etwa im Inhaltsverzeichnis einer Zeitschrift oder in einer Besprechung.</p>
+<table class="werktabelle"><thead><tr><th scope="col">Jahr</th><th scope="col">gefunden</th><th scope="col">nur erwähnt</th><th scope="col">nicht gefunden</th></tr></thead><tbody>
+{% for j in vt_jahre %}{% set vj = vt.values()|selectattr('jahr', 'equalto', j)|list %}
+<tr><td class="t-jahr">{{ j }}</td><td class="t-zahl">{{ vj|selectattr('status', 'in', ['verzeichnet', 'später verzeichnet'])|list|length }}</td><td class="t-zahl">{{ vj|selectattr('status', 'equalto', 'erwähnt')|list|length }}</td><td class="t-zahl">{{ vj|selectattr('status', 'in', ['nicht gefunden', 'zu kurz'])|list|length }}</td></tr>
+{% endfor %}</tbody></table>
+<p>Alle Werke mit Fundstelle stehen in der <a href="{{ root }}werke/index.html?c=ja,erw">Werkliste, Filter Chronik</a>. Die am Scan geprüften Zuordnungen für 1880 und 1881:</p>
 <table class="aussagen"><tbody>
 {% for z in ab.zeilen %}{% set w = D.ent[z.werk] %}
 <tr><th scope="row">{{ z.jahr }}</th><td><cite>{{ lnk(w, root) }}</cite>, {% for p in D.ref(w, 'autor') %}{{ lnk(p, root) }}{% endfor %}<br>
 {% if z.gefunden %}<a href="{{ z.scan }}">Jg. {{ z.jahrgang }}, Sp. {{ z.spalte }}</a>{% else %}<span class="offen">nicht gefunden</span>{% endif %}{% if z.notiz %} · {{ z.notiz }}{% endif %}</td></tr>
 {% endfor %}
 </tbody></table>
+<h3>Methode und Grenzen</h3>
+<p class="klein">Gesucht wird der Titelanfang (mindestens sechs Zeichen, ohne Leerzeichen und Akzente) über bis zu drei Zeilen, zusammen mit dem Nachnamen oder einem bekannten Pseudonym höchstens drei Zeilen davor oder danach. «Verzeichnet» heisst: Eine Zeile in der Nähe beginnt mit dem Nachnamen, oder ein Strich steht für denselben Namen wie im Eintrag davor. Gezählt wird ein Eintrag bis zwei Jahre nach dem Erscheinen. Alles andere gilt als Erwähnung. Ein Werk unter Pseudonym, mit anderem Titel oder mit stark verlesenem Text fehlt so; ein Teil der «nicht gefundenen» Werke dürfte deshalb doch verzeichnet sein. Kein Treffer ist am Scan geprüft, ausser den Zuordnungen 1880–1881 oben.</p>
+<p class="klein">Text: PaddleOCR (PP-OCRv5, gelesen auf capitulum und auf einem Mac, Projekt Montes), Zeilen nach Koordinaten geordnet. Seiten mit mehr als zwei Spalten trennt diese Ordnung nicht sauber. In der HathiTrust-Kopie fehlt 1900 Heft 7/8 (Spalten 79–96).</p>
+<table class="aussagen"><tbody>
+{% for b, x in baende.items() %}<tr><th scope="row">{{ x.jahrgaenge|first }}{% if x.jahrgaenge|length > 1 %}–{{ x.jahrgaenge|last }}{% endif %}</th><td><a href="{{ x.url }}">{{ b }}</a> · {{ x.quelle }} · {{ x.blaetter }} Blätter</td></tr>
+{% endfor %}</tbody></table>
 <p class="klein">{{ ab.methode }}</p></section>
 <section><h2>In der Chronik, nicht in der Liste</h2>
 <p>{{ D.invers['chronik-kandidaten']|length }} Verfasser:innen deutschsprachiger Erzählprosa: {{ lnk(D.ent['chronik-kandidaten'], root) }}. Ausgewertet sind der Jahrgang 1880 und der Jahrgang 1881 bis Spalte 292 (<a href="{{ root }}chronik/index.html">Abdeckung</a>). Gesucht wurde nach Gattungswörtern wie «Erzählung», «Novelle» oder «Roman». Die Zahl ist deshalb eine Untergrenze.</p></section>

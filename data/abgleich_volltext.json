@@ -1,0 +1,2785 @@
+{
+ "haggenmacher-danae-erzaehlung-aus-der-roemischen": {
+  "jahr": 1881,
+  "status": "zu kurz",
+  "treffer": []
+ },
+ "rodt-kairo": {
+  "jahr": 1897,
+  "status": "zu kurz",
+  "treffer": []
+ },
+ "spitteler-ei-ole": {
+  "jahr": 1887,
+  "status": "zu kurz",
+  "treffer": []
+ },
+ "spitteler-olaf": {
+  "jahr": 1887,
+  "status": "zu kurz",
+  "treffer": []
+ },
+ "spyri-sina-eine-erzaehlung-fuer-junge": {
+  "jahr": 1884,
+  "status": "zu kurz",
+  "treffer": []
+ },
+ "altherr-beckenfriedli-zuerich": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "altherr-das-fatale-almosen-eine-erzaehlung": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "bach-gelpke-novellen-aus-kuenstlerkreisen-und-harmlose": {
+  "jahr": 1893,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1894,
+    "band": "bibliographieund2324unse",
+    "blatt": 135,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "2  / Novellen aus Künstlerkreisen und harmlose / Erzählungen aus der Bundesstadt. In-8o. 248 / S. Glarus, J. Vogel. 3 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0135.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "bachofner-buxtorf-mathildens-genesung-eine-erzaehlung-aus": {
+  "jahr": 1876,
+  "status": "später verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1881,
+    "band": "bibliographieund1112unse",
+    "blatt": 105,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "pedagogica italiana. / Bachofner-Buxtorf, Anna. Mathilden's Genesung. Eine / Erzählung aus einem Kinderspital. 4. Auflage. / In-8º, 32 S. Basel, C. F. Spittler. — 25",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0105.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "bachofner-buxtorf-zweierlei-leben-eine-wahre-geschichte": {
+  "jahr": 1878,
+  "status": "später verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 193,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Heft 3. - Ernst Zahn: Menschen. - Zeitschriften - Périodiques. - III. Anzeigen - Annonces. / Bachofner-Buxdorf, Anna. Zweierlei Leben. 3. Aufl. / I. Bibliographie. 128 S. Basel, Kober C. F. Spittlers Nachf. - 85 / Leinwd. 1 75",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=193"
+   }
+  ],
+  "n": 1
+ },
+ "bachofner-buxtorf-die-liebe-suchet-nicht-das": {
+  "jahr": 1881,
+  "status": "verzeichnet",
+  "treffer": [],
+  "n": 0,
+  "geprueft_am_scan": {
+   "jahrgang": 1881,
+   "spalte": "274",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0141.jp2/full/max/0/default.jpg",
+   "notiz": ""
+  }
+ },
+ "bachofner-buxtorf-unter-einem-dach-eine-erzaehlung": {
+  "jahr": 1881,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1881,
+    "band": "bibliographieund1112unse",
+    "blatt": 141,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Annonces 25 Centimes la petite ligne. / Bachofner-Buxtorf, Anna. Unter einem Dach. Eine / Erzählung für die Jugend. Mit einem Bild in / Farbendruck. In-8º, 56 S. Basel, C. F. Spitt-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0141.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1,
+  "geprueft_am_scan": {
+   "jahrgang": 1881,
+   "spalte": "274",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0141.jp2/full/max/0/default.jpg",
+   "notiz": ""
+  }
+ },
+ "bachofner-buxtorf-rudolfs-geburtstags-geschenk-erzaehlung-fuer": {
+  "jahr": 1893,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1893,
+    "band": "bibliographieund2324unse",
+    "blatt": 85,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "119 S. In-16°. Basel, Jäger & Kober. / Rudolfs Geburtstags-Geschenk. 4· Aufl. 61 S. / In-160. Basel, Jäger & Kober. - 35 / Banderet, P. Resumé de grammaire française (avec",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0085.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "bachofner-buxtorf-der-weg-zum-frieden-eine": {
+  "jahr": 1896,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1896,
+    "band": "bibliographieund2529unse",
+    "blatt": 98,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "& Co. Par an 20 -; Union postale 25 — / Bachofner-Buxtorf, Anna. Der Weg zum Frieden. / Eine Erzählung. 3. Aufl. In-120. 59 S. Basel, / Jäger & Kober. - 35",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0098.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "baudenbacher-grueess-gott-volks-und-landschaftsbilder": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "beetschen-ein-pegasusritt-durch-die-schweiz": {
+  "jahr": 1896,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1896,
+    "band": "bibliographieund2529unse",
+    "blatt": 194,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Baur, Fritz, siehe: Jahrbuch, Basler. / Beetschen, A. Ein Pegasus-Ritt durch die Schweiz. / Mit 75 Illustr. von E. Buffetti. In-12º. 67 S. / Aarau, Müller & Trüb. Gebd. in Leinw. 2 50",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0194.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 3
+ },
+ "beetschen-flegeljahre-der-liebe": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "beetschen-scherben-aus-dem-muenchner-glaskasten": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "beetschen-ein-koenigstraum": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "beetschen-glaskastenscherben-und-secessioenliches-von-b": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "berlepsch-ledige-leute": {
+  "jahr": 1886,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1887,
+    "band": "bibliographieund17unse",
+    "blatt": 91,
+    "spalten": "173–174",
+    "art": "erwaehnung",
+    "text": "in Leipzig, ist erschienen: / Ledige Leute. / Zwei Novellen von / Goswina v. Berlepsch.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund17unse%2Fbibliographieund17unse_jp2.zip%2Fbibliographieund17unse_jp2%2Fbibliographieund17unse_0091.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "berlepsch-mann-und-weib": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "berlepsch-bergvolk": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "berlepsch-heimat": {
+  "jahr": 1899,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1899,
+    "band": "bibliographieund2529unse",
+    "blatt": 387,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "livereins. - 30 / Berlepsch, G. v. Heimat. Schweizer Novellen. / 80. 281 S. Stuttgart, Deutsche Verlagsanstalt. / 4 -; geb. 5 35",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0387.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 4
+ },
+ "berlepsch-thalia-in-der-sommerfrische": {
+  "jahr": 1892,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "berlepsch-mutter": {
+  "jahr": 1895,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "bernoulli-lucas-heland": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "beurmann-malerfahrten-im-orient-und-in": {
+  "jahr": 1891,
+  "status": "später verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 360,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Sauerländer & Co. Verlag. / Beurmann, E. Malerfahrten im Orient und in Spanien. / 80. 274 S. Basel, Georg & Co. 3 75; geb. 4 50 / Bitschnau, O. Das Leben des heiligen Gottes, nach",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0360.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1899,
+    "band": "bibliographieund2529unse",
+    "blatt": 446,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Demi-reliure, tranches dorées 14 — / Beurmann, E. Malerfahrten im Orient und in / Spanien. In-8°. 3 75 / * * Mit vielem Humor geschriebene Reisebilder eines",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0446.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1899,
+    "band": "hvd32044092517358",
+    "blatt": 144,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Demi-reliure, tranches dorées 14 - / Beurmann, E. Malerfahrten im Orient und in / Spanien. In-80. 3 75 / * Mit vielem Humor geschriebene Reisebilder eines",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=144"
+   }
+  ],
+  "n": 3
+ },
+ "biedermann-vier-historische-novellen": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "bosshart-der-grenzjaeger": {
+  "jahr": 1894,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "bosshart-im-nebel": {
+  "jahr": 1898,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 344,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "& Francke. 3 — / Bosshart, J. Im Nebel. Erzählungen aus den Schwei- / zer Bergen. In-8°. 404 S. Leipzig, H. Haessel. / 5 35",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0344.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "bosshart-das-bergdorf": {
+  "jahr": 1900,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1899,
+    "band": "bibliographieund2529unse",
+    "blatt": 393,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "dems. Am Bächli bi-n-i g'gange, Ged. v. F. / Bopp. Alex. Gavard. Heft 25. Das Berg- / dorf, Erz. v. J. Bosshart (Forts.). Geistergruss, / Ged. v. dems. Palmsonntag und Ostern in St.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0393.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 6
+ },
+ "camenisch-geschichten-und-sagen-aus-alt": {
+  "jahr": 1899,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1899,
+    "band": "bibliographieund2529unse",
+    "blatt": 428,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Hugo Richter.)  80 / Camenisch, N. Geschichten und Sagen aus Alt Fry / Rhätien. 12°. IV, 560 S. Davos. Hugo Richter. / 6 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0428.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1899,
+    "band": "hvd32044092517358",
+    "blatt": 126,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Hugo Richter.)  80 / Camenisch, N. Geschichten und Sagen aus Alt Fry / Rhätien. 12º. 1V, 560 S. Davos. Hugo Richter. / Caviezel, M. Das Oberengadin. Ein Fiihrer auf",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=126"
+   }
+  ],
+  "n": 2
+ },
+ "carnot-sigisbert-im-raetischen-tale": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "curti-johann-elmer": {
+  "jahr": 1876,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "farner-rigi-rosen-hist-roman": {
+  "jahr": 1897,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1897,
+    "band": "bibliographieund2529unse",
+    "blatt": 282,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Francke. 2 — / Farner, U. Rigi- Rosen. Historischer Roman mit / Illustrat. In-8º. 117 S. Zürich, Cäsar Schmidt. / 1 50",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0282.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "fechner-reuleaux-der-erste-beste-die-neuhofer": {
+  "jahr": 1895,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "fechner-reuleaux-allerleirauh-tiergeschichten-fuer-kinder": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "fechner-reuleaux-einsam-roman": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "felber-jeker-das-horn-von-uri-alpensage": {
+  "jahr": 1890,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "felber-jeker-die-zauberinsel": {
+  "jahr": 1893,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "felber-jeker-schwalben-sagen-maerchen-und-gedichte": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "feyler-ebene-wege-eine-erzaehlung-fuer": {
+  "jahr": 1888,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "flueckiger-orientreise-der-augusta-victoria": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "garbald-gredig-wilhelm-tell-historische-erzaehlung": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "garbald-gredig-erzaehlungen-aus-graubuendens-vergangenheit": {
+  "jahr": 1888,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "garbald-gredig-faustine": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "gerner-mark-amor-in-den-bergen-aus": {
+  "jahr": 1887,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1887,
+    "band": "bibliographieund17unse",
+    "blatt": 66,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "180, 16 p. Lausanne, Georges Bridel. - 20 / Gerner, Marie. Amor in den Bergen. Aus dem / schweizerischen Kurleben. Fröhlichen Kurgästen / gewidmet. Gr.-in-8o, 149 S. Zürich, Schröter &",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund17unse%2Fbibliographieund17unse_jp2.zip%2Fbibliographieund17unse_jp2%2Fbibliographieund17unse_0066.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1888,
+    "band": "bibliographieund18unse",
+    "blatt": 61,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "In Kalbldr. mit Goldschn. 5 — / Gerner, M. Amor in den Bergen. Aus dem schwei- / zerischen Kurleben. 2. Aufl. Gr. in-8°, 149 S. / Zürich, Schröter & Meyer. 2 50",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund18unse%2Fbibliographieund18unse_jp2.zip%2Fbibliographieund18unse_jp2%2Fbibliographieund18unse_0061.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "gerner-mark-das-leben-kein-traum-erzaehlung": {
+  "jahr": 1889,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1888,
+    "band": "bibliographieund18unse",
+    "blatt": 98,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "28-34. In-8°. Zürich, Schröter & Meyer. 9 05 / *** Inhalt: Nº 25. Das Leben kein Traum. Erzählung / von Marie Gerner. 81. S. Fr. 1. 50. - Nº 26. Der arme / Jack. Der blaue Vogel. Wiedergefunden. Drei Erzählungen",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund18unse%2Fbibliographieund18unse_jp2.zip%2Fbibliographieund18unse_jp2%2Fbibliographieund18unse_0098.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "gerner-mark-roesli-im-hinterhause-eine-erzaehlung": {
+  "jahr": 1890,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1890,
+    "band": "bibliographieund20unse",
+    "blatt": 88,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "2 Illustr. In-12º. 70 S. Basel, C. F. Spittler. — 50 / — Rösli im Hinterhause. Eine Erzählung. Mit / 2 Illustr. In-120. 94 S. Ebd. 60 / Geschichte, Illustrirte, der Schweiz. Von den Ur-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund20unse%2Fbibliographieund20unse_jp2.zip%2Fbibliographieund20unse_jp2%2Fbibliographieund20unse_0088.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1899,
+    "band": "bibliographieund2529unse",
+    "blatt": 437,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Ed. Rascher.) 3 20 / Gerner, Marie. Rösli im Hinterhause. 2. Aufl. 12º. / 96 S. m. 2 Bildern. Basel. Kober, C. F. Spittler's / Nachf. 60",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0437.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1899,
+    "band": "hvd32044092517358",
+    "blatt": 135,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Ed. Rascher.) 3 20 / Gerner, Marie. Rösli im Hinterhause. 2. Auf. 12º. / 96 S. m. 2 Bildern. Basel. Kober, C. F. Spittler's / Nachf. — 60",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=135"
+   }
+  ],
+  "n": 3
+ },
+ "gerner-mark-anneli-s-gaertlein-eine-erzaehlung": {
+  "jahr": 1890,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1890,
+    "band": "bibliographieund20unse",
+    "blatt": 88,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "80 S. Bern, K. J. Wyss. / Gerner, M. Anneli's Gärtlein. Eine Erzählung. Mit / 2 Illustr. In-12º. 70 S. Basel, C. F. Spittler. — 50 / — Rösli im Hinterhause. Eine Erzählung. Mit",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund20unse%2Fbibliographieund20unse_jp2.zip%2Fbibliographieund20unse_jp2%2Fbibliographieund20unse_0088.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1893,
+    "band": "bibliographieund2324unse",
+    "blatt": 54,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Impr. Frick (Georg & Co.). 6 — / Gerner, M. Annelis Gärtlein. Eine Erzählung. 2. / Aufl. In-160. 70 S. Basel, Jäger & Kober. - 50 / Gladbach, E. Charakteristische Holzbauten der",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0054.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "gerner-mark-fuenf-erzaehlungen": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "gerner-mark-vom-lieben-gott-geschickt-eine": {
+  "jahr": 1891,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1892,
+    "band": "bibliographieund2122unse",
+    "blatt": 124,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Frommel, E., siehe: Unsere Gäste. / Gerner, M. Vom lieben Gott geschickt. Eine Er- / zählung nach dem Leben. Mit Abbildd. In-120. / 86 S. Basel, C. F. Spittler. — 60",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2122unse%2Fbibliographieund2122unse_jp2.zip%2Fbibliographieund2122unse_jp2%2Fbibliographieund2122unse_0124.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "gerner-mark-auf-hofer-alp-wohnt-auch": {
+  "jahr": 1893,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "gerner-mark-eine-gesegntete-kur": {
+  "jahr": 1894,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "gerner-mark-lobe-den-herrn-meine-seele": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "gerner-mark-auch-eine-weihnacht-eine-erzaehlung": {
+  "jahr": 1899,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "gerner-mark-zwei-treppen-hoeher-eine-erzaehlung": {
+  "jahr": 1899,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "gerner-mark-ein-weihnachtsegen-erzaehlung": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "girsberger-willy-der-ofenloewe-erzaehlung": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "girsberger-willy-ueberlistet-erzaehlung-aus-ostende": {
+  "jahr": 1896,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1896,
+    "band": "bibliographieund2529unse",
+    "blatt": 176,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Girard, E. de, voir: Beiträge z. Gesch. d. Nat.-Ökon. / Girsberger, S. Überlistet. Erzählung aus Ostende. / Mit 31 Federzeichnungen von Mary Rahn. Gr. / in-8º. 96 S. Zürich, J. A. Preuss. 2 50",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0176.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "girsberger-willy-mutter-und-sohn-eine-paedagogische": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "goetz-klein-edelweiss-im-schweizerland": {
+  "jahr": 1892,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1892,
+    "band": "bibliographieund2122unse",
+    "blatt": 194,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "XV, 234 p. Neuchâtel, Attinger frères. 3 50 / Goetz, M. Klein Edelweiss im Schweizerland. Eine / Geschichte in Bildern für die lieben Kinder. / Gr. in-8°. Zürich, Hofer & Burger. Geb. 4 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2122unse%2Fbibliographieund2122unse_jp2.zip%2Fbibliographieund2122unse_jp2%2Fbibliographieund2122unse_0194.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "goetz-arm-und-verwaist": {
+  "jahr": 1894,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1895,
+    "band": "bibliographieund2529unse",
+    "blatt": 31,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "hardt. Cart. toile 3 — / Goetz, M. Arm und verwaist. 12 Taf. Gr. in-80. / 12 S. Zürich, Hofer & Burger. Cart. 3 50 / Goldbeck, P. Die Nematoden in den Respirations-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0031.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "greyerz-auf-den-hoehen-des-gurnigel": {
+  "jahr": 1883,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "greyerz-adelante-eine-selzacher-kuenstlernovelle": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "haggenmacher-die-gefangenen-geschichten-und-bilder": {
+  "jahr": 1885,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "haggenmacher-vorwaerts-und-aufwaerts-preisgekroente-erzaehlung": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "haggenmacher-kaempferinnen-zwei-novellen": {
+  "jahr": 1893,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "haggenmacher-kleine-geschichten": {
+  "jahr": 1893,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "hartmann-schweizernovellen-berlin": {
+  "jahr": 1877,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1876,
+    "band": "bibliographieund17unse_0",
+    "blatt": 363,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "hunderts. 274 S. 16. Berlin, 0. Janke. 4. — / - Schweizer-Novellen. 361 S. 16. Daselbst. / Keller, Dr. C. Untersuchungen über Anatomie und / 15. — Entwicklungsgeschichte einiger Spongien des",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund17unse_0%2Fbibliographieund17unse_0_jp2.zip%2Fbibliographieund17unse_0_jp2%2Fbibliographieund17unse_0_0363.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1876,
+    "band": "bibliographieund17unse_0",
+    "blatt": 377,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Bern, Wyss. 2.  / Hartmann, Alfr., Schweizer Novellen. 3 Bde. 8. / Berlin, Otto Janke. 9. 35 / -.75 Heer, Dr. O., Flora fossilis arctica. Die fossile",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund17unse_0%2Fbibliographieund17unse_0_jp2.zip%2Fbibliographieund17unse_0_jp2%2Fbibliographieund17unse_0_0377.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1879,
+    "band": "bibliographieund09unse",
+    "blatt": 118,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Heilung. In-8o. Zürich, Cäs. Schmidt. 1 50 / Hartmann, Alfred. Neue Schweizer-Novellen. In-8º, / 283 S. Berlin, Otto Janke. 2 70 / *** Inhalt: Tannenbaum und Dattelpalme. Eine",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund09unse%2Fbibliographieund09unse_jp2.zip%2Fbibliographieund09unse_jp2%2Fbibliographieund09unse_0118.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 5
+ },
+ "hartmann-neue-schweizernovellen-berlin": {
+  "jahr": 1879,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1879,
+    "band": "bibliographieund09unse",
+    "blatt": 118,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Heilung. In-8o. Zürich, Cäs. Schmidt. 1 50 / Hartmann, Alfred. Neue Schweizer-Novellen. In-8º, / 283 S. Berlin, Otto Janke. 2 70 / *** Inhalt: Tannenbaum und Dattelpalme. Eine",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund09unse%2Fbibliographieund09unse_jp2.zip%2Fbibliographieund09unse_jp2%2Fbibliographieund09unse_0118.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 3,
+  "geprueft_am_scan": {
+   "jahrgang": 1880,
+   "spalte": "187",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0098.jp2/full/max/0/default.jpg",
+   "notiz": "Besprechung."
+  }
+ },
+ "hartmann-fortunat-berlin-1879-3-bde": {
+  "jahr": 1879,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1879,
+    "band": "bibliographieund09unse",
+    "blatt": 108,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "und Nationalrath Emil Frei am Grabe Stämpfli's. - / Jakob Stämpfi. Dichtung von Emma Matthys. — For- / tunat, Roman von Alfred Hartmann, beurtheilt von / E. F.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund09unse%2Fbibliographieund09unse_jp2.zip%2Fbibliographieund09unse_jp2%2Fbibliographieund09unse_0108.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "hartmann-der-gerechte-branntweinbrenner-volksroman-bern": {
+  "jahr": 1881,
+  "status": "verzeichnet",
+  "treffer": [],
+  "n": 0,
+  "geprueft_am_scan": {
+   "jahrgang": 1881,
+   "spalte": "173",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0091.jp2/full/max/0/default.jpg",
+   "notiz": ""
+  }
+ },
+ "hartmann-auf-schweizer-erde-novellen-bern": {
+  "jahr": 1883,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1882,
+    "band": "bibliographieund1112unse",
+    "blatt": 289,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Gerold's Sohn. 2 50 / Hartmann, Alfred. Auf Schweizererde. Neue No- / vellen. I. Bändchen: 1. Autochthonen und Tou- / risten. 2. Orgetorix. In-8°, 416 S. Bern, K. J.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0289.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1883,
+    "band": "bibliographieund1314unse",
+    "blatt": 55,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Wien, Gerold. 2 70 / Hartmann, Alfred. Auf Schweizererde. Neue Novel- / len. II Bändchen: Die Aufzeichnungen des Bru- / ders Arsenius. Der Töpfergeselle. In-80, 437 S.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1314unse%2Fbibliographieund1314unse_jp2.zip%2Fbibliographieund1314unse_jp2%2Fbibliographieund1314unse_0055.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1884,
+    "band": "bibliographieund1314unse",
+    "blatt": 215,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "64 S. St. Gallen, Huber & Cie. 1 20 / Hartmann, Alfred. Auf Schweizererde. Neue Novel- / len. 3. Bdch.: Der Wunderdoktor. Ein Schüler / Hipp's. Eros im Irrenhause. In-8º, 404 S. Bern,",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1314unse%2Fbibliographieund1314unse_jp2.zip%2Fbibliographieund1314unse_jp2%2Fbibliographieund1314unse_0215.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 3
+ },
+ "heer-im-ballon-fahrten-des-kapitaen": {
+  "jahr": 1892,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1892,
+    "band": "bibliographieund2122unse",
+    "blatt": 173,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "48 S. Ebd. 35 / Heer, J. C. Im Ballon. Fahrten des Capitän Spel- / terini. In-8o. 112 S. Zürich, A. Gull. Cart. 1 50 / Geb. 2 50",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2122unse%2Fbibliographieund2122unse_jp2.zip%2Fbibliographieund2122unse_jp2%2Fbibliographieund2122unse_0173.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 3
+ },
+ "heer-an-heiligen-wassern": {
+  "jahr": 1900,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 182,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Zürich, der bekannte Schriftsteller. der Verfasser / der alpinen Romane „An heiligen Wassern\" und / „Der König der Bernina.\" Er leitete während / 6 Jahren das Feuilleton der Neuen Zürcher Zeitung",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=182"
+   }
+  ],
+  "n": 1
+ },
+ "heer-der-koenig-der-bernina-roman": {
+  "jahr": 1900,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 182,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "der alpinen Romane „An heiligen Wassern\" und / „Der König der Bernina.\" Er leitete während / 6 Jahren das Feuilleton der Neuen Zürcher Zeitung / und wohnt nun als Redaktor der „Gartenlaube“",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=182"
+   }
+  ],
+  "n": 1
+ },
+ "heer-ferien-an-der-adria": {
+  "jahr": 1888,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1888,
+    "band": "bibliographieund18unse",
+    "blatt": 71,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "illustrée. / Heer, J. Ferien an der Adria. Bilder aus Süd- / Oesterreich. In-80, IV. 152 S. Frauenfeld, J. / Huber & Cie. 3 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund18unse%2Fbibliographieund18unse_jp2.zip%2Fbibliographieund18unse_jp2%2Fbibliographieund18unse_0071.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "hetzel-vergangene-tage-eine-basler-familiengeschichte": {
+  "jahr": 1879,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1879,
+    "band": "bibliographieund09unse",
+    "blatt": 102,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "428 p. Genève et Bâle, H. Georg. 5 — / Hetzel, Elisabeth. Vergangene Tage. Eine Basler / Familiengeschichte. In - 8º, 210 S. Basel, C. / Detloff. 3 -",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund09unse%2Fbibliographieund09unse_jp2.zip%2Fbibliographieund09unse_jp2%2Fbibliographieund09unse_0102.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "hetzel-haimelig-fuer-jung-und-alt": {
+  "jahr": 1885,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1884,
+    "band": "bibliographieund1314unse",
+    "blatt": 230,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Gebr. Benziger. Geb. 1 50 / Hetzel, E. Haimelig! Für Jung und Alt. 1. Bänd- / chen. In-8°. Basel, Birkhäuser. 2 — / Heuberger, J. Die zeitlichen Grenzen der Wirksam-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1314unse%2Fbibliographieund1314unse_jp2.zip%2Fbibliographieund1314unse_jp2%2Fbibliographieund1314unse_0230.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "hetzel-aus-tiefer-noth-erinnerungen-an": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "kelterborn-hans-holbein-sitten-und-lebensbild": {
+  "jahr": 1897,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1897,
+    "band": "bibliographieund2529unse",
+    "blatt": 251,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "40. 37 S. Bern. Programm. / Kelterborn, Rud. Hans Holbein. Sitten- u. Lebensbild / aus der Reformationszeit. In-8o. 112 S. Zürich, / Th. Schröter. 1 50",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0251.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 194,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "u. 1 Formular. Bern, C. Sturzenegger. Cart. 1 50 / Kelterborn, R. Hans Holbein. Sitten- u. Lebensbild / aus der Reformationszeit. 2. Auf. Gr. 8°. 112 S. / Zürich, Th. Schröter's Verlag. 1 50",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=194"
+   }
+  ],
+  "n": 2
+ },
+ "kelterborn-sechs-humoristische-novellen": {
+  "jahr": 1899,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "keller-zuericher-novellen-novellenzyklus": {
+  "jahr": 1877,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1878,
+    "band": "bibliographieund08unse",
+    "blatt": 139,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "brosch. -25 / Keller, Gottfr. Züricher Novellen. 2. Aufl. 2 Bde. / In-8°. Stuttgart, Göschen'sche Buchh. 12 — / Keller-Miroglio, A. et L. Willemin. Deutsches Lese-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund08unse%2Fbibliographieund08unse_jp2.zip%2Fbibliographieund08unse_jp2%2Fbibliographieund08unse_0139.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1888,
+    "band": "bibliographieund18unse",
+    "blatt": 100,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Kaulek, J., voir: Inventaire. / Keller, Gottfried. Züricher Novellen. 5. Aufl. 2 Bde. / 318 u. 200 S. Berlin, Bessersche Buchhandlg. / (W. Hertz). 12 -",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund18unse%2Fbibliographieund18unse_jp2.zip%2Fbibliographieund18unse_jp2%2Fbibliographieund18unse_0100.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 3
+ },
+ "keller-das-sinngedicht-novellenzyklus": {
+  "jahr": 1881,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1881,
+    "band": "bibliographieund1112unse",
+    "blatt": 55,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Luzern, Gebr. Räber.  20 / Keller, Gottfried. Das Sinngedicht. Novellen. / Enthalten in: „Deutsche Rundsehau“, 1881, Heft4—8. / Leboulleux, L. Précis d’arithmétique. In-12, 175 p.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0055.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1,
+  "geprueft_am_scan": {
+   "jahrgang": 1881,
+   "spalte": "101",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0055.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet ist der Vorabdruck in der «Deutschen Rundschau»."
+  }
+ },
+ "keller-martin-salander-roman": {
+  "jahr": 1886,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1886,
+    "band": "bibliographieund16unse",
+    "blatt": 6,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Räber. 7  / Keller, Gottfr. Martin Salander. Roman. / In: „Deutsche Rundschau“ 1886. Heft 4, S. 1/30. / ",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund16unse%2Fbibliographieund16unse_jp2.zip%2Fbibliographieund16unse_jp2%2Fbibliographieund16unse_0006.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1886,
+    "band": "bibliographieund16unse",
+    "blatt": 117,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Buchhandlung). 3 — / Keller, Gottfried. Martin Salander. 1.—4. Aufl. In- / 8°, 451 S. Berlin, Besser'sche Buchhandlung / (W. Hertz). broch. 8 —, geb. 9 35",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund16unse%2Fbibliographieund16unse_jp2.zip%2Fbibliographieund16unse_jp2%2Fbibliographieund16unse_0117.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "kramer-im-doktorhaus-eine-erzaehlung-fuer": {
+  "jahr": 1889,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1889,
+    "band": "bibliographieund19unse",
+    "blatt": 90,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Mk. 1 — / Kramer, E. Im Doktorhaus. Eine Erzählung. In-160. / 57 S. Basel, C. F. Spittler. - 35 / Krummel, L. Die Episteln des Kirchenjahres, er-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund19unse%2Fbibliographieund19unse_jp2.zip%2Fbibliographieund19unse_jp2%2Fbibliographieund19unse_0090.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "kramer-die-uebrigen-brocken-eine-erzaehlung": {
+  "jahr": 1891,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1891,
+    "band": "bibliographieund2122unse",
+    "blatt": 31,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Kowalevsky, A. O., voir: Annales. / Kramer, E. Die übrigen Brocken. Eine Erzählung / aus der Sommerfrische. In-12o. 48 S. Basel, / C.F. Spittler. - 30",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2122unse%2Fbibliographieund2122unse_jp2.zip%2Fbibliographieund2122unse_jp2%2Fbibliographieund2122unse_0031.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "kramer-der-friedel-von-stroebeck": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "lieb-ausgekaempft-eine-novelle": {
+  "jahr": 1879,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "lieb-zwei-novellen": {
+  "jahr": 1880,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "lienert-geschichten-aus-den-schwyzerbergen": {
+  "jahr": 1894,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "lienert-erzaehlungen-aus-der-ur-schweiz": {
+  "jahr": 1895,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "lienert-geschichten-aus-der-sennhuette": {
+  "jahr": 1899,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 362,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "geb. 3 / Lienert, Meinrad. Geschichten aus der Sennhütte. / Neue Erzählungen. 80. 284 S. Frauenfeld, J. / Huber's Verlag. 4 -; geb. 5 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0362.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "lienert-zugvoegel": {
+  "jahr": 1897,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1897,
+    "band": "bibliographieund2529unse",
+    "blatt": 268,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Die Schweiz. 1897. Heft 5. / Zugvögel. Eine Geschichte aus den Bergen, / von Meinrad Lienert. Der zoologische Gar- / ten in Basel, von R. Siegmund (mit 4 Abbild.).",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0268.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1897,
+    "band": "bibliographieund2529unse",
+    "blatt": 278,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "von E. Markees (mit Porträt und Faksimile). / Zugvögel. Eine Geschichte aus den Bergen, von / M. Lienert (Fortsetzung). Was uns in Zürich / die Steine erzählen, von L. Wehrli (mit 3 Ab-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0278.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1897,
+    "band": "bibliographieund2529unse",
+    "blatt": 278,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Der Schöpfer des Bubenberg-Denkmals in Bern. / Beilage u. 3 Kunstblätter. - Heft 7. Zugvögel. / Eine Geschichte aus den Bergen, von M. Lienert. / Blumenwächter. Gedicht von E. Kreidolf (mit",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0278.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1897,
+    "band": "bibliographieund2529unse",
+    "blatt": 279,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Scherz-Idyll. Gedicht von A. Beetschen. Bei- / lage u. 3 Kunstblätter. — Heft 8. Zugvögel. / Eine Geschichte aus den Bergen, von M. Lienert / (Schluss). Versunken. Gedicht von E. Erma-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0279.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 4
+ },
+ "meyer-angela-borgia": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "meyer-plautus-im-nonnenkloster-novelle": {
+  "jahr": 1882,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "meyer-gustav-adolfs-page-novelle": {
+  "jahr": 1882,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "meyer-das-leiden-eines-knaben-novelle": {
+  "jahr": 1883,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "meyer-die-hochzeit-des-moenchs-novelle": {
+  "jahr": 1884,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "meyer-die-richterin-novelle": {
+  "jahr": 1885,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1885,
+    "band": "bibliographieund15unse",
+    "blatt": 87,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "forschung“, Bd. 38, S. 162-176. / -_ C. F. Die Richterin. (1. Hälfte.) / *** Enth. in: „Deutsche Rundschau“, 1s85, S. 1-26. / Meyer v. Knonau. Besprechung von Joh. Dierauer.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund15unse%2Fbibliographieund15unse_jp2.zip%2Fbibliographieund15unse_jp2%2Fbibliographieund15unse_0087.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1885,
+    "band": "bibliographieund15unse",
+    "blatt": 107,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "hausen, J. Stötzner. 2 — / Meyer, Conrad Ferdinand. Die Richterin. Novelle. / *** In: „Deutsche Rundschau“, Oktober 1885. u. Folge. / — P. Gabriel. Wie sollen Handschriften-Kataloge",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund15unse%2Fbibliographieund15unse_jp2.zip%2Fbibliographieund15unse_jp2%2Fbibliographieund15unse_0107.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "meyer-die-versuchung-des-pescara-novelle": {
+  "jahr": 1887,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "meyer-der-schuss-von-der-kanzel": {
+  "jahr": 1878,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1878,
+    "band": "bibliographieund08unse",
+    "blatt": 43,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Der vorliegende Jahrgang enthält: 1) Lavater im / Verhältniss zu Göthe, von J. C. Mörikofer. 2) Der / Schuss von der Kanzel, Novelle von C. Ferd. / Meyer. 3) Zwei rivalisirende zürcherische Gelehrte",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund08unse%2Fbibliographieund08unse_jp2.zip%2Fbibliographieund08unse_jp2%2Fbibliographieund08unse_0043.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1890,
+    "band": "bibliographieund20unse",
+    "blatt": 6,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "zer. Stenographenvereins. Bd. II.: Meyer, C. F. / Der Schuss von der Kanzel. In-8º. IV, 68 S. / Wetzikon, Verlag d. Allg. Schweizer. Steno- / graphenver. (H. Bebie), 1889. 1 25, gebd. 2 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund20unse%2Fbibliographieund20unse_jp2.zip%2Fbibliographieund20unse_jp2%2Fbibliographieund20unse_0006.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "mueller-jakob-der-kraemer-oder-wie": {
+  "jahr": 1882,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "muralt-ulrich-lehmvoegelein-geschichte-eines-ungluecklichen-maedchens": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "muralt-wegmann-hannas-ferien-eine-erzaehlung-fuer": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "muralt-wegmann-im-schatten-erblueht-eine-erz": {
+  "jahr": 1897,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1897,
+    "band": "bibliographieund2529unse",
+    "blatt": 293,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "117 S. Chur, Jul. Rich. 2 20 / Willner, M. (Lily von Muralt). Im Schatten erblüht. / Eine Erzählung für Mädchen. In-8º. 103 S. / Zürich, Art. Institut Orell Füssli. Eleg. geb.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0293.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "muralt-wegmann-lockenkoepfchen-eine-erzaehlung-fuer-kinder": {
+  "jahr": 1899,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1899,
+    "band": "bibliographieund2529unse",
+    "blatt": 439,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Müller, R., siehe: Amicis, E. de. / Muralt, L. v. (M. Willner). Lockenköpfchen. Eine / Erzählung für Kinder im Alter von 8-12 Jahren. / 8°. III, 138 S. Zürich. Art. Institut Orell Füssli.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0439.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1899,
+    "band": "hvd32044092517358",
+    "blatt": 137,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Muller, R., siehe: Amicis, E. de. / Muralt, L. v. (M. Willner ). Lockenköpfchen. Eine / Erzählung für Kinder im Alter von 8-12 Jahren. / 8°. III, 138 S. Zürich. Art. Institut (rell Füssli.",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=137"
+   }
+  ],
+  "n": 2
+ },
+ "muralt-wegmann-vier-namens-schwestern-eine-erzaehlung": {
+  "jahr": 1899,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 362,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "G. Berthoud. 1 - / Muralt, Lily von, (Meta Willner). Vier Namens- / schwestern. E. Erzählung f. Mädchen v. 12-15 / Jahren. 80. III, 137 S. Zürich, Art. Institut Orell",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0362.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "hvd32044092517358",
+    "blatt": 60,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "G. Berthoud. 1 - / Muralt, Lily von, (Meta Willner). Vier Namens- / schwestern. E. Erzählung f. Mädchen v. 12--15 / Jahren. 80. III, 137 S. Zürich, Art. Institut Orell",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=60"
+   }
+  ],
+  "n": 2
+ },
+ "muralt-wegmann-unbewusster-einfluss-eine-erzaehlung-fuer": {
+  "jahr": 1900,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 223,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "schnitt 550 / Muralt, L. von. Unbewusster Einfluss. Eine Erzäh- / lung für Backfischchen. kl. 8°. 134 S. Zürich, / Verlag: Art.-Inst. Orell Füssli. geb. 3—",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=223"
+   }
+  ],
+  "n": 1
+ },
+ "naef-hueni-reise-erinnerungen": {
+  "jahr": 1892,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "naef-hueni-zehn-wahre-geschichten-oder-predigtenin": {
+  "jahr": 1893,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "nydegger-aus-dem-bembiet-geschichten-und": {
+  "jahr": 1879,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "nydegger-bei-der-kessigrube-erzaehlung": {
+  "jahr": 1885,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "nydegger-hansli-und-hans-eine-wahre": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "nydegger-der-wilde-haemmel-ein-bild": {
+  "jahr": 1892,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "nydegger-waelsch-zung-ist-untruew-schweizerische": {
+  "jahr": 1893,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "nydegger-hans-der-chuejer-oder-use": {
+  "jahr": 1894,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "nydegger-eine-pfarrwahl-in-rumpelbach-humoreske": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "oschwald-ringier-dies-und-das-novellen-und": {
+  "jahr": 1899,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1899,
+    "band": "bibliographieund2529unse",
+    "blatt": 451,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "S. 1-80. Basel, Benno Schwabe. à 1 25 / Oschwald-Ringier, F. Dies und Das. Novellen und / Geschichten. Zweite bill. Volksausgabe. 8º. 242 S. / Aarau, H. R. Sauerländer & Co. 3 60, geb. 4 80",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0451.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1899,
+    "band": "hvd32044092517358",
+    "blatt": 149,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "S. 1-80. Basel, Benno Schwabe. à 1 25 / Oschwald-Ringier, F. Dies und Das. Novellen und / Geschichten. Zweite bill. Volksausgabe. 8°. 242 S. / Aarau, H. R. Sauerlinder & (o. 3 60, geb. 4 80)",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=149"
+   }
+  ],
+  "n": 2
+ },
+ "oser-jugendgeschichten-den-enkeln-erzaehlt-friedrich": {
+  "jahr": 1888,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1887,
+    "band": "bibliographieund17unse",
+    "blatt": 96,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Nippold, F., Dr., siehe: Hagenbach, K. R., Dr. / Oser, Heinrich. Jugendgeschichten. Den Enkeln er- / zählt. In-8°, 69 S. Basel, Felix Schneider. 1 60 / gebd. 2 20",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund17unse%2Fbibliographieund17unse_jp2.zip%2Fbibliographieund17unse_jp2%2Fbibliographieund17unse_0096.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 3
+ },
+ "oser-bruder-adolphus-ein-klosteridyll": {
+  "jahr": 1887,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1886,
+    "band": "bibliographieund16unse",
+    "blatt": 43,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Haller. — 50 / Oser, Friedrich, Bruder Adolphus. Ein Klosteridyll. / Illustrirt von Karl Jauslin. Volksausgabe. Basel, / M. Bernheim. 1 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund16unse%2Fbibliographieund16unse_jp2.zip%2Fbibliographieund16unse_jp2%2Fbibliographieund16unse_0043.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "planta-maerchen-und-erzaehlungen-fuer-kinder": {
+  "jahr": 1895,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "planta-nachgelassene-erzaehlungen": {
+  "jahr": 1898,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 354,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Gebhardt. 4 - / Planta, A. v. Nachgelassene Erzählungen. In-80. / 105 S. Bern, K. J. Wyss Verlag. 1 50 / Pletscher, A. Die Gesprächsform im Dienste der",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0354.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "reber-der-wunderbecher-eine-zukunftsgeschichte": {
+  "jahr": 1893,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1894,
+    "band": "bibliographieund2324unse",
+    "blatt": 161,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Im Anzeiger f. schweiz. Alterthumskunde. 1894. 2. / Reber, P. Der Wunderbecher. Eine Zunftgeschichte / in 1 Aufzug. In-80. 35 S. Basel, B. Schwabe. / 1 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0161.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "rodt-fruehlingstage-in-griechenland": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rodt-in-kleinasien": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rodt-roemische-festtage": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rodt-von-cairo-nach-jerusalem": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rodt-aus-dem-alten-illyrien": {
+  "jahr": 1897,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 320,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Rochat, A., voir: Vuillet, Aug. / Rodt, C. von. Aus dem alten Illyrien. Reiseerinner- / ungen. In-8º. 93 S. Bern, Schmid & Francke. / 1 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0320.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "hvd32044092517358",
+    "blatt": 18,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Rochat, A., voir: Vuillet, Aug. / Rodt, C. von. Aus dem alten Illyrien. Reiseerinner- / ungen. In-8°. 93 S. Bern, Schmid & Francko. / 1 ",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=18"
+   }
+  ],
+  "n": 2
+ },
+ "rodt-bilder-aus-konstantinopel": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rodt-reise-erinnerungen-aus-algier-und": {
+  "jahr": 1899,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rodt-trinakria": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rohr-riggenbach-aus-der-kinderzeit-eine-erz": {
+  "jahr": 1898,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1899,
+    "band": "bibliographieund2529unse",
+    "blatt": 383,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "die Staffeltarife im besonderen mit Hinblick a. / d. schweizer. Eisenbahnverstaatlichung. 8o. 139 Rohr, E. Aus der Kinderzeit. Eine Erzählg. 120. / S. Bern 1898 (Schmid & Francke). 2 80 / Nizsola, G., voir: L'Educatore.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0383.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1899,
+    "band": "hvd32044092517358",
+    "blatt": 81,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "die Staffeltarife im besonderen mit Hinblick a. Ringier. J. R., siohe: Neujahrsblatt. / d. schweizer. Eisenbahnverstaatlichung. 8º. 139 Rohr, E. Aus der Kinderzeit. Eine Erzählg. 120. / S. Bern 1898 (Schmid & Francke). 2 80 / Nizsola, G., voir : L'Educatore.",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=81"
+   }
+  ],
+  "n": 2
+ },
+ "rohr-riggenbach-wie-peter-das-glueck-fand": {
+  "jahr": 1900,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 204,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Nachf. - 60 gebd. 1 -- / Wie Peter das Glück fand. 12°. 48 S. Idem. - 25 / Gutgemacht. Eine Erzählung für Kinder. 12°. / 32 S. Idem. 25",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=204"
+   }
+  ],
+  "n": 1
+ },
+ "rohr-riggenbach-gut-gemacht-eine-erz-fuer": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rohr-riggenbach-samstag-nachmittage-erzaehlungen-fuer-kinder": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rueetschi-bizius-schulfreie-tage-3-erz": {
+  "jahr": 1881,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rueetschi-bizius-zwei-jahre-im-dorfe-erz": {
+  "jahr": 1892,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rueetschi-bizius-aus-der-heimat-1880": {
+  "jahr": 1880,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1879,
+    "band": "bibliographieund09unse",
+    "blatt": 171,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Alterthumskunde, Nr. 4. / Walden, Marie. Aus der Heimath. Zwei Erzäh- / lungen. In-8°. Bern, B. F. Haller. 4 — / *** Inhalt: Die beiden Collegen. — Zwei Jahre im",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund09unse%2Fbibliographieund09unse_jp2.zip%2Fbibliographieund09unse_jp2%2Fbibliographieund09unse_0171.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1884,
+    "band": "bibliographieund1314unse",
+    "blatt": 123,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "(einzelne Hefte) 2 — / Walden, Marie. Aus der Heimat. 4 Erzählungen. / II. Band. In-8°, 283 S. Bern, B. F. Haller. 4 — / Weber, Robert. De l'obturation dentaire. Thèse sou-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1314unse%2Fbibliographieund1314unse_jp2.zip%2Fbibliographieund1314unse_jp2%2Fbibliographieund1314unse_0123.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 4,
+  "geprueft_am_scan": {
+   "jahrgang": 1880,
+   "spalte": "76",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0042.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet unter dem Pseudonym Marie Walden (laut Wikidata), mit Besprechung. Die GND führt diese Namensform nicht."
+  }
+ },
+ "rueetschi-bizius-das-orakel": {
+  "jahr": 1887,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1887,
+    "band": "bibliographieund17unse",
+    "blatt": 29,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "L. v. Greyerz. — Einiges von Jeremias Gotthelf: / Das Orakel. (Nach einer Lebensskizze J. Gotthelfs / von Marie Walden.) Von E. Matthys; Albert / Bitzius (J. Gotthelf) über den Feldpredigerdienst.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund17unse%2Fbibliographieund17unse_jp2.zip%2Fbibliographieund17unse_jp2%2Fbibliographieund17unse_0029.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "rueetschi-bizius-zweimal-bestraft": {
+  "jahr": 1879,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rueetschi-bizius-zwei-kollegen": {
+  "jahr": 1877,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "rueetschi-bizius-unter-frauen": {
+  "jahr": 1886,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1885,
+    "band": "bibliographieund15unse",
+    "blatt": 89,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "dimann. — Spruchdichtungen v. R. Weber. — / Unter Frauen, Bern. Sittengemälde v. M. Wal- / den. - Gottfried Keller als Lyriker v. E. Ziel. / — Das sanguinische Temperament. — Rede",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund15unse%2Fbibliographieund15unse_jp2.zip%2Fbibliographieund15unse_jp2%2Fbibliographieund15unse_0089.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "salis-die-schutzengel": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "salis-auserwaehlte-frauen-unserer-zeit": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "schaetti-haagrose-erzaehlungen": {
+  "jahr": 1895,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1895,
+    "band": "bibliographieund2529unse",
+    "blatt": 73,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "73 S. Zürich, E. Speide!. 1 — / Schaetti, Hedwig. Haagrosen. Erzählungen aus dem / schweizer. Volksleben. In-8°. 122 S. Berlin, / Buchh. der Berl. Stadtmission. brosch. 1 35",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0073.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schaetti-trotzig-und-verzagt-lebensgeschichte-einer": {
+  "jahr": 1895,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1895,
+    "band": "bibliographieund2529unse",
+    "blatt": 26,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Scheitlins Buchh. geb. 4 50 / Schätti, H. Trotzig und verzagt. Lebensgeschichte / einer Frau aus dem Volke. In-16o. 52 S. Basel, / Jäger & Kober. 30",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0026.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schaetti-beim-lampenschein-mit-muetterlein-erzaehlungen": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "schaetti-hagebutten-erzaehlungen": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "schlatter-das-waislein-eine-erzaehlung-fuer": {
+  "jahr": 1889,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1889,
+    "band": "bibliographieund19unse",
+    "blatt": 110,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "136 S. Basel, C. F. Spittler. 1 -, Leinw. 2 — / Das Waislein. Eine Erzählung für jung u. alt. / In-120. 27 S. Ebd. - 25 / Schnyder, J., siehe: Reben.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund19unse%2Fbibliographieund19unse_jp2.zip%2Fbibliographieund19unse_jp2%2Fbibliographieund19unse_0110.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schlatter-am-wege-gepflueckt-zwoelf-geschichten": {
+  "jahr": 1889,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1889,
+    "band": "bibliographieund19unse",
+    "blatt": 110,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Francke & Co. 60 / Schlatter, D. Am Wege gepflückt. 12 Geschichten / für Kinder von 10— 14 Jahren. In-120. III, / 136 S. Basel, C. F. Spittler. 1 -, Leinw. 2 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund19unse%2Fbibliographieund19unse_jp2.zip%2Fbibliographieund19unse_jp2%2Fbibliographieund19unse_0110.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schlatter-tropfen-geschichten-fuer-grosse-und": {
+  "jahr": 1890,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1890,
+    "band": "bibliographieund20unse",
+    "blatt": 90,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Bern, Nydegger & Baumgart. 1 / Schlatter, D. Tropfen. Geschichten für grosse u. / kleine Kinder. In-12º. IV, 166 S. Basel, C. / F. Spittler. 1 25, Gebd. 2 25",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund20unse%2Fbibliographieund20unse_jp2.zip%2Fbibliographieund20unse_jp2%2Fbibliographieund20unse_0090.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schlatter-auf-umwegen-zum-ziel-erlebnisse": {
+  "jahr": 1891,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1891,
+    "band": "bibliographieund2122unse",
+    "blatt": 94,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Schenker, E., voir: Aide-mémoire. / Schlatter, D. Auf Umwegen zum Ziel. Erlebnisse / eines Dienstmädchens. In-120. 77 S. Basel, C. / F. Spittler. --_ 50; gebd. 1 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2122unse%2Fbibliographieund2122unse_jp2.zip%2Fbibliographieund2122unse_jp2%2Fbibliographieund2122unse_0094.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schlatter-zum-sonnabend-erlebtes-und-erzaehltes": {
+  "jahr": 1891,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1892,
+    "band": "bibliographieund2122unse",
+    "blatt": 158,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "de Saussure, L., voir : le Globe. / Schlatter, D. Zum Sonnabend. Erlebtes u. Erzähl- / tes. 2. Aufl. In-8o. IV. 142 S. Basel, C. F. / Spittler. 1 25; geb. 2 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2122unse%2Fbibliographieund2122unse_jp2.zip%2Fbibliographieund2122unse_jp2%2Fbibliographieund2122unse_0158.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1897,
+    "band": "bibliographieund2529unse",
+    "blatt": 252,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "ler. 32 S. / Schlatter, D. Zum Sonnabend. Erlebtes u. Erzähl- / tes. 3. Aufl. In-8°. IV, 142 S. Basel, Jäger / & Kober. Brosch. 1 25; Leinw. 2 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0252.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "schlatter-kampf-ueberall-acht-erzaehlungen-fuers": {
+  "jahr": 1893,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "schlatter-drei-weihnachtsgeschichten": {
+  "jahr": 1890,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1890,
+    "band": "bibliographieund20unse",
+    "blatt": 90,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "F. Spittler. 1 25, Gebd. 2 25 / — Drei Weihnachtsgeschichten: Der erste Christ- / baum; Zu früh entdeckt; Nachfeier. In-120. / 39 S. Ebd. - 30",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund20unse%2Fbibliographieund20unse_jp2.zip%2Fbibliographieund20unse_jp2%2Fbibliographieund20unse_0090.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schlatter-wir-wollen-ihm-die-krippe": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "schlatter-vom-lebensbaum-ein-buechlein-fuers": {
+  "jahr": 1893,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1893,
+    "band": "bibliographieund2324unse",
+    "blatt": 72,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "cart. 1 - / Schlatter, D. Vom Lebensbaum. Ein Büchlein fürs / Volk. In-8o. 153 S. Basel, Jäger & Kober. / 1 25; gebd. 2 -",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0072.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1895,
+    "band": "bibliographieund2529unse",
+    "blatt": 33,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Wyss. 4 -; geb. 5 50 / Schlatter, Dora. Vom Lebensbaum. Ein Büchlein / fürs Volk. 2. Aufl. In-8°. 157 S. Basel, Jäger / & Kober. 1 25",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0033.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "schlatter-morgenwolken-drei-geschichten-fuer-kinder": {
+  "jahr": 1895,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1895,
+    "band": "bibliographieund2529unse",
+    "blatt": 26,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "- / Schlatter, D. Morgenwolken. Drei Geschichten für / Kinder. In-16º. 31 S. Basel, Jäger & Kober. / -25",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0026.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schlatter-im-dienste-des-naechsten-drei": {
+  "jahr": 1895,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "schlatter-durchs-fenster-erlebtes-und-erzaehltes": {
+  "jahr": 1896,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1896,
+    "band": "bibliographieund2529unse",
+    "blatt": 186,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "schauspiel von U. Farner. 45 S. / Schlatter, D. Durchs Fenster. Erlebtes und Erzähl- / tes. In-8º. 183 S. Basel, Jäger & Kober. / Brosch. 1 50; gebd. 2 50",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0186.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "schlatter-herumgeworfen-erzaehlung": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "schlatter-am-bach": {
+  "jahr": 1900,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 180,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Sarasin, F.. siehe: lerhundlungen. / Schlatter. Dora. Am Bach. S\". 1T9s. Basel. R. Reic! / br. 1 50 geh. 2 so / Schneider. A. Prot. Dr. Zur Berechnung der Fri-ten",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=180"
+   }
+  ],
+  "n": 1
+ },
+ "schwerzenbach-des-vaters-denkmal": {
+  "jahr": 1879,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "schwerzenbach-auf-verschlungenen-wegen-oder-alles": {
+  "jahr": 1881,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1881,
+    "band": "bibliographieund1112unse",
+    "blatt": 65,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Annonces 25 Centimes la petite ligne. / Auf verschlungenen Wegen oder Alles gut gewor- / den, von B. v. Sch. Kl. in-8º, 90 S. Zürich, S. / Höhr. 1 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0065.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1,
+  "geprueft_am_scan": {
+   "jahrgang": 1881,
+   "spalte": "122",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0065.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet nur unter dem Kürzel «B. v. Sch.»."
+  }
+ },
+ "siegfried-tino-moralt": {
+  "jahr": 1890,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "siegfried-um-der-heimat-willen": {
+  "jahr": 1898,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 325,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Hermann Stadlin- Graf. Das Zugerische Hypothekarrecht in historisch-dogmatischer Darstel- / lung. - Walther Siegfried. Um der Heimat willen. — Die Schweiz. — Zeitschriften - Pério- / diques. Bei der Redaktion eingegangene Schriften. / l. Bibliographie.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0325.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 330,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "(Formulare) anschliessen. / Um der Heimat willen. Novelle von Walther / Siegfried. In-8°. 212 S. Berlin, Schus- / ter & Loeffler. 4 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0330.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 330,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Der begabte Schweizer Dichter giebt uns in / seinem jüngsten Werke: „Um der Heimat willen!“ / ein neues würdiges Zeugniss seiner Kunst. Eine / prächtige Gestalt, dieser Balwin, ein Held, der",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0330.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "hvd32044092517358",
+    "blatt": 23,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "— Hermann Stadlin- Graf. Dus Zugerische Hypothokarrecht in historisch-dogmatischer Darstel- / lung. -  Walther Siegfried. Um der Heimat willen. - Die Schweiz. - Zeitsohriften - Pério- / diques. — Bei der Rodaktion eingegangene Schriften. / I. Bibliographie.",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=23"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "hvd32044092517358",
+    "blatt": 28,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "(Formulare) anschliessen. / Um der Heimat willen. Novelle von Walther / Siegfried. In-8°. 212 S. Berlin, Schus- / ter & Loeffer. 4 —",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=28"
+   }
+  ],
+  "n": 6
+ },
+ "siegfried-fermont": {
+  "jahr": 1893,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1893,
+    "band": "bibliographieund2324unse",
+    "blatt": 109,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Anzeigen 25 Ct. (20 Pf.) die gespaltene Zeile. / InHalt - SommaIre: Avis. - I. Bibliographie. — II. Referate: Comptes-rendus: W. Siegfried, Fer- / mont. - Meyers Konversationslexikon. - Zeitschriften - Périodiques. — III. Anzeigen - Annonces. / IV. Inhaltsverz",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0109.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1893,
+    "band": "bibliographieund2324unse",
+    "blatt": 112,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Publicationen. la Suisse. / Fermont. Roman von Walther Siegfried. / In-8o. München, Albert & Co. Fr. 5 35 / Geb. Fr. 8 —",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0112.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "spillmann-lucius-flavus": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spillmann-liebet-euere-feinde-eine-erzaehlung": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spillmann-tapfer-und-treu-1-2": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-das-wettfasten-von-heimligen": {
+  "jahr": 1888,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-der-neffe-des-herrn-bezenval": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-extramundana": {
+  "jahr": 1882,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-olympischer-fruehling": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-friedli-der-kolderi": {
+  "jahr": 1891,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1891,
+    "band": "bibliographieund2122unse",
+    "blatt": 61,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Fontaines (Neuchâtel), Ed. Sack. 50 / Spitteler, C. Friedli der Kolderi. In-12º. . 165 S. / Zürich, Albert Müller's Verlag. 3 — / Statistik, Schweizerische. 81. Liefg.: Ergebnisse",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2122unse%2Fbibliographieund2122unse_jp2.zip%2Fbibliographieund2122unse_jp2%2Fbibliographieund2122unse_0061.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "spitteler-die-maedchenfeinde": {
+  "jahr": 1890,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-conrad-der-leutnant": {
+  "jahr": 1898,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-lachende-wahrheiten": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-literarische-gleichnisse": {
+  "jahr": 1892,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1892,
+    "band": "bibliographieund2122unse",
+    "blatt": 151,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "3 - / Spitteler, C. Literarische Gleichnisse. In-8o. VII, / 85 S. Zürich, Albert Müller's Verlag. 2 — / Städtebilder und Landschaften aus aller Welt.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2122unse%2Fbibliographieund2122unse_jp2.zip%2Fbibliographieund2122unse_jp2%2Fbibliographieund2122unse_0151.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "spitteler-der-ehrgeizige": {
+  "jahr": 1892,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-jumala-ein-finnisches-maerchen": {
+  "jahr": 1893,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-die-auffahrt": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-gerold-und-hansli-die-maedchenfeinde": {
+  "jahr": 1890,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-samojeden": {
+  "jahr": 1887,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-hund-und-katze": {
+  "jahr": 1887,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-das-bombardement-von-abo": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spitteler-der-parlamentaer": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-heimathlos": {
+  "jahr": 1878,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-verschollen-nicht-vergessen": {
+  "jahr": 1879,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1881,
+    "band": "bibliographieund1112unse",
+    "blatt": 112,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Im Rhonethal. Von Johanna Spyri, Verfas- / serin von „ Verschollen, nicht vergessen“. / In-8º, 99\"S. Gotha, Friedrich Andreas / Perthes. Broch. 1 60",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0112.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "spyri-aus-unserem-lande": {
+  "jahr": 1880,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-heidi-kann-brauchen-was-es": {
+  "jahr": 1881,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-einer-vom-hause-lesa-eine": {
+  "jahr": 1894,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-cornelli-wird-erzogen": {
+  "jahr": 1890,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-schloss-wildenstein": {
+  "jahr": 1892,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1893,
+    "band": "bibliographieund2324unse",
+    "blatt": 15,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "der deutschen Reformation. In-8o. München. / Spyri, J. Schloss Wildenstein. In-8o. Gotha. / Mk. 3 - / Stauffer, Bern. R. Sein Leben. Seine Briefe.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0015.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "spyri-am-sonntag": {
+  "jahr": 1881,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1882,
+    "band": "bibliographieund1112unse",
+    "blatt": 204,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Spyri, Johanna (Verfasserin von „Heidi's Lehr- / und Wanderjahre“ etc.) Am Sonntag. Erzählung. / In-160. 1 M. 20 Pf., geb. 2 M. / Winfriede. Erzählung. Bevorw. von Prof. G. v.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0204.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 3,
+  "geprueft_am_scan": {
+   "jahrgang": 1881,
+   "spalte": "271",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0140.jp2/full/max/0/default.jpg",
+   "notiz": "Im Jahrgang 1881 als Anzeige."
+  }
+ },
+ "spyri-ein-landaufenthalt-von-onkel-titus": {
+  "jahr": 1881,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-kurze-geschichten-fuer-kinder-und": {
+  "jahr": 1882,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-wo-gritlis-kinder-hingekommen-sind": {
+  "jahr": 1883,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-gritlis-kinder-kommen-weiter": {
+  "jahr": 1884,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-zwei-volksschriften": {
+  "jahr": 1884,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-was-soll-denn-aus-ihr": {
+  "jahr": 1886,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-arthur-und-squirrel": {
+  "jahr": 1888,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-aus-den-schweizer-bergen-3": {
+  "jahr": 1889,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1888,
+    "band": "bibliographieund18unse",
+    "blatt": 102,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Sommer, Margaretha, siehe: Bibliothek. / Spyri, Johanna. Aus den Schweizer Bergen. Drei / Geschichten für Kinder und auch für Solche, / welche die Kinder lieb haben. In-8o, 248 S. m.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund18unse%2Fbibliographieund18unse_jp2.zip%2Fbibliographieund18unse_jp2%2Fbibliographieund18unse_0102.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "spyri-was-aus-ihr-geworden-ist": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-keines-zu-kinderliteraturein-helfer-zu": {
+  "jahr": 1890,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-volksschriften": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "spyri-im-rhonetal": {
+  "jahr": 1880,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1880,
+    "band": "bibliographieund10unse",
+    "blatt": 112,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "& Allen. 33 50 / Spyri, Johanna. Im Rhonethal. In-80, 99 S. Gotha, / F. A. Perthes. 1 60 / Stern (Rabbiner). Thierquälerei u. Thierleben in",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0112.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1886,
+    "band": "bibliographieund16unse",
+    "blatt": 44,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "1886. / Spyri, J. Im Rhonethal. 2. Aufl. In-8º, 99 S. Gotha, / Friedr. Andr. Perthes. 1 60  geb. 2 95 / Städtebilder und Landschaften aus aller Welt. Nr.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund16unse%2Fbibliographieund16unse_jp2.zip%2Fbibliographieund16unse_jp2%2Fbibliographieund16unse_0044.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 4,
+  "geprueft_am_scan": {
+   "jahrgang": 1880,
+   "spalte": "216",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0112.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet als «Im Rhonethal»."
+  }
+ },
+ "spyri-im-leuchtensee": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "staehelin-burckhardt-unter-dem-siegel-der-verschwiegenheit": {
+  "jahr": 1877,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "tschudi-landammann-josef-anton-suter-kriminalgeschichte": {
+  "jahr": 1884,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1888,
+    "band": "bibliographieund18unse",
+    "blatt": 44,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "rungen sollen diese Biographien abschliessen (z. B. / Landammann Aug. Keller, Rektor Zehender, Turn- / vater Niggeler u. s. w.) und einige kurze bio- / graphische Notizen über ältere und neuere Schul-",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund18unse%2Fbibliographieund18unse_jp2.zip%2Fbibliographieund18unse_jp2%2Fbibliographieund18unse_0044.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "uhler-morgenroete-erzaehlung-aus-dem-jahr": {
+  "jahr": 1898,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 312,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Francke. 1 60 / Uhler, C. Morgenröte. Erzählung a. d. J. 1830. In- / 80. 274 S. Frauenfeld, J. Hubers Verlag. / Geb. 4 -",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0312.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "hvd32044092517358",
+    "blatt": 10,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Francke. 1 60 / Uhler, C. Morgenröte. Erzühlung a. d. J. 183O. In- / 80. 274 S. Frauenfeld, J. Hubers Verlag. / Gob. 4 -",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=10"
+   }
+  ],
+  "n": 2
+ },
+ "voegtlin-meister-hansjakob-der-chorstuhlschnitzer-von": {
+  "jahr": 1891,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "voegtlin-nach-dem-tagebuch-eines-freundes": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "voegtlin-das-neue-gewissen": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "wackernagel-das-bergwirtshaus-erz": {
+  "jahr": 1898,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 337,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "12 S.) Luzern, J. M. Albin. 2 50 / Wackernagel, Rud. Das Bergwirtshaus. In-12º. 72 S. / (Basel, R. Reich). 1 50 / Wagner, Rud. Romfahrt. Reise-Erinnerungen a. d. J.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0337.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "hvd32044092517358",
+    "blatt": 35,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "12 S.) Luzern, J. M. Albin. 2 50 / Wackernagel, Rud. Das Bergwirtshaus. In-12°. 72 S. / (Basel, R. Roich). 1 5() / Wagner, Rud. Romfuhrt. Reise-Erinnorungen a. d. J.",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=35"
+   }
+  ],
+  "n": 2
+ },
+ "wagener-irrende-herzen-original-roman": {
+  "jahr": 1885,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "wagener-die-klostergraefin-original-roman": {
+  "jahr": 1886,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "wagener-lilli-s-sommerfrische-eine-backfischgeschichte": {
+  "jahr": 1899,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "walz-frueh-am-morgen-nov-1900": {
+  "jahr": 1900,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "weber-todesglocken-eine-erzaehlung-fuer-das": {
+  "jahr": 1879,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1879,
+    "band": "bibliographieund09unse",
+    "blatt": 73,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "à Lief. 1 10 / Robert. Todesglocken. Eine Erzählung für das / Schweizervolk. * 1. und 2. Aufl. In-8°. Basel, / Robert Weber. - 60",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund09unse%2Fbibliographieund09unse_jp2.zip%2Fbibliographieund09unse_jp2%2Fbibliographieund09unse_0073.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1879,
+    "band": "bibliographieund09unse",
+    "blatt": 76,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Inhalt: Die Rüfe, schweiz. Novelle von S. Andrea. / Das Glück, Dichtung von Alex. Wysard. - Todes- / glocken, Erzählung von Rob. Weber. - Aus Ietzten Ta- / gen von Granada, von W. Götz. - Walpurgisnacht, von",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund09unse%2Fbibliographieund09unse_jp2.zip%2Fbibliographieund09unse_jp2%2Fbibliographieund09unse_0076.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1879,
+    "band": "bibliographieund09unse",
+    "blatt": 76,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "Heft 8. / Inhalt: Todesglocken, von Rob. Weber. - Lerchen- / lied, von J. A. - „Es war einmal“, Plauderei, von Otto / Kemmer. - Das Rad des Sesostris, von Emil Faller. -",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund09unse%2Fbibliographieund09unse_jp2.zip%2Fbibliographieund09unse_jp2%2Fbibliographieund09unse_0076.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 3
+ },
+ "weber-robert-webers-saemtliche-schriften-bde": {
+  "jahr": 1881,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "weiss-in-treuer-hut-eine-erz": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "weiss-allezeit-huelfsbereit-eine-erz-fuer": {
+  "jahr": 1899,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "widmann-aus-dem-fasse-der-danaiden": {
+  "jahr": 1884,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1884,
+    "band": "bibliographieund1314unse",
+    "blatt": 123,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Schweiz. Vereinssortiment. - 25 / Widmann, J. V. Aus dem Fasse der Danaiden. 12 / Erzählungen. I. Gemüthliche Geschichten. II. / Amoretten. III. Nach wirklichen Begebenheiten.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1314unse%2Fbibliographieund1314unse_jp2.zip%2Fbibliographieund1314unse_jp2%2Fbibliographieund1314unse_0123.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "widmann-gemuethliche-geschichten-zwei-erzaehlungen-aus": {
+  "jahr": 1890,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "widmann-touristennovellen": {
+  "jahr": 1892,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "widmann-die-weltverbesserer-und-andere-geschichten": {
+  "jahr": 1896,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "widmann-spaziergang-in-den-alpen": {
+  "jahr": 1885,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "zahn-erni-behaim-ein-schweizer-roman": {
+  "jahr": 1898,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1898,
+    "band": "bibliographieund2529unse",
+    "blatt": 337,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Gr. 8º. 48 S. Zürich, Zürcher & Furrer. -50 / Zahn, E. Erni Behaim. Ein Schweizer Roman aus / * / ",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2529unse%2Fbibliographieund2529unse_jp2.zip%2Fbibliographieund2529unse_jp2%2Fbibliographieund2529unse_0337.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1898,
+    "band": "hvd32044092517358",
+    "blatt": 35,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "(r. 8\". 48 S. Zürich, Zürcher & Furrer. . - h5() / Zahn, E. Erni Behaim. Ein Schweizer Roman aus / * / ",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=35"
+   }
+  ],
+  "n": 5
+ },
+ "zahn-herzens-kaempfe-eine-erzaehlung-aus": {
+  "jahr": 1893,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1893,
+    "band": "bibliographieund2324unse",
+    "blatt": 64,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "1 — / Zahn, E. Herzens-Kämpfe. Eine Erzählung aus d. / Schweizer- Bergen. Gr. in-8o. 119 S. Zürich, / Th. Schröter. 3 ",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund2324unse%2Fbibliographieund2324unse_jp2.zip%2Fbibliographieund2324unse_jp2%2Fbibliographieund2324unse_0064.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "zahn-echo-novellen-und-skizzen": {
+  "jahr": 1895,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "zahn-menschen-neue-erzaehlungen": {
+  "jahr": 1900,
+  "status": "erwähnt",
+  "treffer": [
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 193,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "INHALT —SOMMAIRE: I. Bibliographie. - II. Referate - Comptes rendus: Kriegsgeschichtliche Studien, / Heft 3. - Ernst Zahn: Menschen. - Zeitschriften - Périodiques. - III. Anzeigen - Annonces. / Bachofner-Buxdorf, Anna. Zweierlei Leben. 3. Aufl. / I. Bibliograp",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=193"
+   },
+   {
+    "jahrgang": 1900,
+    "band": "hvd32044092517358",
+    "blatt": 197,
+    "spalten": null,
+    "art": "erwaehnung",
+    "text": "dieses Kriegsjahres umzusehen. / Menschen. Neue Erzählungen von Ernst / Zahn. (Stuttgart, Deutsche Verlags- / Anstalt). Geheftet 4 -, eleg. geb. 5 35. Archives des Sciences physiques et naturelles. 19(X).",
+    "scan": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092517358&seq=197"
+   }
+  ],
+  "n": 2
+ },
+ "zwicky-die-wacht-an-der-rheingrenze": {
+  "jahr": 1897,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "amstein-plaudereien-aus-basel": {
+  "jahr": 1882,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1882,
+    "band": "bibliographieund1112unse",
+    "blatt": 154,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "Genève, J. Carey. Epuisé. / Amstein, Fr. Plaudereien aus Basel. I. In-8º, 62 S. / Basel, Buchdruckerei Fr. Wittmer. 1 — / Archiv des Historischen Vereins des Kantons Bern.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0154.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1
+ },
+ "wildegg-erzaehlungen": {
+  "jahr": 1889,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "kortuem-heini-und-seine-alte-geige": {
+  "jahr": 1885,
+  "status": "nicht gefunden",
+  "treffer": [],
+  "n": 0
+ },
+ "meyer-heilige": {
+  "jahr": 1880,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1880,
+    "band": "bibliographieund10unse",
+    "blatt": 55,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "paläontologischen Gesellschaft.“ / Meyer, Conr. Ferd. Der Heilige. Novelle. 1. u. 2. / Aufl. In-8º, 235 p. Leipzig, H. Hässel. 4 — / Moschell, John. Notice sur le Chemin de fer à voie",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0055.jp2/full/max/0/default.jpg"
+   },
+   {
+    "jahrgang": 1884,
+    "band": "bibliographieund1314unse",
+    "blatt": 231,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "16 S. Bern, K. J. Wyss. - 10 / Meyer, C. F. Der Heilige. Novelle. 4. Aufl. In-8°, / Leipzig, Hassel. br. 4 -- geb. 5 35 / — Jürg Jenatsch. Eine Bündnergeschichte. 6. Aufl.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1314unse%2Fbibliographieund1314unse_jp2.zip%2Fbibliographieund1314unse_jp2%2Fbibliographieund1314unse_0231.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 4,
+  "geprueft_am_scan": {
+   "jahrgang": 1880,
+   "spalte": "102",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund10unse%2Fbibliographieund10unse_jp2.zip%2Fbibliographieund10unse_jp2%2Fbibliographieund10unse_0055.jp2/full/max/0/default.jpg",
+   "notiz": "Dazu eine Vorankündigung in Sp. 26."
+  }
+ },
+ "spyri-heidi-1": {
+  "jahr": 1880,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1882,
+    "band": "bibliographieund1112unse",
+    "blatt": 204,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "In-80. 3 M., geb. 4 M. / Spyri, Johanna (Verfasserin von „Heidi's Lehr- / und Wanderjahre“ etc.) Am Sonntag. Erzählung. / In-160. 1 M. 20 Pf., geb. 2 M.",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0204.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 2
+ },
+ "spitteler-prometheus": {
+  "jahr": 1881,
+  "status": "verzeichnet",
+  "treffer": [
+   {
+    "jahrgang": 1881,
+    "band": "bibliographieund1112unse",
+    "blatt": 132,
+    "spalten": null,
+    "art": "eintrag",
+    "text": "64 S. Genf, Th. Müller. 2 - / Tandem, Carl Felix. Prometheus und Epimetheus. / Ein Gleichniss. II. Theil. In-8º, 171/2 Bogen. / Aarau, H. R. Sauerländer. 3 60",
+    "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0132.jp2/full/max/0/default.jpg"
+   }
+  ],
+  "n": 1,
+  "geprueft_am_scan": {
+   "jahrgang": 1881,
+   "spalte": "44",
+   "scan": "https://iiif.archive.org/image/iiif/3/bibliographieund1112unse%2Fbibliographieund1112unse_jp2.zip%2Fbibliographieund1112unse_jp2%2Fbibliographieund1112unse_0026.jp2/full/max/0/default.jpg",
+   "notiz": "Verzeichnet unter dem Pseudonym Carl Felix Tandem, zweiter Teil in Sp. 255. In der Liste mit dem Jahr 1980 erfasst, vermutlich ein Tippfehler."
+  }
+ }
+}

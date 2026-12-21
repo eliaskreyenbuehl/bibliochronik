@@ -9,6 +9,7 @@ Aufruf:  python build.py
 Voraussetzung: Python 3.9+, Jinja2 (pip install jinja2)
 """
 import json
+import re
 import shutil
 import sys
 from collections import Counter, defaultdict
@@ -270,7 +271,8 @@ def main():
     for ordner, *_ in TYPEN.values():
         (OUT / ordner).mkdir(parents=True)
     (OUT / "static").mkdir()
-    shutil.copy(ROOT / "static" / "style.css", OUT / "static" / "style.css")
+    for f in ("style.css", "tabelle.js"):
+        shutil.copy(ROOT / "static" / f, OUT / "static" / f)
     (OUT / ".nojekyll").write_text("")
 
     def schreibe(pfad, vorlage, **kw):
@@ -333,6 +335,7 @@ def main():
                  jsonld=jsonld(D, e, base))
 
     # Werkliste mit Filtern: Jahr, Autor:in, Titel, Verweise, Digitalisate
+    volltext = json.loads((DATA / "abgleich_volltext.json").read_text(encoding="utf-8"))
     abgl = {z["werk"]: z for z in json.loads((DATA / "abgleich.json").read_text(encoding="utf-8"))["zeilen"] if z["gefunden"]}
     zeilen = []
     for w in (e for e in D.ent.values() if e["typ"] == "werk"):
@@ -351,22 +354,72 @@ def main():
         ids = {w["id"]} | {x["id"] for x in knoten}
         b = next((b for i in sorted(ids) for b in befunde_ziel[i]), None)
         z = abgl.get(w["id"])
+        v = volltext.get(w["id"])
         if b:
             s = b["quelle"]
             chronik_v = (f"../chronik/{s['jahrgang']}-{2 * s['seite_scan'] - 9:03d}.html", f"{s['jahrgang']}, Sp. {s['seite']}")
         else:
             chronik_v = (z["scan"], f"{z['jahrgang']}, Sp. {z['spalte']}") if z else None
+        if not chronik_v and v and v["treffer"]:
+            t = v["treffer"][0]
+            chronik_v = (t["scan"], f"{t['jahrgang']}, " + (f"Sp. {t['spalten']}" if t["spalten"] else f"Blatt {t['blatt']}")
+                         + ("" if t["art"] == "eintrag" else ", erwähnt"))
+        if b or z or v and v["status"] in ("verzeichnet", "später verzeichnet"):
+            c = "ja"
+        elif v and v["status"] == "erwähnt":
+            c = "erw"
+        else:
+            c = "nein" if v and v["status"] == "nicht gefunden" else ""
         zeilen.append(dict(w=w, jahr=j if j != 9999 else None, fraglich=any((a["konfidenz"] or 1) < 0.6 for a in D.aus(w, "jahr")), personen=personen,
                            g="".join(sorted({{"weiblich": "w", "männlich": "m"}.get(D.wert(p, "geschlecht"), "") for p in personen})),
                            z="ohne" if j == 9999 else "vor" if j < 1880 else "nach" if j > 1930 else str(j // 10 * 10),
-                           dig=dig, katalog=min(katalog) if katalog else None, n_katalog=len(katalog), chronik=chronik_v,
+                           dig=dig, katalog=min(katalog) if katalog else None, n_katalog=len(katalog), chronik=chronik_v, c=c,
                            gnd=[D.wert(p, "gnd") for p in personen if D.wert(p, "gnd")]))
     zeilen.sort(key=lambda z: (z["jahr"] or 9999, z["personen"][0]["id"] if z["personen"] else "", z["w"]["label"].lower()))
-    zahl = Counter(k for z in zeilen for k in [z["g"], z["z"], *z["dig"]])
+    zahl = Counter(k for z in zeilen for k in [*z["g"], z["z"], *z["dig"], "c-" + z["c"]])
+
+    # Personenliste: dieselben Filter, Werte aus den Werkzeilen
+    nach_person = defaultdict(list)
+    for z in zeilen:
+        for p in z["personen"]:
+            nach_person[p["id"]].append(z)
+    pzeilen = []
+    for p in (e for e in D.ent.values() if e["typ"] == "person"):
+        zz = nach_person[p["id"]]
+        belege = {b for a in p["aussagen"] for b in a["belege"]}
+        herkunft = (["liste"] if "montes-gold" in belege else []) + (["bla"] if "bla" in belege else []) + \
+                   (["chronik"] if any(t["id"] == "chronik-kandidaten" for t in D.ref(p, "thema")) else [])
+        leben = D.wert(p, "lebensdaten") or ""
+        geb = re.match(r"\D*(\d{3,4})", leben)
+        jahre = [z["jahr"] for z in zz if z["jahr"]]
+        chron = befunde_ziel[p["id"]] and befunde_ziel[p["id"]][0]
+        if chron:
+            s_ = chron["quelle"]
+            chron = (f"../chronik/{s_['jahrgang']}-{2 * s_['seite_scan'] - 9:03d}.html", f"{s_['jahrgang']}, Sp. {s_['seite']}")
+        else:
+            chron = next((z["chronik"] for z in sorted(zz, key=lambda z: z["jahr"] or 9999) if z["chronik"] and z["c"] == "ja"), None)
+        dig = defaultdict(list)
+        for z in zz:
+            for f, xs in z["dig"].items():
+                dig[f] += xs
+        bla = next((a["wert"] for a in D.aus(p, "url") if "bla.ub.unibas.ch" in a["wert"]), None)
+        nachname = p["label"].split()[-1] if p["label"] else p["id"]
+        pzeilen.append(dict(p=p, sortname=f"{nachname} {p['label']}", leben=leben, geb=int(geb.group(1)) if geb else None,
+                            g={"weiblich": "w", "männlich": "m"}.get(D.wert(p, "geschlecht"), ""),
+                            region=", ".join(a["wert"] for a in D.aus(p, "region")), herkunft=herkunft,
+                            n=len(zz), von=min(jahre, default=None), bis=max(jahre, default=None),
+                            c="ja" if chron or any(z["c"] == "ja" for z in zz) else "erw" if any(z["c"] == "erw" for z in zz) else
+                              "nein" if any(z["c"] == "nein" for z in zz) else "", chronik=chron, dig=dig,
+                            gnd=D.wert(p, "gnd"), wikidata=D.wert(p, "wikidata"), bla=bla))
+    pzeilen.sort(key=lambda z: z["sortname"].lower())
+    pzahl = Counter(k for z in pzeilen for k in [z["g"], *z["herkunft"], *z["dig"], "c-" + z["c"]])
 
     for typ, (ordner, sg, pl) in TYPEN.items():
         if typ == "werk":
             schreibe("werke/index.html", "werkliste.html", zeilen=zeilen, zahl=zahl, jsonld=None)
+            continue
+        if typ == "person":
+            schreibe("personen/index.html", "personenliste.html", zeilen=pzeilen, zahl=pzahl, jsonld=None)
             continue
         liste = sorted((e for e in D.ent.values() if e["typ"] == typ), key=lambda e: e["id"] if typ == "person" else (D.jahr_sort(e), e["label"]))
         schreibe(f"{ordner}/index.html", "liste.html", typ=typ, liste=liste, titel=pl, jsonld=None)
@@ -385,7 +438,9 @@ def main():
         schreibe(s["pfad"], "chronik.html", s=s, vor=chronik[n - 1] if n else None,
                  nach=chronik[n + 1] if n + 1 < len(chronik) else None, jsonld=None)
     schreibe("abgleich.html", "abgleich.html", jsonld=None,
-             ab=json.loads((DATA / "abgleich.json").read_text(encoding="utf-8")))
+             ab=json.loads((DATA / "abgleich.json").read_text(encoding="utf-8")), vt=volltext,
+             baende=json.loads((DATA / "baende_blcs.json").read_text(encoding="utf-8")),
+             vt_jahre=sorted({v["jahr"] for v in volltext.values()}))
     schreibe("chronik/index.html", "chronik_index.html", chronik=chronik,
              abdeckung=json.loads((DATA / "abdeckung_blcs.json").read_text(encoding="utf-8")), jsonld=None)
 

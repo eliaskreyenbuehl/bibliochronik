@@ -123,3 +123,12 @@ table.werktabelle { width: 100%; border-collapse: collapse; }
   .t-verweise, .t-dig { white-space: normal; }
   .pillen b { width: 100%; }
 }
+/* Sortierbare Spaltenköpfe */
+.werktabelle th button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: .25rem; }
+.werktabelle th button::after { content: "↕"; font-size: .7rem; opacity: .35; }
+.werktabelle th[aria-sort="ascending"] button::after { content: "↑"; opacity: 1; color: var(--akzent); }
+.werktabelle th[aria-sort="descending"] button::after { content: "↓"; opacity: 1; color: var(--akzent); }
+.werktabelle th button:hover, .werktabelle th[aria-sort$="ing"] button { color: var(--text); }
+.werktabelle th button:focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
+.t-zahl { font-family: var(--sans); font-size: .88rem; font-variant-numeric: tabular-nums; text-align: right; padding-right: 1.2rem !important; }
+.t-leise { font-family: var(--sans); font-size: .82rem; color: var(--leise); }

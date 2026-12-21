@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from "_makros.html" import lnk %}
+{% block title %}Personen · {{ site.site_title }}{% endblock %}
+{% block mainattr %} class="breit"{% endblock %}
+{% set namen = {'IMG': 'Bilder der gedruckten Seiten', 'TEI': 'Volltext, als TEI-XML ausgezeichnet', 'TXT': 'Volltext ohne Auszeichnung'} %}
+{% block inhalt %}
+{% include "_symbole.html" %}
+<h1>Personen</h1>
+<div id="filter" hidden>
+  <div class="pillen" role="group" aria-label="Geschlecht" data-einzeln>
+    <button class="pille" data-f="g" data-w="">Alle</button>
+    <button class="pille" data-f="g" data-w="w">Frauen <span>{{ zahl.w }}</span></button>
+    <button class="pille" data-f="g" data-w="m">Männer <span>{{ zahl.m }}</span></button>
+  </div>
+  <div class="pillen" role="group" aria-label="Herkunft, mehrere wählbar">
+    <b>Herkunft</b>
+    {% for h, t, x in [('liste', 'Liste 2021', 'in der Liste deutschschweizerischer Erzählprosa 1880–1930 von Susanne Gubser'), ('bla', 'Basler Literarisches Archiv', 'im Verzeichnis der Schriftstellerinnen und Schriftsteller des BLA'), ('chronik', 'Neufund Chronik', 'in der Chronik gefunden, fehlt in der Liste von 2021')] %}<button class="pille" data-f="h" data-w="{{ h }}" title="{{ x }}">{{ t }} <span>{{ zahl[h] }}</span></button>
+    {% endfor %}
+  </div>
+  <div class="pillen" role="group" aria-label="Digitalisat, mehrere wählbar">
+    <b>Digitalisat</b>
+    {% for f, t in namen.items() %}<button class="pille" data-f="d" data-w="{{ f }}" title="{{ t }}"><svg><use href="#s-{{ f }}"/></svg>{{ f }} <span>{{ zahl[f] }}</span></button>
+    {% endfor %}
+  </div>
+  <div class="pillen" role="group" aria-label="Chronik, mehrere wählbar">
+    <b>Chronik</b>
+    {% for c, t, h in [('ja', 'verzeichnet', 'mindestens ein Werk oder Eintrag in der Chronik gefunden'), ('erw', 'nur erwähnt', 'Werke nur in Heftinhalt, Besprechung oder Anzeige gefunden'), ('nein', 'nicht gefunden', 'Werke bis 1900, im Volltext nicht gefunden')] if zahl['c-' + c] %}<button class="pille" data-f="c" data-w="{{ c }}" title="{{ h }}">{{ t }} <span>{{ zahl['c-' + c] }}</span></button>
+    {% endfor %}
+  </div>
+  <p class="suchzeile"><input id="suche" type="search" placeholder="Name oder Region" aria-label="Name oder Region suchen"> <span id="stand" role="status"></span> <button id="leeren" class="textknopf" hidden>Filter zurücksetzen</button></p>
+</div>
+<table class="werktabelle" data-filter="Person|Personen|Personen">
+<thead><tr><th scope="col" data-sort="text"><button>Autor:in</button></th><th scope="col" data-sort="zahl"><button>Lebensdaten</button></th><th scope="col" data-sort="text"><button>Region</button></th><th scope="col" data-sort="zahl"><button>Werke</button></th><th scope="col" data-sort="zahl"><button>Erstes Werk</button></th><th scope="col">Verweise</th><th scope="col" data-sort="zahl"><button>Digitalisat</button></th></tr></thead>
+<tbody id="zeilen">
+{% for z in zeilen %}<tr data-g="{{ z.g }}" data-h="{{ z.herkunft|join(' ') }}" data-d="{{ z.dig.keys()|sort|join(' ') }}" data-c="{{ z.c }}">
+<td class="t-autor such" data-s="{{ z.sortname }}">{{ lnk(z.p, root) }}</td>
+<td class="t-leise" data-s="{{ z.geb or '' }}">{{ z.leben }}</td>
+<td class="t-leise such">{{ z.region }}</td>
+<td class="t-zahl" data-s="{{ z.n or '' }}">{{ z.n or '' }}</td>
+<td class="t-jahr" data-s="{{ z.von or '' }}">{% if z.von %}{{ z.von }}{% if z.bis != z.von %}<span class="t-leise">–{{ z.bis }}</span>{% endif %}{% endif %}</td>
+<td class="t-verweise">{% if z.chronik %}<a href="{{ z.chronik[0] }}" title="Bibliographie und literarische Chronik der Schweiz {{ z.chronik[1] }}">Chronik</a> {% endif %}{% if z.gnd %}<a href="https://d-nb.info/gnd/{{ z.gnd }}" title="Gemeinsame Normdatei">GND</a> {% endif %}{% if z.wikidata %}<a href="https://www.wikidata.org/wiki/{{ z.wikidata }}" title="Wikidata">WD</a> {% endif %}{% if z.bla %}<a href="{{ z.bla }}" title="Basler Literarisches Archiv">BLA</a> {% endif %}</td>
+<td class="t-dig" data-s="{{ z.dig|length or '' }}">{% for f in namen if z.dig[f] %}<span class="dig" title="{{ namen[f] }}: {{ z.dig[f]|length }} Digitalisat{{ 'e' if z.dig[f]|length > 1 }}, siehe Werkseiten"><svg aria-hidden="true"><use href="#s-{{ f }}"/></svg>{{ f }} {{ z.dig[f]|length }}</span> {% endfor %}</td>
+</tr>
+{% endfor %}
+</tbody></table>
+<p class="klein">Ein Klick auf einen Spaltenkopf sortiert, ein zweiter kehrt die Reihenfolge um, ein dritter stellt die alphabetische Ordnung wieder her. «Werke» zählt die erfassten Werke, «Erstes Werk» nennt das früheste und das späteste Erscheinungsjahr. Geschlecht und Region stammen aus der Liste von 2021, sie fehlen bei Personen, die nur das Basler Literarische Archiv oder die Chronik nennt.</p>
+<p class="klein">Weitere Listen: {% for t, (o, s, p) in TYPEN.items() if t != 'person' %}<a href="{{ root }}{{ o }}/index.html">{{ p }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<script src="{{ root }}static/tabelle.js"></script>
+{% endblock %}
